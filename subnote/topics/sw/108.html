@@ -17,15 +17,49 @@
 <body>
 <h4>20. 임베디드 소프트웨어 테스트 (Embedded SW Test)</h4>
 <ul>
-<li><strong>정의</strong>: 특정 하드웨어에 종속적으로 동작하는 임베디드 시스템의 소프트웨어를 검증하는 테스트로, 실시간성·자원 제약·하드웨어 의존성이 특징</li>
+<li><strong>정의</strong>: 특정 하드웨어에 종속적으로 동작하는 임베디드 시스템의 소프트웨어를 검증하는 테스트</li>
 <li><strong>키워드</strong>: HIL(Hardware In the Loop), SIL(Software In the Loop), MIL(Model In the Loop), RTOS, 실시간 제약, 타이밍 분석, 안전인증</li>
 <li><strong>분류</strong>: 테스트</li>
-<li><strong>임베디드 테스트 환경 비교</strong>:<div class="table-scroll"><table>
-<tr><th>환경</th><th>설명</th><th>특징</th></tr>
-<tr><td>MIL (Model-in-the-Loop)</td><td>모델 수준 시뮬레이션</td><td>초기 설계 단계 검증</td></tr>
-<tr><td>SIL (Software-in-the-Loop)</td><td>생성된 코드 PC에서 실행</td><td>코드 로직 검증</td></tr>
-<tr><td>HIL (Hardware-in-the-Loop)</td><td>실제 하드웨어 연결 시뮬레이션</td><td>실시간 하드웨어 인터랙션</td></tr>
-<tr><td>PIL (Processor-in-the-Loop)</td><td>실제 타겟 프로세서 사용</td><td>프로세서 특성 검증</td></tr>
+<li><strong>핵심 구성요소:</strong><div class="table-scroll"><table>
+<tr><th>구성요소</th><th>주요 기능</th><th>핵심</th></tr>
+<tr><td>시스템 모델 (Plant Model)</td><td>실제 물리 시스템의 동작 모사</td><td>환경 모델링</td></tr>
+<tr><td>제어기 (Controller)</td><td>제어 알고리즘·임베디드 SW 실행</td><td>제어 로직</td></tr>
+<tr><td>시뮬레이터 (Simulator)</td><td>가상 환경·장애 시나리오 실행</td><td>가상 시험</td></tr>
+<tr><td>입출력 인터페이스 (I/O)</td><td>센서·액추에이터 신호 연동</td><td>신호 교환</td></tr>
+<tr><td>검증기 (Test Harness)</td><td>테스트 실행·결과 수집·판정</td><td>자동 검증</td></tr>
+</table></div>
+</li>
+<li><strong>테스트 유형:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>테스트 유형</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td><strong>MIL</strong></td><td>Model-in-the-Loop</td><td>제어 모델과 환경 모델을 함께 시뮬레이션</td><td>모델 검증</td></tr>
+<tr><td><strong>SIL</strong></td><td>Software-in-the-Loop</td><td>실제 구현 코드를 소프트웨어 환경에서 실행</td><td>코드 검증</td></tr>
+<tr><td><strong>PIL</strong></td><td>Processor-in-the-Loop</td><td>대상 프로세서에서 코드 실행·결과 검증</td><td>프로세서 검증</td></tr>
+<tr><td><strong>HIL</strong></td><td>Hardware-in-the-Loop</td><td>실제 제어기와 실시간 환경 모델 연결</td><td>HW·SW 통합 검증</td></tr>
+</table></div>
+</li>
+<li><strong>SIL과 HIL 비교:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>SIL (Software-in-the-Loop)</th><th>HIL (Hardware-in-the-Loop)</th></tr>
+<tr><td><strong>개념</strong></td><td>SW 기반 제어 로직 검증</td><td>실제 HW 기반 제어 시스템 검증</td></tr>
+<tr><td><strong>검증 대상</strong></td><td>구현 코드·제어 알고리즘</td><td>제어기 HW·SW·입출력</td></tr>
+<tr><td><strong>실행 환경</strong></td><td>개발 PC·가상 환경</td><td>실제 제어기·실시간 시뮬레이터</td></tr>
+<tr><td><strong>제어기</strong></td><td>SW로 실행</td><td>실제 HW에서 실행</td></tr>
+<tr><td><strong>물리 환경</strong></td><td>소프트웨어 모델</td><td>실시간 물리 환경 모델</td></tr>
+<tr><td><strong>실시간성</strong></td><td>필수 아님</td><td>실시간 실행 중요</td></tr>
+<tr><td><strong>검증 목적</strong></td><td>기능 정확성·코드 동등성</td><td>통합 동작·시간 제약·인터페이스</td></tr>
+<tr><td><strong>시험 비용</strong></td><td>상대적으로 낮음</td><td>상대적으로 높음</td></tr>
+<tr><td><strong>검증 시점</strong></td><td>개발·코드 생성 단계</td><td>통합·시스템 검증 단계</td></tr>
+<tr><td><strong>주요 한계</strong></td><td>실제 HW 특성 반영 제한</td><td>장비 비용·환경 구성 복잡성</td></tr>
+<tr><td><strong>핵심</strong></td><td>소프트웨어 기능 검증</td><td>실제 하드웨어 통합 검증</td></tr>
+</table></div>
+</li>
+<li><strong>테스트 적용 시 고려사항:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>주요 한계</th><th>대응 방안</th><th>핵심</th></tr>
+<tr><td>모델 정확성</td><td>실제 물리환경과 시뮬레이션 차이</td><td>실측 데이터 기반 모델 보정</td><td>모델 신뢰성</td></tr>
+<tr><td>실시간성</td><td>실행 지연·동기화 오류</td><td>실시간 OS·FPGA 활용</td><td>시간 결정성</td></tr>
+<tr><td>I/O 정합성</td><td>센서·통신 신호 불일치</td><td>인터페이스·프로토콜 검증</td><td>신호 정확성</td></tr>
+<tr><td>시험 범위</td><td>극한·복합 장애 누락</td><td>시나리오·장애 주입 확대</td><td>검증 커버리지</td></tr>
+<tr><td>안전성</td><td>실제 HW 연동 중 장비 오작동</td><td>전기적 보호·비상 정지</td><td>시험 안전성</td></tr>
+<tr><td>자동화</td><td>시험 재현성·결과 추적 부족</td><td>CI/CD·자동 회귀시험</td><td>지속적 검증</td></tr>
 </table></div>
 </li>
 <li><strong>인사이트</strong>: 임베디드 테스트는 <strong>실제 환경 재현 비용이 높아 MIL→SIL→HIL 단계적 검증</strong>이 표준이며, DO-178C(항공)·ISO 26262(자동차) 등 도메인별 안전 인증 기준 준수가 필수.</li>

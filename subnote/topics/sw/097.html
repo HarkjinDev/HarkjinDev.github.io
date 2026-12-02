@@ -17,16 +17,40 @@
 <body>
 <h4>12. 카오스 테스트 (Chaos Test)</h4>
 <ul>
-<li><strong>정의</strong>: 프로덕션 환경에 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>의도적으로 장애를 주입</strong></u></span>하여 시스템의 복원력과 장애 내성을 검증하는 테스트 방법론</li>
-<li><strong>키워드</strong>: Chaos Engineering, Netflix Chaos Monkey, 카오스 원숭이, 복원력(Resilience), 실패 주입, 게임 데이(Game Day)</li>
+<li><strong>정의</strong>: 시스템에 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>의도적 장애를 주입</strong></u></span>해 복원력과 장애 대응 능력을 검증하는 기법</li>
+<li><strong>키워드</strong>: 카오스 엔지니어링, 장애 주입, 복원력, 정상 상태, 가설 검증, 장애 반경, 자동 복구</li>
 <li><strong>분류</strong>: 테스트</li>
-<li><strong>카오스 엔지니어링 원칙 (Netflix)</strong>:<ul>
-<li>정상 상태(Steady State) 정의</li>
-<li>정상 상태가 실험군·대조군에서 유지된다는 가설 수립</li>
-<li>실제 세계의 장애 이벤트 반영</li>
-<li>프로덕션 환경에서 실험</li>
-<li>폭발 반경(Blast Radius) 최소화</li>
-</ul>
+<li><strong>카오스 테스트 주요 유형:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>테스트 유형</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td><strong>인프라</strong></td><td>서버·노드 장애</td><td>VM·컨테이너·노드 강제 종료</td><td>장애 전환</td></tr>
+<tr><td></td><td>자원 고갈</td><td>CPU·메모리·디스크 부하 증가</td><td>자원 대응</td></tr>
+<tr><td><strong>네트워크</strong></td><td>지연 (Latency)</td><td>네트워크 응답 지연 발생</td><td>지연 내성</td></tr>
+<tr><td></td><td>패킷 손실 (Packet Loss)</td><td>패킷 유실·연결 단절</td><td>통신 복원력</td></tr>
+<tr><td><strong>애플리케이션</strong></td><td>서비스 장애</td><td>API 오류·프로세스 중단</td><td>서비스 복구</td></tr>
+<tr><td></td><td>의존성 장애</td><td>DB·외부 API 응답 실패</td><td>장애 전파 차단</td></tr>
+<tr><td><strong>데이터</strong></td><td>DB 장애</td><td>DB 연결 실패·복제 지연</td><td>데이터 가용성</td></tr>
+<tr><td><strong>클라우드</strong></td><td>가용영역 장애</td><td>AZ·리전 장애 시뮬레이션</td><td>DR 검증</td></tr>
+</table></div>
+</li>
+<li><strong>카오스 테스트 수행 절차:</strong><div class="table-scroll"><table>
+<tr><th>단계</th><th>수행 절차</th><th>주요 활동</th><th>핵심</th></tr>
+<tr><td>1. 정상 상태 정의</td><td>Steady State</td><td>서비스 SLI·SLO·기준 지표 설정</td><td>정상 기준</td></tr>
+<tr><td>2. 가설 수립</td><td>Hypothesis</td><td>장애 발생 시 예상 시스템 동작 정의</td><td>검증 가설</td></tr>
+<tr><td>3. 실험 설계</td><td>Experiment Design</td><td>장애 유형·범위·중단 조건 설정</td><td>실험 통제</td></tr>
+<tr><td>4. 장애 주입</td><td>Fault Injection</td><td>대상 시스템에 의도적 장애 발생</td><td>장애 실험</td></tr>
+<tr><td>5. 결과 관측</td><td>Observation</td><td>지연·오류·복구시간 측정</td><td>영향 분석</td></tr>
+<tr><td>6. 복구·검증</td><td>Recovery</td><td>장애 제거·서비스 정상화 확인</td><td>복구 검증</td></tr>
+<tr><td>7. 개선</td><td>Improvement</td><td>취약점 보완·실험 자동화</td><td>복원력 강화</td></tr>
+</table></div>
+</li>
+<li><strong>카오스 엔지니어링 5대 원칙:</strong><div class="table-scroll"><table>
+<tr><th>원칙</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td>정상 상태 가설 수립</td><td>서비스 지표를 기준으로 정상 동작 정의</td><td>가설 기반 검증</td></tr>
+<tr><td>실제 장애 상황 반영</td><td>운영환경에서 발생 가능한 장애 모사</td><td>현실성 확보</td></tr>
+<tr><td>운영환경 실험</td><td>실제 운영 조건에서 복원력 검증</td><td>실효성 확보</td></tr>
+<tr><td>실험 지속 자동화</td><td>반복 실험 및 CI/CD 연계</td><td>지속적 검증</td></tr>
+<tr><td>장애 영향 최소화</td><td>장애 반경·실험 시간·대상 제한</td><td>안전성 확보</td></tr>
+</table></div>
 </li>
 <li><strong>인사이트</strong>: 카오스 테스트는 <strong>“장애는 반드시 발생한다”는 전제 하에 사전 훈련</strong>으로 복원력을 높이는 SRE 실천이며, MSA·클라우드 환경에서 단일 장애 지점(SPOF) 발견에 효과적.</li>
 </ul>
