@@ -783,31 +783,35 @@
       },
       {
         "id": "112",
-        "name": "3. AI 법적 이슈"
+        "name": "3. AI 리스크 (Artificial Intelligence Risk)"
       },
       {
         "id": "113",
-        "name": "[하위] 3-1. 인공지능 저작권 이슈"
+        "name": "4. AI 법적 이슈"
       },
       {
         "id": "114",
-        "name": "4. EU AI Act (유럽연합 인공지능법)"
+        "name": "[하위] 4-1. 인공지능 저작권 이슈"
       },
       {
         "id": "115",
-        "name": "5. AI 생성물 워터마크 (AI-Generated Content Watermark)"
+        "name": "5. EU AI Act (유럽연합 인공지능법)"
       },
       {
         "id": "116",
-        "name": "6. 인공지능 영향평가"
+        "name": "6. AI 생성물 워터마크 (AI-Generated Content Watermark)"
       },
       {
         "id": "117",
-        "name": "[하위] 6-1. 고영향 인공지능"
+        "name": "7. 인공지능 영향평가"
       },
       {
         "id": "118",
-        "name": "7. 허위정보 보안 (Disinformation Security)"
+        "name": "[하위] 7-1. 고영향 인공지능"
+      },
+      {
+        "id": "119",
+        "name": "8. 허위정보 보안 (Disinformation Security)"
       }
     ]
   },
@@ -3241,7 +3245,7 @@
       },
       {
         "id": "002",
-        "name": "1. EA(Enterprise Architecture)"
+        "name": "1. 엔터프라이즈 아키텍처 (Enterprise Architecture, EA)"
       },
       {
         "id": "003",

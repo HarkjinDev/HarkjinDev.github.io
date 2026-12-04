@@ -362,25 +362,25 @@
   {
     "domain": "AI",
     "fname": "ai",
-    "topic": "6. 인공지능 영향평가",
+    "topic": "7. 인공지능 영향평가",
     "mnemonic": "<필대/피작기/후공>"
   },
   {
     "domain": "AI",
     "fname": "ai",
-    "topic": "[하위] 6-1. 고영향 인공지능",
+    "topic": "[하위] 7-1. 고영향 인공지능",
     "mnemonic": "<에수원교/보의/수권공교>"
   },
   {
     "domain": "AI",
     "fname": "ai",
-    "topic": "7. 허위정보 보안 (Disinformation Security)",
+    "topic": "8. 허위정보 보안 (Disinformation Security)",
     "mnemonic": "<허오악>"
   },
   {
     "domain": "AI",
     "fname": "ai",
-    "topic": "7. 허위정보 보안 (Disinformation Security)",
+    "topic": "8. 허위정보 보안 (Disinformation Security)",
     "mnemonic": "<수검탐대>"
   },
   {
@@ -1442,6 +1442,12 @@
   {
     "domain": "BIZ/PM",
     "fname": "bizpm",
+    "topic": "1. 엔터프라이즈 아키텍처 (Enterprise Architecture, EA)",
+    "mnemonic": "<성업데서기>"
+  },
+  {
+    "domain": "BIZ/PM",
+    "fname": "bizpm",
     "topic": "2. ISP (Information Strategy Planning)",
     "mnemonic": "<사실디규/필시중/사기/클국하에민>"
   },
@@ -1684,6 +1690,12 @@
     "fname": "bizpm",
     "topic": "8. 공공SW사업 영향평가제",
     "mnemonic": "<기운민사종>"
+  },
+  {
+    "domain": "BIZ/PM",
+    "fname": "bizpm",
+    "topic": "1. 정보시스템 감리",
+    "mnemonic": "<예현조>"
   },
   {
     "domain": "BIZ/PM",

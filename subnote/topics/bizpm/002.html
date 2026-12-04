@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>1. EA(Enterprise Architecture)</title>
+  <title>1. 엔터프라이즈 아키텍처 (Enterprise Architecture, EA)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,39 +15,88 @@
   </style>
 </head>
 <body>
-<h4>1. EA(Enterprise Architecture)</h4>
+<h4><strong>1. 엔터프라이즈 아키텍처 (Enterprise Architecture, EA)</strong></h4>
 <ul>
-<li><strong>정의: </strong>조직의 전략적인 목표 및 정보자원 관리 목표를 도달하기 위하여 기업의 IT와 비즈니스 관계를 총괄하여 설명하는 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>청사진</strong></u></span></li>
-<li><strong>키워드</strong>: ZEAF(자크만), TOGAF, FEAF, PRM, BRM, SRM, DRM, TRM, SRM, EAMS</li>
+<li><strong>정의:</strong> 기업의 비즈니스와 정보시스템 구성요소를 전사수준에서 식별하고, 업무 및 관리 프로세스와 정보기술
+간의 관계를 표현한 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>청사진</strong></u></span></li>
+<li><strong>키워드:</strong> 업무·데이터·응용·기술 아키텍처, AS-IS, TO-BE, 참조모델, TOGAF, ZEAF(자크만), FEAF, BRM, DRM, SRM, TRM, PRM</li>
 <li><strong>분류</strong>: IT 전략/기획</li>
-<li><strong>EA Framework 구성요소:</strong><div class="table-scroll"><table>
-<tr><th><strong>구성요소</strong></th><th><strong>내용 (요약)</strong></th><th><strong>관련모델 및 특징</strong></th></tr>
-<tr><td><strong>IT Governance</strong></td><td>IT 통제력 제고 및 비즈니스 목표와의 정합성 관리</td><td>Control, Compliance, Alignment</td></tr>
-<tr><td><strong>Business Architecture</strong></td><td>경영전략 기반의 조직·프로세스 정의 및 IT 연결</td><td>PRM(성과), BRM(업무)</td></tr>
-<tr><td><strong>Application Architecture</strong></td><td>업무 지원 애플리케이션 식별 및 연관 구조 체계화</td><td>SRM(서비스 컴포넌트)</td></tr>
-<tr><td><strong>Data Architecture</strong></td><td>데이터 구조 정의 및 영역별(운영/정보계 등) 분류</td><td>DRM(데이터)</td></tr>
-<tr><td><strong>Technical Architecture</strong></td><td>타 아키텍처 요건을 지원하는 기술 인프라 체계 정의</td><td>TRM(기술)</td></tr>
-<tr><td><strong>Security Architecture</strong></td><td>보안 정책·원칙 및 보안 프레임워크·모델 정의</td><td>SRM(보안)</td></tr>
-<tr><td><strong>RM(Reference Model)</strong></td><td>참조모델 및 표준 사례 활용</td><td>-</td></tr>
-<tr><td><strong>SP(Standard Profile)</strong></td><td>각 RM에 대한 표준 지침 제공</td><td>-</td></tr>
+<li><strong>EA 구성요소:</strong><div class="table-scroll"><table>
+<tr><th>분류</th><th>구성요소</th><th>설명</th></tr>
+<tr><td><strong>EA 방향성</strong></td><td>EA 비전</td><td>EA 도입 목적과 목표 정의</td></tr>
+<tr><td></td><td>EA 전략</td><td>EA의 체계적 도입을 위한 로드맵</td></tr>
+<tr><td></td><td>EA 프레임워크</td><td>EA를 체계화하기 위한 도구</td></tr>
+<tr><td><strong>EA 정보</strong></td><td>현행 아키텍처</td><td>현재 업무기능·데이터·응용시스템·정보기술 정리</td></tr>
+<tr><td></td><td>목표 아키텍처</td><td>미래 업무기능·데이터·응용시스템·정보기술의 개선 방향 정의</td></tr>
+<tr><td></td><td>참조모델</td><td>조직의 정보자원을 공통 기준으로 분류하고 표준화하는 참조체계</td></tr>
+<tr><td><strong>EA 관리 기반</strong></td><td>EA 관리체계</td><td>EA 정보 관리 조직·인력·업무절차 정립</td></tr>
+<tr><td></td><td>EA 관리시스템</td><td>EA 정보 관리를 위한 자동화 시스템</td></tr>
 </table></div>
 </li>
-<li><strong>EA 구축 절차:</strong><div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>구축절차</strong></th><th><strong>내용</strong></th></tr>
-<tr><td><strong>EA 기반 ISP/BPR</strong></td><td>EA Framework 정의</td><td>ZEAF, FEAF, TOGAF 등 참조 프레임워크 정의</td></tr>
-<tr><td></td><td>EA Matrix 정의</td><td>TO-BE BA, AA, DA, TA 산출물 정의</td></tr>
-<tr><td></td><td>BPR/ISP 산출물</td><td>정보시스템 구축계획서 및 TO-BE 모델 수립</td></tr>
-<tr><td><strong>EAMS 개발</strong></td><td>EAMS 요건정의</td><td>EA 산출물 관리를 위한 요구사항 정의</td></tr>
-<tr><td></td><td>Repository 구축</td><td>시스템별 산출물을 EA 요건에 맞춰 커스터마이징</td></tr>
-<tr><td></td><td>Interface Architecture</td><td>타 시스템과의 연동 방안 정의</td></tr>
-<tr><td></td><td>EA Portal 구축</td><td>사용자 접근성 향상 및 산출물 형상관리</td></tr>
-<tr><td></td><td>EA 관리체계 정의</td><td>영역별(BA, AA, DA, TA) 관리 조직 구성</td></tr>
-<tr><td><strong>EA 활용</strong></td><td>EA 확산</td><td>EAMS 연계 범위 확대 (IT자산관리, PMS 등)</td></tr>
-<tr><td></td><td>EA 거버넌스 최적화</td><td>아키텍처 관리 조직 구성 및 운영 프로세스 실행</td></tr>
+<li><strong>EA 5대 참조모델: </strong><span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;성업데서기&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>EA/ITA</th><th>참조모델</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td>BA(업무)</td><td>PRM (성과참조모델)</td><td>정보화 성과·품질 측정체계 정의</td><td>성과 관리</td></tr>
+<tr><td></td><td>BRM (업무참조모델)</td><td>업무 기능·활동을 공통 기준으로 분류</td><td>업무 표준화</td></tr>
+<tr><td>DA(데이터)</td><td>DRM (데이터참조모델)</td><td>데이터 분류·구조·표준체계 정의</td><td>데이터 재사용</td></tr>
+<tr><td>AA(응용)</td><td>SRM (서비스참조모델)</td><td>응용서비스·컴포넌트 분류</td><td>서비스 재사용</td></tr>
+<tr><td>TA(기술)</td><td>TRM (기술참조모델)</td><td>기술·인프라·표준 분류체계 정의</td><td>기술 표준화</td></tr>
 </table></div>
 </li>
-<li><strong>EA Framework 유형:</strong> ZEAF(자크만), TOGAF(미국 표준연합), FEAF(미연방정부)</li>
-<li><strong>EA 핵심 산출물:</strong> 아키텍처 모델, 프로그램, 로드맵, 참조모델, 원칙, 표준 가이드</li>
+<li><strong>EA 참조모델 구축 프로세스:</strong><div class="table-scroll"><table>
+<tr><th>단계</th><th>수행 절차</th><th>주요 활동</th></tr>
+<tr><td><strong>① 기본구조 설계</strong></td><td>참조모델 기본구조 설계</td><td>엔티티·인터페이스 정의, 참조모델 구조 결정</td></tr>
+<tr><td><strong>② 서비스 정의</strong></td><td>서비스 식별·분석</td><td>API 서비스·도메인 선정, 기존 참조모델 비교, 하위 서비스 선정</td></tr>
+<tr><td><strong>③ 표준 선정 및 대응</strong></td><td>표준 매핑</td><td>표준목록 구성, 참조모델과 기술표준 연계</td></tr>
+<tr><td><strong>④ 프로파일링</strong></td><td>운영환경 프로파일링</td><td>운영환경 분석, 기술·서비스 프로파일 구성</td></tr>
+<tr><td><strong>⑤ 제품 선정 및 대응</strong></td><td>제품 매핑</td><td>제품목록 구성, 참조모델과 실제 제품 연계</td></tr>
+</table></div>
+</li>
+<li><strong>EA 주요 프레임워크 비교:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>TOGAF</th><th>Zachman(ZEAF)</th><th>FEAF</th></tr>
+<tr><td><strong>목적</strong></td><td>EA 개발·운영 방법론</td><td>아키텍처 분류체계</td><td>연방정부 EA 표준화</td></tr>
+<tr><td><strong>핵심 구조</strong></td><td>ADM 기반 개발 절차</td><td>6×6 분류 매트릭스</td><td>공통 참조모델·지침</td></tr>
+<tr><td><strong>주요 관점</strong></td><td>아키텍처 개발·거버넌스</td><td>대상·관점별 구조화</td><td>기관 간 통합·표준화</td></tr>
+<tr><td><strong>강점</strong></td><td>체계적 개발 프로세스</td><td>아키텍처 누락 방지</td><td>공공 정보자원 연계</td></tr>
+<tr><td><strong>주요 활용</strong></td><td>기업 EA 구축</td><td>아키텍처 분석·분류</td><td>미국 연방정부 EA</td></tr>
+</table></div>
+</li>
+<li><strong>EA 프레임워크 구성요소:</strong><div class="table-scroll"><table>
+<tr><th>종류</th><th>내용</th></tr>
+<tr><td><strong>EA 정책</strong></td><td>ITA 비전·원칙 정의</td></tr>
+<tr><td><strong>EA 매트릭스 (현행/목표 아키텍처)</strong></td><td>아키텍처 수립, 현행 아키텍처 분석, 목표 아키텍처 정립, EA 정보 정의·공유</td></tr>
+<tr><td><strong>EA 참조모델</strong></td><td>아키텍처 지원·방향성 관리, EA 준수 평가 지침 개발</td></tr>
+<tr><td><strong>EA 관리체계</strong></td><td>아키텍처 평가·개선, EA 운영 조직 관리, EA 관련 요구사항 관리</td></tr>
+<tr><td><strong>EA 지침서</strong></td><td>EA 산출물·표준 관리 방향 정의, 표준·방향성 준수 여부 평가</td></tr>
+<tr><td><strong>EA 핵심 산출물</strong></td><td>아키텍처 모델, 프로그램, 로드맵, 참조모델, 원칙, 표준 가이드</td></tr>
+</table></div>
+</li>
+<li><strong>범정부 EA: </strong>정부기관의 업무와 정보자원을 통합·표준화하여 공동 활용하는 체계<div class="table-scroll"><table>
+<tr><th>구성요소</th><th>주요 기능</th><th>핵심</th></tr>
+<tr><td>법적 근거</td><td>「전자정부법」 제45조~제48조</td><td>「정보기술아키텍처 도입·운영 지침」</td></tr>
+<tr><td>기본계획·추진체계</td><td>범정부 EA 구축 방향·추진전략 수립</td><td>정책·전략</td></tr>
+<tr><td>참조모델</td><td>업무·데이터·서비스·기술·성과 분류</td><td>공통 표준</td></tr>
+<tr><td>아키텍처 정보</td><td>기관별 업무·시스템·데이터·기술 현황 관리</td><td>정보자원 관리</td></tr>
+<tr><td>EA 관리체계</td><td>담당 조직·역할·절차·변경관리</td><td>거버넌스</td></tr>
+<tr><td>범정부 EA 포털</td><td>EA 정보 등록·공유·조회·활용</td><td>공동 활용</td></tr>
+</table></div>
+</li>
+<li><strong>범정부 EA 메타모델: </strong>범정부 정보자원의 구성요소와 상호관계를 표준화하여 정의한 모델<div class="table-scroll"><table>
+<tr><th>구분</th><th>관리 대상</th><th>핵심</th></tr>
+<tr><td>예산·계획관리</td><td>실행계획·예산·정보화 수요</td><td>투자계획</td></tr>
+<tr><td>사업관리</td><td>정보화사업·사전협의·계약</td><td>중복투자 방지</td></tr>
+<tr><td>자원관리</td><td>정보시스템·HW·SW·클라우드</td><td>정보자원 최적화</td></tr>
+<tr><td>성과관리</td><td>운영성과·정보화 추진역량</td><td>투자성과 관리</td></tr>
+</table></div>
+</li>
+<li><strong>범정부 EA 관리 영역:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>주요 관리 대상</th><th>핵심</th></tr>
+<tr><td>업무 아키텍처 (BA)</td><td>정부 업무기능·프로세스·조직</td><td>업무 통합</td></tr>
+<tr><td>데이터 아키텍처 (DA)</td><td>공공데이터·데이터 구조·연계</td><td>데이터 표준</td></tr>
+<tr><td>응용 아키텍처 (AA)</td><td>행정정보시스템·공통서비스</td><td>시스템 재사용</td></tr>
+<tr><td>기술 아키텍처 (TA)</td><td>서버·DBMS·네트워크·기술표준</td><td>기술 표준</td></tr>
+<tr><td>보안 아키텍처 (SA)</td><td>인증·접근통제·정보보호체계</td><td>보안 일관성</td></tr>
+</table></div>
+</li>
 </ul>
 
 </body>
