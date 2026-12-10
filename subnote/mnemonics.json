@@ -1874,6 +1874,12 @@
   {
     "domain": "DS",
     "fname": "ds",
+    "topic": "2027년 가트너 10대 전략 기술 트렌드",
+    "mnemonic": "<대음월/컨하신자/소일웻>"
+  },
+  {
+    "domain": "DS",
+    "fname": "ds",
     "topic": "3. 온톨로지(Ontology)",
     "mnemonic": "<개속관계공>"
   },

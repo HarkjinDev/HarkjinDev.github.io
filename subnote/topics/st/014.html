@@ -18,15 +18,15 @@
 <h4>11. <strong>잭나이프 기법 (Jackknife Resampling)</strong></h4>
 <ul>
 <li><strong>정의:</strong> 표본을 하나씩 제외해 통계량을 반복 계산하고 편향과 분산을 추정하는 기법</li>
-<li><strong>키워드:</strong> Resampling, 결정적 재표본추출, 하나씩 제외법, 편향, 분산, 표준오차, 의사값</li>
+<li><strong>키워드:</strong> 재표본, Leave-One-Out 표본, 비모수성, 편향 보정, 분산 추정, 표준오차</li>
 <li><strong>분류</strong>: 통계 기초</li>
 <li><strong>잭나이프 수행 절차:</strong><div class="table-scroll"><table>
-<tr><th>단계</th><th>수행 절차</th><th>주요 활동</th><th>핵심</th></tr>
-<tr><td><strong>1. 표본 선정</strong></td><td>Sample Selection</td><td>원본 데이터 n개 확보</td><td>표본 구성</td></tr>
-<tr><td><strong>2. 관측값 제외</strong></td><td>Leave-one-out</td><td>관측값 1개씩 순차 제외</td><td>개별 제외</td></tr>
-<tr><td><strong>3. 재표본 생성</strong></td><td>Resampling</td><td>n-1개 데이터로 n개 재표본 생성</td><td>표본 재구성</td></tr>
-<tr><td><strong>4. 통계량 계산</strong></td><td>Statistic Calculation</td><td>각 재표본의 통계량 산출</td><td>반복 계산</td></tr>
-<tr><td><strong>5. 오차 추정</strong></td><td>Estimation</td><td>통계량 변동으로 편향·분산 추정</td><td>신뢰성 평가</td></tr>
+<tr><th>단계</th><th>주요 활동</th><th>핵심</th></tr>
+<tr><td><strong>1. 표본 선정</strong></td><td>원본 데이터 n개 확보</td><td>표본 구성</td></tr>
+<tr><td><strong>2. 관측값 제외</strong></td><td>관측값 1개씩 순차 제외</td><td>개별 제외</td></tr>
+<tr><td><strong>3. 재표본 생성</strong></td><td>n-1개 데이터로 n개 재표본 생성</td><td>표본 재구성</td></tr>
+<tr><td><strong>4. 통계량 계산</strong></td><td>각 재표본의 통계량 산출</td><td>반복 계산</td></tr>
+<tr><td><strong>5. 오차 추정</strong></td><td>통계량 변동으로 편향·분산·표준오차 추정</td><td>신뢰성 평가</td></tr>
 </table></div>
 </li>
 <li><strong>잭나이프 유형:</strong><div class="table-scroll"><table>

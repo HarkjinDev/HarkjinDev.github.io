@@ -145,6 +145,7 @@
 </ul>
 <h4>3. 표본추출</h4>
 <ul>
+<li><strong>정의:</strong> 모집단의 특성을 추정하기 위해 일부 관측 대상을 선정하는 기법</li>
 <li><strong>표본:</strong> 모집단 일부를 추출해 모집단의 성질을 추측하는 근거가 되는 자료</li>
 <li><strong>표본추출 방법: </strong><span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;단계층집/판편할유눈&gt;</strong></span><div class="table-scroll"><table>
 <tr><th>구분</th><th>방법</th><th>설명</th><th>핵심</th></tr>
@@ -159,8 +160,41 @@
 <tr><td></td><td>눈덩이추출 (Snowball Sampling)</td><td>응답자 소개로 연쇄 추출</td><td>소수→확장</td></tr>
 </table></div>
 </li>
-<li>표본 추출 절차, 확률/비확률 추출 기법 비교  <span style="background:#fbf3db;border-radius:3px;padding:1px 3px">// 추가 필요</span></li>
+<li><strong>표본추출 절차: </strong><div class="table-scroll"><table>
+<tr><th>단계</th><th>주요 활동</th><th>핵심</th></tr>
+<tr><td>① 모집단 정의</td><td>조사 목적·대상·범위 설정</td><td>대상 정의</td></tr>
+<tr><td>② 표본추출틀 결정</td><td>모집단 목록 확보·정비</td><td>추출 기반</td></tr>
+<tr><td>③ 추출방법 결정</td><td>확률·비확률추출 기법 선정</td><td>방법 선정</td></tr>
+<tr><td>④ 표본크기 결정</td><td>신뢰수준·허용오차·변동성 고려</td><td>규모 산정</td></tr>
+<tr><td>⑤ 표본추출 수행</td><td>선정된 기법에 따라 표본 추출</td><td>데이터 확보</td></tr>
+<tr><td>⑥ 표본 검증</td><td>대표성·편향·응답률 검토</td><td>표본 신뢰성</td></tr>
+</table></div>
+</li>
+<li><strong>확률추출과 비확률추출 비교:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>확률추출 </th><th>비확률추출 </th></tr>
+<tr><td>추출 기준</td><td>확률적·무작위 선정</td><td>주관적·목적 기반 선정</td></tr>
+<tr><td>추출 확률</td><td>알려진 양의 선택 확률</td><td>선택 확률 산정 곤란</td></tr>
+<tr><td>대표성</td><td>적절한 설계 시 확보 유리</td><td>대표성 확보 제한</td></tr>
+<tr><td>표본편향</td><td>선택 편향 최소화 가능</td><td>선택 편향 발생 가능성 높음</td></tr>
+<tr><td>표본오차</td><td>표본설계 기반 추정 가능</td><td>표본설계 기반 추정 곤란</td></tr>
+<tr><td>통계적 추론</td><td>모집단 일반화에 유리</td><td>추가 가정 없이 일반화 곤란</td></tr>
+<tr><td>비용·시간</td><td>상대적으로 높음</td><td>상대적으로 낮음</td></tr>
+<tr><td>표본추출틀</td><td>일반적으로 필요</td><td>필수 아님</td></tr>
+<tr><td>활용 분야</td><td>여론조사·통계조사</td><td>탐색적 연구·심층 인터뷰</td></tr>
+<tr><td>대표 기법</td><td>단순·계통·층화·집락</td><td>판단·편의·할당·유의·눈덩이</td></tr>
+<tr><td>핵심</td><td>통계적 대표성</td><td>조사 효율성</td></tr>
+</table></div>
+</li>
+<li><strong>확률추출 기법별 장단점:</strong><div class="table-scroll"><table>
+<tr><th>기법</th><th>장점</th><th>단점</th></tr>
+<tr><td>단순확률추출</td><td>단순한 설계·통계적 추론 용이</td><td>모집단 전체 목록 필요</td></tr>
+<tr><td>계통추출</td><td>추출 절차 간편·균등한 분포</td><td>모집단 주기성에 따른 편향</td></tr>
+<tr><td>층화확률추출</td><td>계층별 대표성·추정 정밀도 향상</td><td>계층 분류정보 필요</td></tr>
+<tr><td>집락추출</td><td>조사 비용·시간 절감</td><td>집락 내 유사성으로 오차 증가 가능</td></tr>
+</table></div>
+</li>
 </ul>
+<p>- <strong>인사이트:</strong> 모집단의 이질성과 조사 목적에 따라 추출 기법을 선정하고, 신뢰수준·허용오차·설계효과를 고려하여 표본크기를 산정해야 함. AI 학습데이터 구축 시 소수집단의 대표성 확보와 표본편향 검증을 병행해야 함.</p>
 <h4>4. 추론통계 (Inferential Statistics)</h4>
 <ul>
 <li><strong>정의</strong>: 표본 데이터로부터 모집단의 특성을 추정하고 검정하는 통계 방법</li>
@@ -321,9 +355,9 @@
 <li><strong>키워드</strong>: 내용타당도, 구인타당도, 기준타당도, 측정 정확성</li>
 <li><strong>분류</strong>: 통계 기초</li>
 <li><strong>유형</strong>:  <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;내구기&gt;</strong></span><ul>
-<li><strong>내용타당도(Content)</strong>: 측정 내용이 해당 개념을 충분히 반영하는지 (전문가 검토)</li>
-<li><strong>구인타당도(Construct)</strong>: 이론적 구성개념을 제대로 측정하는지 (요인분석)</li>
-<li><strong>기준타당도(Criterion)</strong>: 다른 기준 변수와의 상관관계로 검증</li>
+<li><strong>내용 타당도(Content)</strong>: 측정 내용이 해당 개념을 충분히 반영하는지 (전문가 검토)</li>
+<li><strong>구인 타당도(Construct)</strong>: 이론적 구성개념을 제대로 측정하는지 (요인분석)</li>
+<li><strong>기준 타당도(Criterion)</strong>: 다른 기준 변수와의 상관관계로 검증</li>
 </ul>
 </li>
 <li><strong>인사이트</strong>: 타당도는 <strong>"무엇을 측정하는가"</strong>, 신뢰도는 <strong>"얼마나 일관되게 측정하는가"</strong>. 타당도가 높아도 신뢰도가 낮으면 측정 결과는 무의미하다.</li>
@@ -344,15 +378,15 @@
 <h4>11. <strong>잭나이프 기법 (Jackknife Resampling)</strong></h4>
 <ul>
 <li><strong>정의:</strong> 표본을 하나씩 제외해 통계량을 반복 계산하고 편향과 분산을 추정하는 기법</li>
-<li><strong>키워드:</strong> Resampling, 결정적 재표본추출, 하나씩 제외법, 편향, 분산, 표준오차, 의사값</li>
+<li><strong>키워드:</strong> 재표본, Leave-One-Out 표본, 비모수성, 편향 보정, 분산 추정, 표준오차</li>
 <li><strong>분류</strong>: 통계 기초</li>
 <li><strong>잭나이프 수행 절차:</strong><div class="table-scroll"><table>
-<tr><th>단계</th><th>수행 절차</th><th>주요 활동</th><th>핵심</th></tr>
-<tr><td><strong>1. 표본 선정</strong></td><td>Sample Selection</td><td>원본 데이터 n개 확보</td><td>표본 구성</td></tr>
-<tr><td><strong>2. 관측값 제외</strong></td><td>Leave-one-out</td><td>관측값 1개씩 순차 제외</td><td>개별 제외</td></tr>
-<tr><td><strong>3. 재표본 생성</strong></td><td>Resampling</td><td>n-1개 데이터로 n개 재표본 생성</td><td>표본 재구성</td></tr>
-<tr><td><strong>4. 통계량 계산</strong></td><td>Statistic Calculation</td><td>각 재표본의 통계량 산출</td><td>반복 계산</td></tr>
-<tr><td><strong>5. 오차 추정</strong></td><td>Estimation</td><td>통계량 변동으로 편향·분산 추정</td><td>신뢰성 평가</td></tr>
+<tr><th>단계</th><th>주요 활동</th><th>핵심</th></tr>
+<tr><td><strong>1. 표본 선정</strong></td><td>원본 데이터 n개 확보</td><td>표본 구성</td></tr>
+<tr><td><strong>2. 관측값 제외</strong></td><td>관측값 1개씩 순차 제외</td><td>개별 제외</td></tr>
+<tr><td><strong>3. 재표본 생성</strong></td><td>n-1개 데이터로 n개 재표본 생성</td><td>표본 재구성</td></tr>
+<tr><td><strong>4. 통계량 계산</strong></td><td>각 재표본의 통계량 산출</td><td>반복 계산</td></tr>
+<tr><td><strong>5. 오차 추정</strong></td><td>통계량 변동으로 편향·분산·표준오차 추정</td><td>신뢰성 평가</td></tr>
 </table></div>
 </li>
 <li><strong>잭나이프 유형:</strong><div class="table-scroll"><table>
@@ -1471,7 +1505,7 @@ X \sim F(d_1, d_2)</td><td>- 두 집단의 분산 동일성 검정 (분산 분�
 <li><strong>Apriori 알고리즘:</strong>  모든 항목 집합에 대한 지지도를 계산하는 대신, 최소 지지도 이상의 빈발항목집합만을 찾아내서 연관규칙을 계산하는 기법</li>
 <li><strong>연관규칙 탐색 원칙: </strong><ul>
 <li><strong>최소 지지도(minimum support)</strong> : 분석자가 정하는 최소한의 지지도</li>
-<li>최소 신뢰도(minimum confidence) : 분석자가 정하는 최소한의 신뢰도</li>
+<li><strong>최소 신뢰도(minimum confidence)</strong> : 분석자가 정하는 최소한의 신뢰도</li>
 <li>연관 분석(Association Analysis) 수행 단계<ul>
 <li>단계 1) 빈발항목집합의 생성 (Frequent Item Set Generation): 최소지지도(minimum support)를 만족하는 모든 빈발항목을 찾는 과정</li>
 <li>단계 2) 연관규칙의 생성 (Rule Generation): 단계 1에서 찾은 빈발항목집합을 바탕으로, 최소신뢰도(minimum confidence) 기준을 통과하는 모든 연관 규칙을 도출</li>
@@ -1554,9 +1588,9 @@ X \sim F(d_1, d_2)</td><td>- 두 집단의 분산 동일성 검정 (분산 분�
 <li><strong>키워드</strong>: 연결중심성, 매개중심성, 인접중심성</li>
 <li><strong>분류</strong>: 데이터 마이닝</li>
 <li><strong>3가지 중심성</strong>:<ul>
-<li><strong>연결중심성(Degree)</strong>: 직접 연결된 노드 수 → 영향력 측정</li>
-<li><strong>매개중심성(Betweenness)</strong>: 최단 경로 상 위치 빈도 → 정보 브로커 역할</li>
-<li><strong>인접중심성(Closeness)</strong>: 다른 노드까지 평균 거리의 역수 → 정보 전파 속도</li>
+<li><strong>연결 중심성(Degree)</strong>: 직접 연결된 노드 수 → 영향력 측정</li>
+<li><strong>매개 중심성(Betweenness)</strong>: 최단 경로 상 위치 빈도 → 정보 브로커 역할</li>
+<li><strong>인접 중심성(Closeness)</strong>: 다른 노드까지 평균 거리의 역수 → 정보 전파 속도</li>
 </ul>
 </li>
 <li><strong>인사이트</strong>: 3가지 중심성은 연결(양), 매개(위치), 인접(거리)로 다른 관점에서 중요도 측정. SNS 인플루언서 분석, 감염병 핵심 노드 탐색에 활용.</li>
