@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 2-1. LLMOps</title>
+  <title>2. MLOps (Machine Learning Operations)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,34 +15,31 @@
   </style>
 </head>
 <body>
-<h4>[하위] 2-1. LLMOps</h4>
+<h4>2. MLOps (Machine Learning Operations)</h4>
 <ul>
+<li><strong>정의</strong>: ML모델의 개발과 운영을 통합해 학습·배포·모니터링을 자동화하는 관리체계</li>
+<li><strong>키워드</strong>: 파이프라인 자동화, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>피쳐 스토어</strong></u></span>, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>모델 서빙(Serving), 데이터 드리프트</strong></u></span>, 기술 부채 해소</li>
+<li><strong>분류</strong>: AI 운영/실무</li>
+<li><strong>핵심 기능</strong>:<ul>
+<li><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>CI/CD/CT</strong></u></span>: 지속적 통합, 배포, 그리고 AI만의 특징인 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><strong>지속적 학습(Continuous Training)</strong></span></li>
+<li><strong>Model Monitoring</strong>: 모델의 성능 저하(Drift) 감지 및 재학습 트리거</li>
+</ul>
+</li>
 <li><strong>구성요소: </strong><div class="table-scroll"><table>
-<tr><th>구분</th><th>항목</th><th>핵심</th></tr>
-<tr><td><strong>데이터</strong></td><td><strong>데이터 파이프라인</strong></td><td>데이터 자동화</td></tr>
-<tr><td></td><td><strong>벡터 스토어(Vector Store)</strong></td><td>임베딩 저장소</td></tr>
-<tr><td><strong>개발</strong></td><td><strong>프롬프트 레지스트리(Prompt Registry)</strong></td><td>프롬프트 버전관리</td></tr>
-<tr><td></td><td><strong>실험 관리(가중치, 파라미터 등)</strong></td><td>재현성 확보</td></tr>
-<tr><td></td><td><strong>모델 레지스트리</strong></td><td>모델 버전관리</td></tr>
-<tr><td><strong>배포·서빙</strong></td><td><strong>CI/CD 파이프라인</strong></td><td>배포 자동화</td></tr>
-<tr><td></td><td><strong>추론 서빙엔진(vLLM/TGI)</strong></td><td>고속 추론서빙</td></tr>
-<tr><td><strong>거버넌스</strong></td><td><strong>LLM 평가(Evaluation)</strong></td><td>응답품질 평가</td></tr>
-<tr><td></td><td><strong>가드레일(Guardrail)</strong></td><td>안전성 통제</td></tr>
-<tr><td></td><td><strong>비용·토큰 모니터링</strong></td><td>비용 가시성</td></tr>
-<tr><td><strong>인프라</strong></td><td><strong>오케스트레이션</strong></td><td>워크플로우 관리</td></tr>
-<tr><td></td><td><strong>컴퓨트 클러스터(GPU Cluster)</strong></td><td>GPU 자원풀</td></tr>
+<tr><th>구분</th><th>항목</th><th>설명</th><th>핵심</th></tr>
+<tr><td><strong>데이터</strong></td><td><strong>데이터 파이프라인</strong></td><td>데이터 수집·전처리·검증을 자동화하는 워크플로우</td><td>데이터 자동화</td></tr>
+<tr><td></td><td><strong>피처 스토어</strong></td><td>학습·서빙에 사용되는 피처를 중앙 관리</td><td>피처 재사용</td></tr>
+<tr><td><strong>개발</strong></td><td><strong>메타데이터 스토어</strong></td><td>하이퍼파라미터·메트릭·결과를 버전별로 기록·비교</td><td>재현성 확보</td></tr>
+<tr><td></td><td><strong>모델 레지스트리</strong></td><td>학습된 모델을 버전별로 등록·관리·승인하는 저장소</td><td>모델 버전관리</td></tr>
+<tr><td><strong>배포·서빙</strong></td><td><strong>CI/CD 파이프라인</strong></td><td>자동 학습·테스트·배포 수행</td><td>배포 자동화</td></tr>
+<tr><td></td><td><strong>모델 서빙</strong></td><td>학습된 모델을 API 형태로 실시간·배치 추론에 제공</td><td>추론 제공</td></tr>
+<tr><td><strong>거버넌스</strong></td><td><strong>모델 모니터링</strong></td><td>운영 중 모델의 성능·데이터 드리프트를 지속 감시</td><td>품질 유지</td></tr>
+<tr><td></td><td><strong>데이터 드리프트 감지</strong></td><td>학습·운영 데이터 분포 변화를 탐지하여 재학습 트리거</td><td>분포 변화감지</td></tr>
+<tr><td><strong>인프라</strong></td><td><strong>오케스트레이션</strong></td><td>파이프라인 전체 워크플로우 스케줄링·실행 관리</td><td>워크플로우 관리</td></tr>
+<tr><td></td><td><strong>컴퓨팅 클러스터</strong></td><td>학습·서빙 환경의 컨테이너·클러스터 자원 관리</td><td>자원 관리</td></tr>
 </table></div>
 </li>
-<li><strong>비교:</strong><div class="table-scroll"><table>
-<tr><th><strong>비교 항목</strong></th><th><strong>MLOps </strong></th><th><strong>LLMOps</strong></th></tr>
-<tr><td><strong>운영 대상</strong></td><td>정형/비정형 예측·분류 모델 </td><td>Foundation Model </td></tr>
-<tr><td><strong>개발/개선 방식</strong></td><td>데이터 학습, Feature Engineering</td><td>프롬프트 엔지니어링, RAG, PEFT/LoRA 파인튜닝</td></tr>
-<tr><td><strong>핵심 관리 자산</strong></td><td>데이터셋, 피처 스토어, 모델 가중치/아티팩트</td><td>프롬프트 템플릿, 벡터 DB(임베딩), 외부 툴 연동 체계, 가드레일</td></tr>
-<tr><td><strong>평가 지표</strong></td><td>정량적 수치(정밀도, 재현도, F1-Score, RMSE, AUC)</td><td>정성/의미론적 지표(ROUGE, BLEU, LLM-as-Judge, 환각률)</td></tr>
-<tr><td><strong>주요 장애/리스크</strong></td><td>Data Drift, Concept Drift, 오버피팅</td><td>환각, 프롬프트 인젝션, 토큰 비용 급증, 비결정성</td></tr>
-<tr><td><strong>대표적인 도구</strong></td><td>MLflow, Kubeflow, Weights &amp; Biases, Feast</td><td>LangChain, LlamaIndex, Langfuse, Arize Phoenix, Guardrails AI</td></tr>
-</table></div>
-</li>
+<li><strong>인사이트</strong>: MLOps의 구성요소는 데이터→학습→배포→모니터링의 전체 ML 라이프사이클을 자동화·체계화하는 데 초점을 두며, 단순 배포를 넘어 데이터의 변화(Concept Drift)를 실시간 감지하여 모델의 생명주기(Lifecycle)읲 모니터링이 운영 안정성의 핵심 축</li>
 </ul>
 
 </body>
