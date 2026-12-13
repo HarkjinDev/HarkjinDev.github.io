@@ -3235,10 +3235,14 @@
       },
       {
         "id": "082",
-        "name": "4. 엣지 컴퓨팅 (Edge Computing)"
+        "name": "[하위] 3-3. AI 슈퍼컴퓨팅 플랫폼 (AI Supercomputing Platform)"
       },
       {
         "id": "083",
+        "name": "4. 엣지 컴퓨팅 (Edge Computing)"
+      },
+      {
+        "id": "084",
         "name": "5. 인터미턴트 컴퓨팅 (Intermittent Computing)"
       }
     ]

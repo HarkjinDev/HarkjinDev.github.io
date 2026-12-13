@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>5. 인터미턴트 컴퓨팅 (Intermittent Computing)</title>
+  <title>4. 엣지 컴퓨팅 (Edge Computing)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,34 +15,33 @@
   </style>
 </head>
 <body>
-<h4>5. 인터미턴트 컴퓨팅 (Intermittent Computing)</h4>
+<h4>4. 엣지 컴퓨팅 (Edge Computing)</h4>
 <ul>
-<li><strong>정의</strong>: Energy Harvesting 기반 장치가 전력 공급이 불연속적·간헐적인 환경에서도 연산을 완료할 수 있도록 하는 컴퓨팅 기법</li>
-<li><strong>키워드</strong>: 에너지 하베스팅, 체크포인팅, 비휘발성 메모리(NVM, FRAM), 태양광·RF 에너지, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>배터리리스 IoT,</strong></u></span> 진행 보장</li>
+<li><strong>정의</strong>: 데이터 발생지점 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>인근의 분산노드에서 처리</strong></u></span>해 지연을 최소화하는 컴퓨팅패러다임</li>
+<li><strong>키워드</strong>: 저지연, MEC(Multi-access Edge Computing), ESTI MEC, Fog Computing, IoT, 5G, 오프로딩, 분산처리</li>
 <li><strong>분류</strong>: 고가용성 인프라</li>
-<li><strong>등장 배경 및 특성</strong>:<div class="table-scroll"><table>
-<tr><th>항목</th><th>내용</th></tr>
-<tr><td>등장 배경</td><td>IoT 극소형 기기의 배터리 교체 불가 환경 (의료 삽입형, 환경 센서 등)</td></tr>
-<tr><td>전원 특성</td><td>태양광·RF·진동 등 주변 에너지 수확 → 간헐적·불규칙 전력 공급</td></tr>
-<tr><td>핵심 문제</td><td>연산 중 전력 중단(Power Failure) → 메모리 상태 손실, 연산 미완료</td></tr>
+<li><strong>클라우드 vs 엣지 비교</strong>:<div class="table-scroll"><table>
+<tr><th>구분</th><th>클라우드 컴퓨팅</th><th>엣지 컴퓨팅</th></tr>
+<tr><td>처리 위치</td><td>중앙 데이터센터</td><td>데이터 발생 근처</td></tr>
+<tr><td>지연(Latency)</td><td>수십~수백 ms</td><td>1~10 ms</td></tr>
+<tr><td>대역폭 소비</td><td>높음 (모든 데이터 전송)</td><td>낮음 (현장 전처리 후 요약 전송)</td></tr>
+<tr><td>보안</td><td>집중 관리 용이</td><td>분산으로 공격 면적 증가</td></tr>
+<tr><td>적합 워크로드</td><td>배치처리, 대용량 분석</td><td>실시간 제어, 자율주행, AR/VR</td></tr>
 </table></div>
 </li>
-<li><strong>핵심 기술</strong>:<div class="table-scroll"><table>
-<tr><th>기술</th><th>설명</th></tr>
-<tr><td><strong>체크포인팅 (Checkpointing)</strong></td><td>연산 상태를 비휘발성 메모리(FRAM/NVM)에 저장, 전력 복구 후 재개</td></tr>
-<tr><td><strong>원자적 섹션 (Atomic Section)</strong></td><td>전력 중단이 허용되지 않는 임계 코드 구간 보호</td></tr>
-<tr><td><strong>작업 분할 (Task Decomposition)</strong></td><td>긴 연산을 에너지 예산 내 실행 가능한 소단위로 분해</td></tr>
-<tr><td><strong>진행 보장 (Progress Guarantee)</strong></td><td>시스템이 결국 완료됨을 보장하는 프로그래밍 모델</td></tr>
-</table></div>
-</li>
-<li><strong>엣지/IoT와의 관계</strong>:<ul>
-<li>엣지 컴퓨팅이 안정적 전원을 전제하는 반면, 인터미턴트 컴퓨팅은 <strong>전원 자체가 불안정한 극한 환경</strong>을 대상</li>
-<li>배터리리스(Batteryless) IoT 실현을 위한 핵심 기반 기술</li>
+<li><strong>엣지 계층 구조</strong>:<ul>
+<li><strong>디바이스 엣지:</strong> 센서·IoT 기기 자체 처리 (TinyML)</li>
+<li><strong>근접 엣지 (Near Edge): </strong>게이트웨이·기지국 수준 (MEC 서버)</li>
+<li><strong>원격 엣지 (Far Edge):</strong> 지역 소규모 DC, 클라우드 연동</li>
 </ul>
 </li>
-<li><strong>인사이트</strong>: 인터미턴트 컴퓨팅의 차별점은 <strong>전력 중단을 예외가 아닌 정상 조건으로 설계</strong>한다는 점이며, 비휘발성 메모리 기반 <strong>체크포인팅과 진행 보장 프로그래밍 모델</strong>이 핵심 해결 수단임을 강조.</li>
+<li><strong>주요 표준 및 기술</strong>:<ul>
+<li><strong>ETSI MEC:</strong> 5G 기지국 근처 엣지 서버에 컴퓨팅 배치 표준</li>
+<li><strong>Fog Computing:</strong> 엣지~클라우드 계층 간 중간 처리 계층 (Cisco 제안)</li>
 </ul>
-</body>
-</html>
+</li>
+<li><strong>인사이트</strong>: 엣지 컴퓨팅의 핵심 가치는 <strong>지연 감소 + 대역폭 절감 + 데이터 주권(Data Sovereignty) 확보</strong>이며, 5G MEC와 결합하여 <strong>자율주행·스마트팩토리·실시간 영상분석</strong> 등 초저지연 서비스를 가능하게 함을 서술.</li>
+</ul>
+
 </body>
 </html>
