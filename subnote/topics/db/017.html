@@ -36,6 +36,23 @@
 </table></div>
 </li>
 <li><strong>성능 향상 기법</strong>: 조인 컬럼에 인덱스 생성, 결과셋이 작은 테이블을 드라이빙 테이블로 설정</li>
+<li><strong>조인과 서브쿼리 비교</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>조인 (JOIN)</th><th>서브쿼리 (Subquery)</th></tr>
+<tr><td><strong>개념</strong></td><td>둘 이상의 테이블을 연결하여 조회</td><td>SQL문 내부에 다른 SQL문을 포함</td></tr>
+<tr><td>목적</td><td>테이블 간 데이터 결합</td><td>조건·중간 결과 생성</td></tr>
+<tr><td>처리 방식</td><td>테이블 간 조인 조건 기반 결합</td><td>내부 질의 결과를 외부 질의에서 활용</td></tr>
+<tr><td>접근 관점</td><td>관계 중심</td><td>질의 중첩 중심</td></tr>
+<tr><td>주요 유형</td><td>INNER, OUTER, CROSS, SELF</td><td>스칼라, 인라인 뷰, 중첩 서브쿼리</td></tr>
+<tr><td>종속성</td><td>조인 조건에 따른 테이블 연결</td><td>상관·비상관 서브쿼리로 구분</td></tr>
+<tr><td>주요 연산</td><td>Nested Loop, Sort Merge, Hash Join</td><td>IN, EXISTS, ANY, ALL</td></tr>
+<tr><td>결과 반환</td><td>결합된 행과 컬럼 반환</td><td>단일값·다중행·테이블 반환</td></tr>
+<tr><td>가독성</td><td>다중 테이블 결합 시 복잡</td><td>단계별 질의 표현에 유리</td></tr>
+<tr><td>성능</td><td>대량 데이터 결합에 유리할 수 있음</td><td>존재 여부·조건 검색에 유리할 수 있음</td></tr>
+<tr><td>최적화</td><td>조인 순서·방식·인덱스 활용</td><td>서브쿼리 Unnesting·Semi Join 변환</td></tr>
+<tr><td>활용</td><td>연관 테이블 통합 조회</td><td>조건 검색·집계·존재 여부 확인</td></tr>
+<tr><td><strong>핵심</strong></td><td><strong>테이블 간 결합</strong></td><td><strong>질의 내 질의</strong></td></tr>
+</table></div>
+</li>
 <li><strong>인사이트</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>OUTER JOIN은 NULL 처리 로직이 필요</strong></u></span>하며, 대용량 테이블 JOIN 시 실행계획을 반드시 확인하여 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>Full Table Scan 여부를 검토</strong></u></span>해야 함</li>
 </ul>
 <hr/>

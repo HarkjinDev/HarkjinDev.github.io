@@ -333,6 +333,18 @@
     "domain": "AI",
     "fname": "ai",
     "topic": "1. AI 윤리 (AI Ethics) 및 신뢰성",
+    "mnemonic": "<인사인/존공지>"
+  },
+  {
+    "domain": "AI",
+    "fname": "ai",
+    "topic": "1. AI 윤리 (AI Ethics) 및 신뢰성",
+    "mnemonic": "<인프공책/안투신>"
+  },
+  {
+    "domain": "AI",
+    "fname": "ai",
+    "topic": "1. AI 윤리 (AI Ethics) 및 신뢰성",
     "mnemonic": "<인사기/준공합>"
   },
   {
@@ -1874,7 +1886,7 @@
   {
     "domain": "DS",
     "fname": "ds",
-    "topic": "2027년 가트너 10대 전략 기술 트렌드",
+    "topic": "1. 2027년 가트너 10대 전략 기술 트렌드",
     "mnemonic": "<대음월/컨하신자/소일웻>"
   },
   {
