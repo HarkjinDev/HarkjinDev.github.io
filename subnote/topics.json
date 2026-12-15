@@ -5,7 +5,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1] DB 기초"
+        "name": "[Part 1] DB 기초",
+        "random": false
       },
       {
         "id": "002",
@@ -17,7 +18,8 @@
       },
       {
         "id": "004",
-        "name": "[Part 2] 데이터 모델링"
+        "name": "[Part 2] 데이터 모델링",
+        "random": false
       },
       {
         "id": "005",
@@ -57,7 +59,8 @@
       },
       {
         "id": "014",
-        "name": "[Part 3] SQL"
+        "name": "[Part 3] SQL",
+        "random": false
       },
       {
         "id": "015",
@@ -73,7 +76,8 @@
       },
       {
         "id": "018",
-        "name": "[Part 4] 정규화"
+        "name": "[Part 4] 정규화",
+        "random": false
       },
       {
         "id": "019",
@@ -101,7 +105,8 @@
       },
       {
         "id": "025",
-        "name": "[Part 5] 무결성"
+        "name": "[Part 5] 무결성",
+        "random": false
       },
       {
         "id": "026",
@@ -117,7 +122,8 @@
       },
       {
         "id": "029",
-        "name": "[Part 6] 트랜잭션/병행제어"
+        "name": "[Part 6] 트랜잭션/병행제어",
+        "random": false
       },
       {
         "id": "030",
@@ -161,7 +167,8 @@
       },
       {
         "id": "040",
-        "name": "[Part 7] 인덱스/튜닝"
+        "name": "[Part 7] 인덱스/튜닝",
+        "random": false
       },
       {
         "id": "041",
@@ -197,7 +204,8 @@
       },
       {
         "id": "049",
-        "name": "[Part 8] 분산DB/파티셔닝"
+        "name": "[Part 8] 분산DB/파티셔닝",
+        "random": false
       },
       {
         "id": "050",
@@ -225,7 +233,8 @@
       },
       {
         "id": "056",
-        "name": "[Part 9] NoSQL"
+        "name": "[Part 9] NoSQL",
+        "random": false
       },
       {
         "id": "057",
@@ -237,7 +246,8 @@
       },
       {
         "id": "059",
-        "name": "[Part 10] 특수 DB"
+        "name": "[Part 10] 특수 DB",
+        "random": false
       },
       {
         "id": "060",
@@ -281,7 +291,8 @@
       },
       {
         "id": "070",
-        "name": "[Part 11] 데이터 거버넌스/품질/보안"
+        "name": "[Part 11] 데이터 거버넌스/품질/보안",
+        "random": false
       },
       {
         "id": "071",
@@ -321,7 +332,8 @@
       },
       {
         "id": "080",
-        "name": "[Part 12] 마이그레이션"
+        "name": "[Part 12] 마이그레이션",
+        "random": false
       },
       {
         "id": "081",
@@ -339,7 +351,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1] AI 개론"
+        "name": "[Part 1] AI 개론",
+        "random": false
       },
       {
         "id": "002",
@@ -355,7 +368,8 @@
       },
       {
         "id": "005",
-        "name": "[Part 2] 학습 및 최적화"
+        "name": "[Part 2] 학습 및 최적화",
+        "random": false
       },
       {
         "id": "006",
@@ -387,7 +401,8 @@
       },
       {
         "id": "013",
-        "name": "[Part 3] 지도학습 (Supervised Learning)"
+        "name": "[Part 3] 지도학습 (Supervised Learning)",
+        "random": false
       },
       {
         "id": "014",
@@ -419,7 +434,8 @@
       },
       {
         "id": "021",
-        "name": "[Part 4] 비지도학습 (Unsupervised Learning)"
+        "name": "[Part 4] 비지도학습 (Unsupervised Learning)",
+        "random": false
       },
       {
         "id": "022",
@@ -475,7 +491,8 @@
       },
       {
         "id": "035",
-        "name": "[Part 5] 신경망 (Neural Networks)"
+        "name": "[Part 5] 신경망 (Neural Networks)",
+        "random": false
       },
       {
         "id": "036",
@@ -515,7 +532,8 @@
       },
       {
         "id": "045",
-        "name": "[Part 6] 자연어 처리 (NLP) 및 핵심 기술"
+        "name": "[Part 6] 자연어 처리 (NLP) 및 핵심 기술",
+        "random": false
       },
       {
         "id": "046",
@@ -539,7 +557,8 @@
       },
       {
         "id": "051",
-        "name": "[Part 7] 생성형 AI 및 거대 언어 모델 (LLM)"
+        "name": "[Part 7] 생성형 AI 및 거대 언어 모델 (LLM)",
+        "random": false
       },
       {
         "id": "052",
@@ -619,7 +638,8 @@
       },
       {
         "id": "071",
-        "name": "[Part 8] 성능 평가/테스트"
+        "name": "[Part 8] 성능 평가/테스트",
+        "random": false
       },
       {
         "id": "072",
@@ -667,7 +687,8 @@
       },
       {
         "id": "083",
-        "name": "[Part 9] AI 응용 및 최신 기술 트렌드"
+        "name": "[Part 9] AI 응용 및 최신 기술 트렌드",
+        "random": false
       },
       {
         "id": "084",
@@ -727,7 +748,8 @@
       },
       {
         "id": "098",
-        "name": "[Part 10] AI 운영 및 실무 응용"
+        "name": "[Part 10] AI 운영 및 실무 응용",
+        "random": false
       },
       {
         "id": "099",
@@ -755,7 +777,8 @@
       },
       {
         "id": "105",
-        "name": "[Part 11] AI 윤리, 거버넌스 및 법제도"
+        "name": "[Part 11] AI 윤리, 거버넌스 및 법제도",
+        "random": false
       },
       {
         "id": "106",
@@ -825,7 +848,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 0] 정보보안"
+        "name": "[Part 0] 정보보안",
+        "random": false
       },
       {
         "id": "002",
@@ -833,7 +857,8 @@
       },
       {
         "id": "003",
-        "name": "[Part 1] 접근제어"
+        "name": "[Part 1] 접근제어",
+        "random": false
       },
       {
         "id": "004",
@@ -853,7 +878,8 @@
       },
       {
         "id": "008",
-        "name": "[Part 2] 암호학"
+        "name": "[Part 2] 암호학",
+        "random": false
       },
       {
         "id": "009",
@@ -953,7 +979,8 @@
       },
       {
         "id": "033",
-        "name": "[Part 3] 인증/신원관리"
+        "name": "[Part 3] 인증/신원관리",
+        "random": false
       },
       {
         "id": "034",
@@ -993,7 +1020,8 @@
       },
       {
         "id": "043",
-        "name": "[Part 4] 네트워크 보안"
+        "name": "[Part 4] 네트워크 보안",
+        "random": false
       },
       {
         "id": "044",
@@ -1053,7 +1081,8 @@
       },
       {
         "id": "058",
-        "name": "[Part 5] 시스템/SW 보안"
+        "name": "[Part 5] 시스템/SW 보안",
+        "random": false
       },
       {
         "id": "059",
@@ -1097,7 +1126,8 @@
       },
       {
         "id": "069",
-        "name": "[Part 6] 위협/공격"
+        "name": "[Part 6] 위협/공격",
+        "random": false
       },
       {
         "id": "070",
@@ -1213,7 +1243,8 @@
       },
       {
         "id": "098",
-        "name": "[Part 7] 디지털 포렌식"
+        "name": "[Part 7] 디지털 포렌식",
+        "random": false
       },
       {
         "id": "099",
@@ -1245,7 +1276,8 @@
       },
       {
         "id": "106",
-        "name": "[Part 8] 특수 보안"
+        "name": "[Part 8] 특수 보안",
+        "random": false
       },
       {
         "id": "107",
@@ -1305,7 +1337,8 @@
       },
       {
         "id": "121",
-        "name": "[Part 9] 양자 보안"
+        "name": "[Part 9] 양자 보안",
+        "random": false
       },
       {
         "id": "122",
@@ -1317,7 +1350,8 @@
       },
       {
         "id": "124",
-        "name": "[Part 10] AI 보안"
+        "name": "[Part 10] AI 보안",
+        "random": false
       },
       {
         "id": "125",
@@ -1385,7 +1419,8 @@
       },
       {
         "id": "141",
-        "name": "[Part 11] 보안관리체계"
+        "name": "[Part 11] 보안관리체계",
+        "random": false
       },
       {
         "id": "142",
@@ -1417,7 +1452,8 @@
       },
       {
         "id": "149",
-        "name": "[Part 12] 개인정보보호"
+        "name": "[Part 12] 개인정보보호",
+        "random": false
       },
       {
         "id": "150",
@@ -1519,7 +1555,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1]. 네트워크 기초"
+        "name": "[Part 1]. 네트워크 기초",
+        "random": false
       },
       {
         "id": "002",
@@ -1591,7 +1628,8 @@
       },
       {
         "id": "019",
-        "name": "[Part 2]. LAN"
+        "name": "[Part 2]. LAN",
+        "random": false
       },
       {
         "id": "020",
@@ -1615,7 +1653,8 @@
       },
       {
         "id": "025",
-        "name": "[Part 3]. 프로토콜"
+        "name": "[Part 3]. 프로토콜",
+        "random": false
       },
       {
         "id": "026",
@@ -1655,7 +1694,8 @@
       },
       {
         "id": "035",
-        "name": "[Part 4]. 라우팅/주소체계"
+        "name": "[Part 4]. 라우팅/주소체계",
+        "random": false
       },
       {
         "id": "036",
@@ -1699,7 +1739,8 @@
       },
       {
         "id": "046",
-        "name": "[Part 5]. QoS"
+        "name": "[Part 5]. QoS",
+        "random": false
       },
       {
         "id": "047",
@@ -1723,7 +1764,8 @@
       },
       {
         "id": "052",
-        "name": "[Part 6]. 네트워크 가상화/SDN"
+        "name": "[Part 6]. 네트워크 가상화/SDN",
+        "random": false
       },
       {
         "id": "053",
@@ -1743,7 +1785,8 @@
       },
       {
         "id": "057",
-        "name": "[Part 7]. VPN"
+        "name": "[Part 7]. VPN",
+        "random": false
       },
       {
         "id": "058",
@@ -1767,7 +1810,8 @@
       },
       {
         "id": "063",
-        "name": "[Part 8]. 이동통신/무선"
+        "name": "[Part 8]. 이동통신/무선",
+        "random": false
       },
       {
         "id": "064",
@@ -1795,7 +1839,8 @@
       },
       {
         "id": "070",
-        "name": "[Part 9]. 차세대 네트워크"
+        "name": "[Part 9]. 차세대 네트워크",
+        "random": false
       },
       {
         "id": "071",
@@ -1833,7 +1878,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1]. SW공학 개론"
+        "name": "[Part 1]. SW공학 개론",
+        "random": false
       },
       {
         "id": "002",
@@ -1873,7 +1919,8 @@
       },
       {
         "id": "011",
-        "name": "[Part 2]. 프로그래밍"
+        "name": "[Part 2]. 프로그래밍",
+        "random": false
       },
       {
         "id": "012",
@@ -1909,7 +1956,8 @@
       },
       {
         "id": "020",
-        "name": "[Part 3]. 개발 방법론"
+        "name": "[Part 3]. 개발 방법론",
+        "random": false
       },
       {
         "id": "021",
@@ -1989,7 +2037,8 @@
       },
       {
         "id": "040",
-        "name": "[Part 4]. 요구공학"
+        "name": "[Part 4]. 요구공학",
+        "random": false
       },
       {
         "id": "041",
@@ -2021,7 +2070,8 @@
       },
       {
         "id": "048",
-        "name": "[Part 5]. 설계 원리/패턴"
+        "name": "[Part 5]. 설계 원리/패턴",
+        "random": false
       },
       {
         "id": "049",
@@ -2073,7 +2123,8 @@
       },
       {
         "id": "061",
-        "name": "[Part 6]. 소프트웨어 아키텍처"
+        "name": "[Part 6]. 소프트웨어 아키텍처",
+        "random": false
       },
       {
         "id": "062",
@@ -2149,7 +2200,8 @@
       },
       {
         "id": "080",
-        "name": "[Part 7]. 테스트(Test)"
+        "name": "[Part 7]. 테스트(Test)",
+        "random": false
       },
       {
         "id": "081",
@@ -2277,7 +2329,8 @@
       },
       {
         "id": "112",
-        "name": "[Part 8]. 형상관리/배포"
+        "name": "[Part 8]. 형상관리/배포",
+        "random": false
       },
       {
         "id": "113",
@@ -2341,7 +2394,8 @@
       },
       {
         "id": "128",
-        "name": "[Part 9]. 안전성 분석"
+        "name": "[Part 9]. 안전성 분석",
+        "random": false
       },
       {
         "id": "129",
@@ -2373,7 +2427,8 @@
       },
       {
         "id": "136",
-        "name": "[Part 10]. 오픈소스"
+        "name": "[Part 10]. 오픈소스",
+        "random": false
       },
       {
         "id": "137",
@@ -2403,7 +2458,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1]. 알고리즘 기초"
+        "name": "[Part 1]. 알고리즘 기초",
+        "random": false
       },
       {
         "id": "002",
@@ -2431,7 +2487,8 @@
       },
       {
         "id": "008",
-        "name": "[Part 2]. 선형 자료구조"
+        "name": "[Part 2]. 선형 자료구조",
+        "random": false
       },
       {
         "id": "009",
@@ -2467,7 +2524,8 @@
       },
       {
         "id": "017",
-        "name": "[Part 3]. 비선형 자료구조"
+        "name": "[Part 3]. 비선형 자료구조",
+        "random": false
       },
       {
         "id": "018",
@@ -2515,7 +2573,8 @@
       },
       {
         "id": "029",
-        "name": "[Part 4]. 정렬 알고리즘"
+        "name": "[Part 4]. 정렬 알고리즘",
+        "random": false
       },
       {
         "id": "030",
@@ -2543,7 +2602,8 @@
       },
       {
         "id": "036",
-        "name": "[Part 5]. 그래프 탐색"
+        "name": "[Part 5]. 그래프 탐색",
+        "random": false
       },
       {
         "id": "037",
@@ -2567,7 +2627,8 @@
       },
       {
         "id": "042",
-        "name": "[Part 6]. 최적화 알고리즘"
+        "name": "[Part 6]. 최적화 알고리즘",
+        "random": false
       },
       {
         "id": "043",
@@ -2583,7 +2644,8 @@
       },
       {
         "id": "046",
-        "name": "[Part 7]. 형식언어/오토마타"
+        "name": "[Part 7]. 형식언어/오토마타",
+        "random": false
       },
       {
         "id": "047",
@@ -2605,7 +2667,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1] 통계 기초"
+        "name": "[Part 1] 통계 기초",
+        "random": false
       },
       {
         "id": "002",
@@ -2661,7 +2724,8 @@
       },
       {
         "id": "015",
-        "name": "[Part 2] 확률분포"
+        "name": "[Part 2] 확률분포",
+        "random": false
       },
       {
         "id": "016",
@@ -2701,7 +2765,8 @@
       },
       {
         "id": "025",
-        "name": "[Part 3] 추정"
+        "name": "[Part 3] 추정",
+        "random": false
       },
       {
         "id": "026",
@@ -2721,7 +2786,8 @@
       },
       {
         "id": "030",
-        "name": "[Part 4] 가설검정"
+        "name": "[Part 4] 가설검정",
+        "random": false
       },
       {
         "id": "031",
@@ -2757,7 +2823,8 @@
       },
       {
         "id": "039",
-        "name": "[Part 5] 회귀분석"
+        "name": "[Part 5] 회귀분석",
+        "random": false
       },
       {
         "id": "040",
@@ -2801,7 +2868,8 @@
       },
       {
         "id": "050",
-        "name": "[Part 6] 시계열 분석"
+        "name": "[Part 6] 시계열 분석",
+        "random": false
       },
       {
         "id": "051",
@@ -2821,7 +2889,8 @@
       },
       {
         "id": "055",
-        "name": "[Part 7] 데이터 마이닝"
+        "name": "[Part 7] 데이터 마이닝",
+        "random": false
       },
       {
         "id": "056",
@@ -2881,7 +2950,8 @@
       },
       {
         "id": "070",
-        "name": "[Part 8] 시각화/빅데이터"
+        "name": "[Part 8] 시각화/빅데이터",
+        "random": false
       },
       {
         "id": "071",
@@ -2911,7 +2981,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1] 컴퓨터 구조"
+        "name": "[Part 1] 컴퓨터 구조",
+        "random": false
       },
       {
         "id": "002",
@@ -2971,7 +3042,8 @@
       },
       {
         "id": "016",
-        "name": "[Part 2] 프로세스 관리"
+        "name": "[Part 2] 프로세스 관리",
+        "random": false
       },
       {
         "id": "017",
@@ -3047,7 +3119,8 @@
       },
       {
         "id": "035",
-        "name": "[Part 3] 스케줄링"
+        "name": "[Part 3] 스케줄링",
+        "random": false
       },
       {
         "id": "036",
@@ -3075,7 +3148,8 @@
       },
       {
         "id": "042",
-        "name": "[Part 4] 메모리 관리"
+        "name": "[Part 4] 메모리 관리",
+        "random": false
       },
       {
         "id": "043",
@@ -3119,7 +3193,8 @@
       },
       {
         "id": "053",
-        "name": "[Part 5] 스토리지"
+        "name": "[Part 5] 스토리지",
+        "random": false
       },
       {
         "id": "054",
@@ -3139,7 +3214,8 @@
       },
       {
         "id": "058",
-        "name": "[Part 6] AI 연산 하드웨어 (신기술)"
+        "name": "[Part 6] AI 연산 하드웨어 (신기술)",
+        "random": false
       },
       {
         "id": "059",
@@ -3195,7 +3271,8 @@
       },
       {
         "id": "072",
-        "name": "[Part 7] 고가용성 인프라"
+        "name": "[Part 7] 고가용성 인프라",
+        "random": false
       },
       {
         "id": "073",
@@ -3253,7 +3330,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1]. IT 전략/기획"
+        "name": "[Part 1]. IT 전략/기획",
+        "random": false
       },
       {
         "id": "002",
@@ -3289,7 +3367,8 @@
       },
       {
         "id": "010",
-        "name": "[Part 2]. 경영전략 분석"
+        "name": "[Part 2]. 경영전략 분석",
+        "random": false
       },
       {
         "id": "011",
@@ -3297,7 +3376,8 @@
       },
       {
         "id": "012",
-        "name": "2. IT 경영 전략적 분석 도구/기법"
+        "name": "2. IT 경영 전략적 분석 도구/기법",
+        "random": false
       },
       {
         "id": "013",
@@ -3373,7 +3453,8 @@
       },
       {
         "id": "031",
-        "name": "[Part 3]. 엔터프라이즈 시스템"
+        "name": "[Part 3]. 엔터프라이즈 시스템",
+        "random": false
       },
       {
         "id": "032",
@@ -3405,7 +3486,8 @@
       },
       {
         "id": "039",
-        "name": "[Part 4]. IT 거버넌스/투자"
+        "name": "[Part 4]. IT 거버넌스/투자",
+        "random": false
       },
       {
         "id": "040",
@@ -3485,7 +3567,8 @@
       },
       {
         "id": "059",
-        "name": "[Part 5]. 프로젝트 관리"
+        "name": "[Part 5]. 프로젝트 관리",
+        "random": false
       },
       {
         "id": "060",
@@ -3569,7 +3652,8 @@
       },
       {
         "id": "080",
-        "name": "[Part 6]. SW 사업관리"
+        "name": "[Part 6]. SW 사업관리",
+        "random": false
       },
       {
         "id": "081",
@@ -3621,7 +3705,8 @@
       },
       {
         "id": "093",
-        "name": "[Part 7]. 감리/PMO"
+        "name": "[Part 7]. 감리/PMO",
+        "random": false
       },
       {
         "id": "094",
@@ -3653,7 +3738,8 @@
       },
       {
         "id": "101",
-        "name": "[Part 8]. 서비스 관리"
+        "name": "[Part 8]. 서비스 관리",
+        "random": false
       },
       {
         "id": "102",
@@ -3689,7 +3775,8 @@
       },
       {
         "id": "110",
-        "name": "[Part 9]. 연속성"
+        "name": "[Part 9]. 연속성",
+        "random": false
       },
       {
         "id": "111",
@@ -3709,7 +3796,8 @@
       },
       {
         "id": "115",
-        "name": "[Part 10]. ESG/윤리/정책"
+        "name": "[Part 10]. ESG/윤리/정책",
+        "random": false
       },
       {
         "id": "116",
@@ -3737,7 +3825,8 @@
       },
       {
         "id": "122",
-        "name": "[Part 11]. 마케팅/트렌드"
+        "name": "[Part 11]. 마케팅/트렌드",
+        "random": false
       },
       {
         "id": "123",
@@ -3771,7 +3860,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1]. 가상화/컨테이너"
+        "name": "[Part 1]. 가상화/컨테이너",
+        "random": false
       },
       {
         "id": "002",
@@ -3815,7 +3905,8 @@
       },
       {
         "id": "012",
-        "name": "[Part 2]. 클라우드 컴퓨팅"
+        "name": "[Part 2]. 클라우드 컴퓨팅",
+        "random": false
       },
       {
         "id": "013",
@@ -3883,7 +3974,8 @@
       },
       {
         "id": "029",
-        "name": "[Part 3]. API/웹 기술"
+        "name": "[Part 3]. API/웹 기술",
+        "random": false
       },
       {
         "id": "030",
@@ -3935,7 +4027,8 @@
       },
       {
         "id": "042",
-        "name": "[Part 4]. 스마트 제조/산업"
+        "name": "[Part 4]. 스마트 제조/산업",
+        "random": false
       },
       {
         "id": "043",
@@ -3979,7 +4072,8 @@
       },
       {
         "id": "053",
-        "name": "[Part 5]. 디지털 서비스 기초"
+        "name": "[Part 5]. 디지털 서비스 기초",
+        "random": false
       },
       {
         "id": "054",
@@ -4011,7 +4105,8 @@
       },
       {
         "id": "061",
-        "name": "[Part 6]. 핀테크/금융"
+        "name": "[Part 6]. 핀테크/금융",
+        "random": false
       },
       {
         "id": "062",
@@ -4059,7 +4154,8 @@
       },
       {
         "id": "073",
-        "name": "[Part 7]. 데이터 경제"
+        "name": "[Part 7]. 데이터 경제",
+        "random": false
       },
       {
         "id": "074",
@@ -4079,7 +4175,8 @@
       },
       {
         "id": "078",
-        "name": "[Part 8]. XR/메타버스"
+        "name": "[Part 8]. XR/메타버스",
+        "random": false
       },
       {
         "id": "079",
@@ -4111,7 +4208,8 @@
       },
       {
         "id": "086",
-        "name": "[Part 9]. 앱/서비스 트렌드"
+        "name": "[Part 9]. 앱/서비스 트렌드",
+        "random": false
       },
       {
         "id": "087",
@@ -4143,7 +4241,8 @@
       },
       {
         "id": "094",
-        "name": "[Part 10]. 디지털 사회/정책"
+        "name": "[Part 10]. 디지털 사회/정책",
+        "random": false
       },
       {
         "id": "095",
@@ -4167,7 +4266,8 @@
       },
       {
         "id": "100",
-        "name": "[Part 11]. 미들웨어/아키텍처"
+        "name": "[Part 11]. 미들웨어/아키텍처",
+        "random": false
       },
       {
         "id": "101",
@@ -4183,7 +4283,8 @@
       },
       {
         "id": "104",
-        "name": "[Part 12.] 신기술/동향"
+        "name": "[Part 12.] 신기술/동향",
+        "random": false
       },
       {
         "id": "105",
@@ -4237,7 +4338,8 @@
     "topics": [
       {
         "id": "001",
-        "name": "[Part 1] 가이드"
+        "name": "[Part 1] 가이드",
+        "random": false
       },
       {
         "id": "002",
@@ -4305,7 +4407,8 @@
       },
       {
         "id": "018",
-        "name": "[Part 2] 법/제도"
+        "name": "[Part 2] 법/제도",
+        "random": false
       },
       {
         "id": "019",
@@ -4337,7 +4440,8 @@
       },
       {
         "id": "026",
-        "name": "[Part 3] 표준"
+        "name": "[Part 3] 표준",
+        "random": false
       },
       {
         "id": "027",
@@ -4365,7 +4469,8 @@
       },
       {
         "id": "033",
-        "name": "[Part 4] 지침"
+        "name": "[Part 4] 지침",
+        "random": false
       },
       {
         "id": "034",

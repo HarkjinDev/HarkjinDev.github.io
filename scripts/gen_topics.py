@@ -82,6 +82,18 @@ def split_html(html_content: str):
     return results
 
 
+def random_eligible(name, section):
+    """Keep headings addressable without offering them as study questions."""
+    if re.match(r"^\[\s*part\b", name, re.I):
+        return False
+    body = BeautifulSoup(section, "html.parser")
+    heading = body.find(TOPIC_TAGS)
+    if heading is None:
+        raise ValueError(f"제목 누락: {name}")
+    heading.decompose()
+    return bool(body.get_text(strip=True) or body.select_one("img[src], video, audio"))
+
+
 def make_topic_html(topic_name: str, section_html: str) -> str:
     """토픽 단독 HTML 파일 생성 (CSS는 style.css 링크)"""
     return f"""<!DOCTYPE html>
@@ -137,7 +149,10 @@ def process_domain(fname: str, label: str, subnote_dir: str = "subnote"):
         file_name = f"{file_id}.html"
         html      = make_topic_html(name, section_html)
         (out_dir / file_name).write_text(html, encoding="utf-8")
-        topic_list.append({"id": file_id, "name": name})
+        topic = {"id": file_id, "name": name}
+        if not random_eligible(name, section_html):
+            topic["random"] = False
+        topic_list.append(topic)
 
     print(f"[{label}] 토픽 {len(topic_list)}개 → topics/{fname}/")
     return topic_list

@@ -253,22 +253,12 @@ btnNext.addEventListener('click', () => {
 btnRand.addEventListener('click', () => {
   if (!allTopics.length) return;
 
-  // 현재 토픽 + 최근 방문 도메인을 제외한 후보 풀 생성
-  let candidates = allTopics
+  // 도메인 제한을 풀어도 목차와 빈 항목은 제외한다.
+  const pool = allTopics
     .map((t, i) => ({ t, i }))
-    .filter(({ t, i }) =>
-      i !== currentIndex &&                       // 현재 토픽 제외
-      !recentDomains.slice(0, 2).includes(t.domain) // 최근 2개 도메인 제외
-    );
-
-  // 후보가 없으면 (도메인 수가 적을 때) 현재 토픽만 제외
-  if (candidates.length === 0) {
-    candidates = allTopics
-      .map((t, i) => ({ t, i }))
-      .filter(({ i }) => i !== currentIndex);
-  }
-
-  // 그래도 없으면 (토픽 1개) 그냥 선택
+    .filter(({ t, i }) => t.random !== false && i !== currentIndex);
+  const fresh = pool.filter(({ t }) => !recentDomains.slice(0, 2).includes(t.domain));
+  const candidates = fresh.length ? fresh : pool;
   if (candidates.length === 0) return;
 
   const pick = candidates[Math.floor(Math.random() * candidates.length)];
@@ -298,25 +288,15 @@ function closeSidebar() {
 
 /* ── iframe 높이 조정 ── */
 function resizeIframe() {
-  try {
-    const doc  = viewer.contentDocument;
-    const win  = viewer.contentWindow;
-    const body = doc.body;
-    viewer.style.height = '1px';
-    const cs = win.getComputedStyle(body);
-    const pb = parseFloat(cs.paddingBottom) || 0;
-    let maxBottom = 0;
-    for (const child of body.children) {
-      const r  = child.getBoundingClientRect();
-      const mb = parseFloat(win.getComputedStyle(child).marginBottom) || 0;
-      if (r.height > 0) maxBottom = Math.max(maxBottom, r.bottom + mb);
-    }
-    const h = Math.ceil(maxBottom + pb);
-    viewer.style.height = (h > 50 ? h : body.scrollHeight) + 'px';
-  } catch(e) {
-    viewer.style.height = '80vh';
-  }
+  if (!viewer.classList.contains('show')) return;
+  const body = viewer.contentDocument?.body;
+  // 본문은 높이가 자동이고 여백이 0이므로 프레임을 축소할 필요가 없다.
+  const height = body && Math.ceil(body.getBoundingClientRect().height);
+  viewer.style.height = height ? (height + viewer.offsetHeight - viewer.clientHeight) + 'px' : '80vh';
 }
+
+// 화면 회전, 이미지 로딩, 접힌 내용 펼치기에도 본문 높이를 반영한다.
+const bodyObserver = new ResizeObserver(resizeIframe);
 
 /* ── 암기 모드 적용 ── */
 function applyMode(mode) {
@@ -431,7 +411,7 @@ function renderNav(data) {
   allTopics = [];
   Object.entries(data).forEach(([fname, info]) => {
     info.topics.forEach(t => {
-      allTopics.push({ domain: fname, id: t.id, name: t.name, label: info.label });
+      allTopics.push({ domain: fname, ...t, label: info.label });
     });
 
     const btn = document.createElement('button');
@@ -502,17 +482,19 @@ function loadTopic(domain, id, name, label, skipOpen) {
   recentDomains = [domain, ...recentDomains.filter(d => d !== domain)].slice(0, 3);
 
   placeholder.style.display = 'none';
+  bodyObserver.disconnect();
   viewer.classList.remove('show');
   viewer.style.height = 'auto';
   loading.classList.add('show');
 
   viewer.onload = () => {
     loading.classList.remove('show');
-    requestAnimationFrame(() => {
-      applyMode(currentMode);   // 현재 모드 적용
-      viewer.classList.add('show');
-      mainEl.scrollTo({ top: 0 });
-    });
+    viewer.classList.add('show');
+    applyMode(currentMode);
+    const body = viewer.contentDocument?.body;
+    if (body) bodyObserver.observe(body);
+    else viewer.style.height = '80vh';
+    mainEl.scrollTo({ top: 0 });
   };
   viewer.src = `topics/${domain}/${id}.html?v=${Date.now()}`;
 }

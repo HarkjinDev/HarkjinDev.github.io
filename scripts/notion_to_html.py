@@ -10,6 +10,14 @@ import re
 import time
 from pathlib import Path
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+session = requests.Session()
+session.mount("https://", HTTPAdapter(max_retries=Retry(
+    total=4, backoff_factor=1, status_forcelist=(429, 500, 502, 503, 504),
+    allowed_methods={"GET"},
+)))
 
 TOKEN   = os.environ["NOTION_INTEGRATION_TOKEN"]
 BASE    = "https://api.notion.com/v1"
@@ -35,7 +43,7 @@ DOMAINS = [
 
 # ── API 호출 ─────────────────────────────────────────────────────────
 def api_get(path, params=None):
-    r = requests.get(f"{BASE}/{path}", headers=HEADS, params=params, timeout=30)
+    r = session.get(f"{BASE}/{path}", headers=HEADS, params=params, timeout=30)
     r.raise_for_status()
     return r.json()
 
@@ -51,7 +59,9 @@ def get_all_blocks(block_id):
         results.extend(data.get("results", []))
         if not data.get("has_more"):
             break
-        cursor = data.get("next_cursor")
+        if not data.get("next_cursor") or data["next_cursor"] == cursor:
+            raise ValueError("Notion 페이지네이션 커서 오류")
+        cursor = data["next_cursor"]
         time.sleep(0.35)
     return results
 
@@ -107,14 +117,15 @@ def rt_to_html(rich_texts):
 # ── 이미지 ───────────────────────────────────────────────────────────
 def img_to_b64(url):
     try:
-        r = requests.get(url, timeout=30)
-        if r.status_code == 200:
-            ct = r.headers.get("Content-Type", "image/png").split(";")[0].strip()
-            b64 = base64.b64encode(r.content).decode()
-            return f"data:{ct};base64,{b64}"
-    except Exception as e:
-        print(f"    [WARN] 이미지 실패: {e}")
-    return url
+        r = session.get(url, timeout=30)
+        r.raise_for_status()
+    except requests.RequestException:
+        # Signed URLs must not appear in public Actions logs.
+        raise RuntimeError("이미지 다운로드 실패") from None
+    ct = r.headers.get("Content-Type", "image/png").split(";")[0].strip()
+    if not r.content or ct.startswith("text/"):
+        raise ValueError("이미지 응답 오류")
+    return f"data:{ct};base64,{base64.b64encode(r.content).decode()}"
 
 
 # ── 블록 변환 ────────────────────────────────────────────────────────
@@ -274,12 +285,7 @@ def blocks_to_html(blocks, depth=0):
             continue
 
         # ── heading의 has_children (드문 케이스) ──────
-        try:
-            frag = block_html(b, depth)
-        except Exception as e:
-            print(f"  [WARN] 블록 변환 실패 ({b.get('type','?')}): {e}")
-            i += 1
-            continue
+        frag = block_html(b, depth)
         if frag is None:
             i += 1
             continue
@@ -374,5 +380,5 @@ if __name__ == "__main__":
             size = out.stat().st_size / 1024
             print(f"[{label}] 완료 → {out} ({size:.0f} KB)")
         except Exception as e:
-            print(f"[{label}] 실패: {e}")
+            raise RuntimeError(f"[{label}] 변환 실패") from e
         time.sleep(1)   # 도메인 간 딜레이
