@@ -267,7 +267,7 @@ btnRand.addEventListener('click', () => {
 
 function goToIndex(idx) {
   const t = allTopics[idx];
-  if (t) loadTopic(t.domain, t.id, t.name, t.label, false);
+  if (t) loadTopic(t.domain, t.id, t.name, t.label);
 }
 
 function updateNavBtns() {
@@ -392,14 +392,15 @@ async function init() {
     const data = await res.json();
     renderNav(data);
 
-    const hash = location.hash.slice(1);
-    if (hash) {
-      const [domain, id] = hash.split('/');
-      if (domain && id && data[domain]) {
-        const t = data[domain].topics.find(t => t.id === id);
-        if (t) loadTopic(domain, id, t.name, data[domain].label, true);
+    function openLinkedTopic() {
+      const index = allTopics.findIndex(t => location.hash === '#' + t.domain + '/' + t.id);
+      if (index >= 0 && index !== currentIndex) {
+        goToIndex(index);
+        closeSidebar();
       }
     }
+    window.addEventListener('hashchange', openLinkedTopic);
+    openLinkedTopic();
   } catch(e) {
     nav.innerHTML = `<div style="padding:14px;color:#f87;font-size:.76rem;">⚠ 로드 실패: ${e.message}</div>`;
   }
@@ -431,7 +432,7 @@ function renderNav(data) {
       li.dataset.domain = fname;
       li.dataset.id     = topic.id;
       li.addEventListener('click', () => {
-        loadTopic(fname, topic.id, topic.name, info.label, false);
+        loadTopic(fname, topic.id, topic.name, info.label);
         closeSidebar();
       });
       ul.appendChild(li);
@@ -452,22 +453,20 @@ function renderNav(data) {
 }
 
 /* ── 토픽 로드 ── */
-function loadTopic(domain, id, name, label, skipOpen) {
+function loadTopic(domain, id, name, label) {
   if (activeItem) activeItem.classList.remove('active');
   const item = nav.querySelector(`.topic-item[data-domain="${domain}"][data-id="${id}"]`);
   if (item) {
     item.classList.add('active');
     activeItem = item;
-    if (!skipOpen) {
-      const ul  = item.closest('.topic-list');
-      const btn = ul?.previousElementSibling;
-      if (ul && btn) {
-        document.querySelectorAll('.domain-btn.open').forEach(b => {
-          b.classList.remove('open');
-          b.nextElementSibling?.classList.remove('open');
-        });
-        btn.classList.add('open'); ul.classList.add('open');
-      }
+    const ul  = item.closest('.topic-list');
+    const btn = ul?.previousElementSibling;
+    if (ul && btn) {
+      document.querySelectorAll('.domain-btn.open').forEach(b => {
+        b.classList.remove('open');
+        b.nextElementSibling?.classList.remove('open');
+      });
+      btn.classList.add('open'); ul.classList.add('open');
     }
     item.scrollIntoView({ block: 'nearest' });
   }
