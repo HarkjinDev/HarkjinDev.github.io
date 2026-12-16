@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[Part 10] AI 보안</title>
+  <title>2. 양자내성 암호 (Post-Quantum Cryptography, PQC)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,7 +15,43 @@
   </style>
 </head>
 <body>
-<h3>[Part 10] AI 보안</h3>
+<h4>2. 양자내성 암호 (Post-Quantum Cryptography, PQC)</h4>
+<ul>
+<li><strong>정의</strong>: 양자컴퓨터의 공격에도 안전한 암호 알고리즘</li>
+<li><strong>키워드</strong>: Shor 알고리즘, Grover 알고리즘, 키 캡슐화(KEM), 격자/다변수/해시/코드/아이소제니 기반, Kyber, Dilihium, SPHINCS+, HNDL,<span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong> Q-Day</strong></u></span></li>
+<li><strong>분류</strong>: 양자 보안</li>
+<li><strong>양자컴퓨터 위협(Q-Day)</strong>: <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;쇼공그대&gt;</strong></span><ul>
+<li>Shor 알고리즘으로 RSA/ECC 파괴 가능, Grover 알고리즘으로 대칭키 보안강도 절반 감소</li>
+</ul>
+<div class="table-scroll"><table>
+<tr><th>알고리즘</th><th>특징</th><th>영향 암호</th><th>영향</th></tr>
+<tr><td>Shor</td><td>인수분해 문제 해결 속도 감소</td><td>공개키</td><td>더 이상 안전하지 않음</td></tr>
+<tr><td>Grover</td><td>정렬되지 않은 DB 원소 검색 속도 향상</td><td>대칭키</td><td>키 사이즈 증가 필요</td></tr>
+<tr><td></td><td></td><td>해시</td><td>암호 알고리즘 출력 길이 증가 필요</td></tr>
+</table></div>
+</li>
+<li><strong>NIST PQC 표준화 현황:</strong><div class="table-scroll"><table>
+<tr><th>알고리즘</th><th>표준화 명칭</th><th>표준 번호</th><th>기반</th><th>표준화 상태</th></tr>
+<tr><td>CRYSTALS-Kyber</td><td>ML-KEM (Module-Lattice)</td><td>FIPS 203</td><td>격자 기반</td><td>2024년 확정</td></tr>
+<tr><td>CRYSTALS-Dilithium</td><td>ML-DSA (Module-Lattice)</td><td>FIPS 204</td><td>격자 기반</td><td>2024년 확정</td></tr>
+<tr><td>SPHINCS+</td><td>SLH-DSA (Stateless Hash)</td><td>FIPS 205</td><td>해시 기반</td><td>2024년 확정</td></tr>
+<tr><td>FALCON</td><td>FN-DSA (FFT over NTRU-Lattice)</td><td>FIPS 206</td><td>격자 기반</td><td>표준화 진행 중</td></tr>
+</table></div>
+</li>
+<li><strong>양자내성 암호 유형:    </strong><span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;격다해코아&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>유형</th><th>수학 알고리즘</th><th>대표 알고리즘</th></tr>
+<tr><td><strong>격자</strong></td><td>격자 기반 난제 (LWE, SIS, NTRU)</td><td>(DSA) 딜리시움 (FIPS 204), FALCON (FIPS 206 예정)</td></tr>
+<tr><td></td><td></td><td>(KEM) Kyber (FIPS 203)</td></tr>
+<tr><td><strong>다변수</strong></td><td>다변수 이차방정식 풀이 난제 (MQ)</td><td>(DSA) UOV, MAYO, GeMSS, GUI, Rainbow(안전성 훼손)</td></tr>
+<tr><td><strong>해시</strong></td><td>해시함수의 역상·충돌 저항성, 머클트리</td><td>(DSA) SPHINCS+ (FIPS 205), XMSS, LMS</td></tr>
+<tr><td><strong>코드</strong></td><td>오류정정부호의 복호화 난제</td><td>(KEM) HQC(표준화 진행중), Classic McEliece, BIKE</td></tr>
+<tr><td><strong>아이소제니</strong></td><td>초특이 타원곡선 간 아이소제니 탐색 난제 등</td><td>(DSA) SQIsign</td></tr>
+<tr><td></td><td></td><td>(KEM) SIKE(안전성 훼손), (키 교환) SIDH(안전성 훼손)</td></tr>
+</table></div>
+</li>
+<li><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>HNDL(Harvest Now, Decrypt Later) 공격: </strong></u></span>현재 암호화 트래픽을 저장했다가 향후 양자컴퓨터로 복호화하는 위협</li>
+<li><strong>인사이트:</strong> CBOM 기반 암호자산 식별 및 위험도 평가를 수행하고, ML-KEM·ML-DSA 기반 하이브리드 암호와 암호 민첩성을 적용하여 선제적인 PQC 전환체계를 확보해야 함</li>
+</ul>
 
 </body>
 </html>

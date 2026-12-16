@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>10. 추론 모델 (Reasoning Model)</title>
+  <title>7. 양자 머신러닝 (QML, Quantum Machine Learning)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,26 +15,33 @@
   </style>
 </head>
 <body>
-<h4>10. 추론 모델 (Reasoning Model)</h4>
+<h4>7. 양자 머신러닝 (QML, Quantum Machine Learning)</h4>
 <ul>
-<li><strong>정의:</strong> 복잡한 문제를 단계적·논리적 사고과정으로 분해해 추론하는 LLM 유형</li>
-<li><strong>키워드:</strong> 딥시크, CoT, Test-time Compute, System2 Thinking, 강화학습기반 추론</li>
+<li><strong>정의:</strong> 양자컴퓨팅의 중첩·얽힘 특성으로 머신러닝의 학습·추론을 가속하는 융합기술</li>
+<li><strong>키워드:</strong> 양자 중첩, 양자 얽힘, 큐비트, VQC, 양자 어드밴티지, PQC, 양자 커널, NISQ, HHL 알고리즘</li>
 <li><strong>분류:</strong> AI 응용 / 트렌드</li>
-<li><strong>구성요소·기술요소:</strong><div class="table-scroll"><table>
-<tr><th>구분</th><th>구성요소</th><th>핵심 기술</th></tr>
-<tr><td><strong>학습</strong></td><td><strong>강화학습(RLVR)</strong></td><td>정답 검증가능 보상으로 추론경로 학습</td></tr>
-<tr><td></td><td><strong>Process Reward Model(PRM)</strong></td><td>추론 각 단계별 정답여부 보상</td></tr>
-<tr><td></td><td><strong>Outcome Reward Model(ORM)</strong></td><td>최종 결과만 평가하는 보상모델</td></tr>
-<tr><td></td><td><strong>Distillation(증류)</strong></td><td>대형 추론모델의 사고패턴 경량모델 전이</td></tr>
-<tr><td><strong>탐색</strong></td><td><strong>Chain-of-Thought(CoT)</strong></td><td>단계별 중간추론 생성</td></tr>
-<tr><td></td><td><strong>Tree-of-Thought(ToT)</strong></td><td>다중 추론경로 트리형 탐색</td></tr>
-<tr><td></td><td><strong>Monte Carlo Tree Search(MCTS)</strong></td><td>무작위 시뮬레이션 기반 탐색트리 확장</td></tr>
-<tr><td></td><td><strong>Best-of-N Sampling</strong></td><td>N개 후보 중 최적답 선택</td></tr>
-<tr><td><strong>추론심화</strong></td><td><strong>Test-time Compute</strong></td><td>추론시점에 연산량을 늘려 정확도향상</td></tr>
-<tr><td></td><td><strong>System 2 Thinking</strong></td><td>빠른직관 아닌 느리고 신중한 추론</td></tr>
-<tr><td></td><td><strong>자기검증(Self-verification)</strong></td><td>생성한 답을 스스로 재검토·수정</td></tr>
+<li><strong>양자 컴퓨팅 핵심 원리:</strong><div class="table-scroll"><table>
+<tr><th>항목</th><th>설명</th><th>핵심</th></tr>
+<tr><td><strong>중첩 (Superposition)</strong></td><td>큐비트가 0과 1을 동시에 존재하는 상태</td><td>병렬 계산 가능</td></tr>
+<tr><td><strong>얽힘 (Entanglement)</strong></td><td>두 큐비트가 거리에 상관없이 상태를 공유</td><td>초고속 상관 계산</td></tr>
+<tr><td><strong>간섭 (Interference)</strong></td><td>정답 경로 강화·오답 경로 소거로 최적해 탐색</td><td>확률 조작</td></tr>
+<tr><td><strong>측정 (Measurement)</strong></td><td>중첩 상태를 0 또는 1로 확정하는 관측 행위</td><td>결과 추출</td></tr>
 </table></div>
 </li>
+<li><strong>핵심 기술:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>설명</th><th>핵심</th></tr>
+<tr><td><strong>양자 모델</strong></td><td><strong>VQC (변분 양자 회로)</strong></td><td>파라미터화된 양자 회로로 ML 모델 구현</td><td>양자 신경망</td></tr>
+<tr><td></td><td><strong>QNN (양자 신경망)</strong></td><td>양자 회로 기반 신경망 레이어 구성</td><td>양자 딥러닝</td></tr>
+<tr><td></td><td><strong>양자 커널 방법</strong></td><td>양자 특징 공간에서 SVM 커널 계산 가속</td><td>양자 SVM</td></tr>
+<tr><td><strong>양자 알고리즘</strong></td><td><strong>HHL 알고리즘</strong></td><td>선형방정식 지수적 가속 풀이</td><td>선형계산 가속</td></tr>
+<tr><td></td><td><strong>양자 PCA</strong></td><td>고차원 데이터 주성분 분석 양자 가속</td><td>차원 축소 가속</td></tr>
+<tr><td></td><td><strong>QSVM</strong></td><td>양자 커널로 분류 문제 고속 처리</td><td>분류 가속</td></tr>
+<tr><td></td><td><strong>양자 볼츠만 머신</strong></td><td>양자 터널링 기반 확률 분포 학습</td><td>생성 모델</td></tr>
+<tr><td><strong>하이브리드</strong></td><td><strong>하이브리드 양자-고전</strong></td><td>양자 회로 + 고전 최적화 반복 결합</td><td>현실적 구현</td></tr>
+<tr><td></td><td><strong>NISQ 알고리즘</strong></td><td>현재 노이즈 있는 중간 규모 양자 장치 활용</td><td>현재 적용 가능</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트:</strong> QML은 양자 컴퓨팅과 ML의 융합으로 특정 계산 문제에서 고전 ML의 한계를 초월하는 잠재력을 지니나, NISQ 시대의 오류율·큐비트 수 한계로 실질적 양자 어드밴티지 입증은 아직 초기 단계임. 하이브리드 양자-고전 접근이 현재의 현실적 구현 경로이며, 오류 정정 기술 발전과 큐비트 확장이 QML 실용화의 핵심 선결 과제로 2030년대 본격 부상이 전망됨</li>
 </ul>
 
 </body>

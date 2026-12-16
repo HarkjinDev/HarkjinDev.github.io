@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>5. EU AI Act (유럽연합 인공지능법)</title>
+  <title>3. AI 리스크 (Artificial Intelligence Risk)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,32 +15,82 @@
   </style>
 </head>
 <body>
-<h4>5. EU AI Act (유럽연합 인공지능법)</h4>
+<h4><strong>3. AI 리스크 (Artificial Intelligence Risk)</strong></h4>
 <ul>
-<li><strong>정의:</strong> AI 기술의 급속한 발전과 광범위한 적용에 따른 윤리적·법적·사회적 영향에 대응하기 위해 EU가 제정한 세계 최초의 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>포괄적 AI 규제법</strong></u></span></li>
-<li><strong>키워드:</strong> 위험 기반 규제, 4단계 위험 분류, 고위험 AI, 금지 AI, 투명성 의무, GPAI, AI 거버넌스, 컴플라이언스, 벌금</li>
+<li><strong>정의:</strong> 인공지능 개발·운영·활용 과정에서 발생하는 다양한 피해 가능성</li>
+<li><strong>키워드:</strong> AI 위험관리, 보안 위험, 프라이버시 침해, 사회적 영향, AI 신뢰성, AI 거버넌스</li>
 <li><strong>분류</strong>: AI 윤리/거버넌스</li>
-<li><strong>주요 연혁: </strong>21년 최초 법안 발의, 24년 3월 세계 최초 AI 규제법</li>
-<li><strong>위험 기반 4단계 분류 (핵심 체계):</strong><div class="table-scroll"><table>
-<tr><th>등급</th><th>설명</th><th>핵심</th></tr>
-<tr><td><strong>허용 불가 위험</strong></td><td>EU 기본 가치 침해 AI 전면 금지 
-(사회 점수제, 실시간 생체인식, 행동 조작 등)</td><td>완전 금지</td></tr>
-<tr><td><strong>고위험</strong></td><td>생체인식·교육·고용·법집행·의료 등 
-8개 분야 AI, 엄격한 사전 요건 준수</td><td>강규제</td></tr>
-<tr><td><strong>제한적 위험</strong></td><td>챗봇·딥페이크 등 사용자에게 AI임을 고지하는 투명성 의무 적용</td><td>투명성 의무</td></tr>
-<tr><td><strong>최소 위험</strong></td><td>스팸 필터·게임 AI 등 규제 없이 자율 준수</td><td>자율 규제</td></tr>
+<li><strong>AI 리스크 핵심 특징:</strong><ul>
+<li>AI 생명주기 전반에서 기술적·사회적 위험 발생</li>
+<li>학습데이터·모델·시스템·서비스 이용 과정의 복합적 위험</li>
+<li>AI의 자율성·불투명성·확장성으로 피해 범위 확대 가능</li>
+<li>위험 발생 가능성과 영향도를 고려한 지속적 위험관리 필요</li>
+</ul>
+</li>
+<li><strong>AI 리스크 주요 유형:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>주요 위험</th><th>핵심</th></tr>
+<tr><td><strong>보안 </strong></td><td>적대적 공격, 데이터·모델 변조, 시스템 침해</td><td>기밀성·무결성·가용성</td></tr>
+<tr><td><strong>프라이버시 </strong></td><td>개인정보 유출, 학습정보 추론, 재식별</td><td>개인정보 보호</td></tr>
+<tr><td><strong>사회적 </strong></td><td>편향·차별, 허위정보, 책임성 부족, 고용 영향</td><td>공정성·책임성</td></tr>
 </table></div>
 </li>
-<li><strong>주요 의무 사항:</strong><div class="table-scroll"><table>
-<tr><th>항목</th><th>설명</th><th>핵심</th></tr>
-<tr><td><strong>투명성</strong></td><td>AI 생성 콘텐츠·챗봇 여부 고지 의무</td><td>AI 고지</td></tr>
-<tr><td><strong>위험 관리</strong></td><td>고위험 AI 배포 전 위험 평가·문서화</td><td>사전 평가</td></tr>
-<tr><td><strong>인간 감독</strong></td><td>고위험 AI 의사결정에 인간 개입 보장</td><td>Human-in-the-Loop</td></tr>
-<tr><td><strong>데이터 거버넌스</strong></td><td>학습 데이터 품질·편향 관리 의무</td><td>데이터 품질</td></tr>
-<tr><td><strong>GPAI 규제</strong></td><td>범용 AI 모델 제공자의 기술문서·투명성 정보 제공</td><td>LLM 규제</td></tr>
+<li><strong>AI 보안 리스크 유형 및 대응방안:</strong><div class="table-scroll"><table>
+<tr><th>위험 유형</th><th>주요 내용</th><th>대응 방안</th></tr>
+<tr><td><strong>프롬프트 인젝션</strong></td><td>악성 지시로 AI 응답·행동 조작</td><td>입력 신뢰 분리·실행 정책 검증</td></tr>
+<tr><td><strong>적대적 공격</strong></td><td>입력 교란으로 모델 오분류 유도</td><td>적대적 학습·강건성 검증</td></tr>
+<tr><td><strong>데이터 포이즈닝</strong></td><td>학습데이터 조작으로 모델 오염</td><td>데이터 무결성·출처 검증</td></tr>
+<tr><td><strong>모델 탈취·추출</strong></td><td>API 질의 등을 통한 모델 복제</td><td>접근통제·요청 제한·이상 탐지</td></tr>
+<tr><td><strong>공급망 공격</strong></td><td>악성 모델·라이브러리·도구 유입</td><td>모델 출처 검증·SBOM·서명</td></tr>
+<tr><td><strong>과도한 자율성</strong></td><td>AI 에이전트의 비인가 작업 실행</td><td>최소 권한·HITL·실행 통제</td></tr>
+<tr><td><strong>가용성 공격</strong></td><td>과도한 추론 요청·자원 고갈</td><td>자원 할당량·Rate Limit</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트:</strong> EU AI Act는 세계 최초의 포괄적 AI 규제법으로, 미국·중국·일본 등 글로벌 AI 정책에도 큰 영향을 미치며 AI 규제의 국제적 기준을 제시하는 역할을 함. EU 역내 서비스 여부와 무관하게 역외 기업에도 적용되는 역외 효력으로 사실상 글로벌 AI 컴플라이언스 기준이 되고 있으며, 국내 AI 기업도 EU 시장 진출 시 위험 등급 분류와 의무 사항을 사전에 파악하고 대비하는 것이 필수적임</li>
+<li><strong>AI 프라이버시 리스크 유형 및 대응방안:</strong><div class="table-scroll"><table>
+<tr><th>위험 유형</th><th>주요 내용</th><th>대응 방안</th></tr>
+<tr><td><strong>멤버십 추론 공격</strong></td><td>특정 데이터의 학습 포함 여부 추론</td><td>차등 프라이버시·과적합 완화</td></tr>
+<tr><td><strong>모델 역전 공격</strong></td><td>모델 출력으로 민감 데이터 특성 복원</td><td>출력 제한·프라이버시 평가</td></tr>
+<tr><td><strong>학습데이터 유출</strong></td><td>모델이 학습한 개인정보를 출력</td><td>데이터 최소화·민감정보 필터링</td></tr>
+<tr><td><strong>재식별 공격</strong></td><td>비식별 데이터 결합으로 개인 식별</td><td>재식별 위험평가·익명처리</td></tr>
+<tr><td><strong>비인가 데이터 수집</strong></td><td>동의·권한 범위 밖 개인정보 활용</td><td>목적 제한·동의 관리</td></tr>
+<tr><td><strong>프롬프트·로그 유출</strong></td><td>입력·대화·로그 내 개인정보 노출</td><td>암호화·마스킹·보존기간 통제</td></tr>
+<tr><td><strong>속성 추론 공격</strong></td><td>모델 응답으로 개인의 민감 속성 추정</td><td>데이터 최소화·추론 위험 검증</td></tr>
+</table></div>
+</li>
+<li><strong>AI 사회적 리스크 유형 및 대응방안:</strong><div class="table-scroll"><table>
+<tr><th>위험 유형</th><th>주요 내용</th><th>대응 방안</th></tr>
+<tr><td><strong>알고리즘 편향</strong></td><td>학습데이터 편향으로 불공정한 결과 발생</td><td>데이터 균형화·공정성 평가</td></tr>
+<tr><td><strong>차별·불평등</strong></td><td>특정 집단에 불리한 의사결정</td><td>영향평가·차별 감사</td></tr>
+<tr><td><strong>허위정보·딥페이크</strong></td><td>AI 생성 허위정보·조작 콘텐츠 확산</td><td>출처 검증·워터마킹·탐지</td></tr>
+<tr><td><strong>설명가능성 부족</strong></td><td>AI 판단 근거의 불투명성</td><td>XAI·의사결정 기록</td></tr>
+<tr><td><strong>책임성 부족</strong></td><td>AI 오판·피해에 대한 책임 불명확</td><td>AI 거버넌스·책임 주체 지정</td></tr>
+<tr><td><strong>일자리 대체</strong></td><td>업무 자동화로 고용·직무 구조 변화</td><td>재교육·직무 전환 지원</td></tr>
+<tr><td><strong>인간 자율성 침해</strong></td><td>AI 의사결정에 대한 과도한 의존</td><td>인간 감독·이의제기 절차</td></tr>
+<tr><td><strong>환경 영향</strong></td><td>AI 학습·추론의 에너지·자원 소비</td><td>경량화·에너지 효율 평가</td></tr>
+</table></div>
+</li>
+<li><strong>AI 리스크 영역별 관리 기술:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>관리 기술</th><th>주요 기능</th><th>핵심</th></tr>
+<tr><td><strong>보안</strong></td><td>AI Red Teaming</td><td>AI 공격·취약점 실증 검증</td><td>보안 검증</td></tr>
+<tr><td></td><td>AI Guardrails</td><td>입력·출력·도구 실행 통제</td><td>실행 보호</td></tr>
+<tr><td></td><td>Adversarial Training</td><td>적대적 입력에 대한 모델 강건성 개선</td><td>공격 저항성</td></tr>
+<tr><td><strong>프라이버시</strong></td><td>차등 프라이버시 (DP)</td><td>개인 데이터 기여 정보 노출 억제</td><td>정보 보호</td></tr>
+<tr><td></td><td>연합학습 (FL)</td><td>원본 학습데이터의 중앙 집중 최소화</td><td>분산 학습</td></tr>
+<tr><td></td><td>기밀 컴퓨팅 (TEE)</td><td>사용 중 데이터의 격리·보호</td><td>기밀 연산</td></tr>
+<tr><td><strong>사회적</strong></td><td>XAI</td><td>AI 의사결정 근거 설명</td><td>투명성 확보</td></tr>
+<tr><td></td><td>알고리즘 영향평가</td><td>편향·차별·사회적 영향 분석</td><td>영향 평가</td></tr>
+<tr><td></td><td>HITL</td><td>고위험 AI 의사결정에 인간 개입</td><td>인간 감독</td></tr>
+</table></div>
+</li>
+<li><strong>AI 리스크 관리 시 고려사항:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>주요 한계</th><th>대응 방안</th></tr>
+<tr><td>위험 중첩</td><td>보안·프라이버시·사회적 위험 상호 영향</td><td>통합 AI 위험등록부</td></tr>
+<tr><td>평가 객관성</td><td>AI 성능·안전성 평가의 불확실성</td><td>정량 지표·레드티밍</td></tr>
+<tr><td>생명주기</td><td>배포 후 모델·데이터 변화</td><td>지속적 모니터링·재평가</td></tr>
+<tr><td>책임체계</td><td>개발자·운영자·이용자 책임 불명확</td><td>RACI·AI 거버넌스</td></tr>
+<tr><td>기술적 한계</td><td>단일 통제 기술로 위험 제거 곤란</td><td>다층 방어·인간 감독</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트:</strong> NIST AI RMF의 GOVERN·MAP·MEASURE·MANAGE 체계를 기반으로 보안·프라이버시·사회적 위험을 통합 평가하고, 고위험 AI에는 레드티밍·프라이버시 검증·알고리즘 영향평가와 인간 감독을 연계해야 함.</li>
 </ul>
 
 </body>

@@ -542,6 +542,12 @@
   {
     "domain": "SEC",
     "fname": "sec",
+    "topic": "0. 큐비트 (Qubit) & 양자 컴퓨팅",
+    "mnemonic": "<중얽불비>"
+  },
+  {
+    "domain": "SEC",
+    "fname": "sec",
     "topic": "2. 양자내성 암호 (Post-Quantum Cryptography, PQC)",
     "mnemonic": "<쇼공그대>"
   },
@@ -1426,12 +1432,6 @@
     "fname": "caos",
     "topic": "6. UNIX 파일 시스템 (UNIX File System)",
     "mnemonic": "<부슈아데>"
-  },
-  {
-    "domain": "CA/OS",
-    "fname": "caos",
-    "topic": "11. 큐비트 (Qubit) & 양자 컴퓨팅",
-    "mnemonic": "<중얽불비>"
   },
   {
     "domain": "CA/OS",

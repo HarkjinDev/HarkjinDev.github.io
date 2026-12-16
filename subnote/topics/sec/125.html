@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>1. 적대적 공격 (Adversarial Attack)</title>
+  <title>[하위] 2-1.PQC 전환 가속화</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,19 +15,42 @@
   </style>
 </head>
 <body>
-<h4>1. 적대적 공격 (Adversarial Attack)</h4>
+<h4>[하위] 2-1. <strong>PQC 전환 가속화</strong></h4>
 <ul>
-<li><strong>정의</strong>: 입력 데이터에 인간이 인지하기 어려운 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>미세한 교란</strong></u></span>을 가하여 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>AI 모델의 오분류를 유도</strong></u></span>하는 공격 기법</li>
-<li><strong>키워드</strong>: 적대적 예제, 오분류 유도, 회피 공격, 데이터 오염</li>
-<li><strong>분류</strong>: AI 보안</li>
-<li><strong>학습 과정 기반 적대적 공격 4가지</strong>: <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;오회출론&gt;</strong></span><ul>
-<li><strong>데이터 오염 공격(Poisoning Attack)</strong>: 학습 데이터에 악성 샘플 삽입 → 모델 성능 저하</li>
-<li><strong>회피 공격(Evasion Attack)</strong>: 추론 시 입력 교란으로 오분류 유도</li>
-<li><strong>추출 공격(Extraction Attack)</strong>: 모델의 예측값으로 내부 모델 역설계</li>
-<li><strong>추론 공격(Inference Attack)</strong>: 모델 출력으로 학습 데이터 프라이버시 추론</li>
-</ul>
+<li><strong>기존 공개키 암호와 PQC 전환 대상</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>기존 알고리즘</th><th>수학적 난제</th><th>PQC 대체 기술</th></tr>
+<tr><td>키 교환</td><td>DH</td><td>이산로그</td><td>ML-KEM</td></tr>
+<tr><td></td><td>ECDH·ECDHE</td><td>타원곡선 이산로그</td><td>ML-KEM</td></tr>
+<tr><td>암호화·키 전달</td><td>RSA</td><td>소인수분해</td><td>ML-KEM + 대칭키 암호</td></tr>
+<tr><td>전자서명</td><td>RSA-PSS</td><td>소인수분해</td><td>ML-DSA</td></tr>
+<tr><td></td><td>ECDSA</td><td>타원곡선 이산로그</td><td>ML-DSA</td></tr>
+<tr><td></td><td>EdDSA</td><td>타원곡선 이산로그</td><td>ML-DSA</td></tr>
+</table></div>
 </li>
-<li><strong>인사이트</strong>: 자율주행·의료 AI에서 적대적 공격은 인명 피해로 직결될 수 있어, AI 시스템 인증에 적대적 견고성 검증이 필수 요건으로 논의되고 있음</li>
+<li><strong>PQC 전환 필요성:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td><strong>기술적</strong></td><td>양자컴퓨팅 발전</td><td>쇼어 알고리즘 기반 기존 공개키 암호 위협</td><td>양자암호 위협</td></tr>
+<tr><td></td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>AI 암호분석 가속화</strong></u></span></td><td>고성능 AI 기반 수학적 취약점 발견</td><td>암호분석 가속</td></tr>
+<tr><td><strong>보안적</strong></td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>HNDL·SNDL</strong></u></span></td><td>암호문 선확보 후 미래 복호화 위협</td><td>선수집 후해독</td></tr>
+<tr><td></td><td>신뢰체계 위협</td><td>인증서·전자서명·코드서명 위조 위험</td><td>인증신뢰 훼손</td></tr>
+<tr><td><strong>관리적</strong></td><td>전환 복잡성</td><td>레거시 시스템·암호 라이브러리 교체 부담</td><td>암호전환 부담</td></tr>
+<tr><td></td><td>정부 정책 강화</td><td>NIST 표준 적용 및 전환 가속화 권고</td><td>표준기반 전환</td></tr>
+</table></div>
+</li>
+<li><strong>빅테크 기업의 공통 PQC 전환 전략/대응방안: </strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td><strong>식별·분석</strong></td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>CBOM</strong></u></span></td><td>알고리즘·인증서·암호키 사용 현황 식별</td><td>암호자산 식별</td></tr>
+<tr><td></td><td>위험평가</td><td>중요도·기밀 유지기간 기반 우선순위 선정</td><td>위험기반 분류</td></tr>
+<tr><td><strong>기술 전환</strong></td><td>ML-KEM</td><td>양자내성 키 캡슐화 적용</td><td>양자내성 키수립</td></tr>
+<tr><td></td><td>ML-DSA</td><td>양자내성 전자서명 적용</td><td>전자서명 전환</td></tr>
+<tr><td></td><td>Hybrid Cryptography</td><td>ECDH와 ML-KEM 등 기존·PQC 결합</td><td>하이브리드 암호</td></tr>
+<tr><td></td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>Crypto Agility(암호 민첩성)</strong></u></span></td><td>암호 알고리즘 교체가 가능한 구조 설계</td><td>암호전환 유연성</td></tr>
+<tr><td><strong>검증·평가</strong></td><td>상호운용성 검증</td><td>기존 시스템과 PQC 간 호환성 평가</td><td>시스템 호환성</td></tr>
+<tr><td></td><td>성능평가</td><td>연산·통신 오버헤드 및 서비스 영향 검증</td><td>암호성능 검증</td></tr>
+<tr><td><strong>운영관리</strong></td><td>공급망 관리</td><td>SW·HW 공급업체 PQC 지원 여부 확인</td><td>공급망 안전성</td></tr>
+<tr><td></td><td>단계적 전환</td><td>중요 시스템 우선 적용 및 지속 모니터링</td><td>점진적 암호전환</td></tr>
+</table></div>
+</li>
 </ul>
 
 </body>

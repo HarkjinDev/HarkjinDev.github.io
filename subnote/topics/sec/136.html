@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 12-1.AI 기반 자율 침투테스트 (Autonomous Penetration Testing)</title>
+  <title>10. ML 편향 문제 (Machine Learning Bias)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,42 +15,38 @@
   </style>
 </head>
 <body>
-<h4>[하위] 12-1. <strong>AI 기반 자율 침투테스트 (Autonomous Penetration Testing)</strong></h4>
+<h4>10. ML 편향 문제 (Machine Learning Bias)</h4>
 <ul>
-<li><strong>AI 기반 자율 침투테스트:</strong><div class="table-scroll"><table>
-<tr><th>구분</th><th>구성요소</th><th>주요 기능</th><th>핵심</th></tr>
-<tr><td><strong>계획</strong></td><td>Planner / Orchestrator</td><td>목표 분해·공격 경로·작업 순서 결정</td><td>자율 계획</td></tr>
-<tr><td><strong>탐색</strong></td><td>Recon Agent</td><td>자산·서비스·공격표면 식별</td><td>정보 수집</td></tr>
-<tr><td></td><td>Vulnerability Agent</td><td>취약점 분석·공격 가능성 평가</td><td>취약점 식별</td></tr>
-<tr><td><strong>실행</strong></td><td>Executor / Tool Agent</td><td>보안 도구 호출·검증 작업 수행</td><td>도구 실행</td></tr>
-<tr><td><strong>기억</strong></td><td>Memory / Knowledge Base</td><td>실행 이력·취약점·공격 맥락 관리</td><td>상태·지식 관리</td></tr>
-<tr><td><strong>검증</strong></td><td>Validator Agent</td><td>공격 증거 검증·오탐 제거</td><td>실증 검증</td></tr>
-<tr><td><strong>통제</strong></td><td>Guardrail / Policy Engine</td><td>허용 범위·명령·권한·횟수 제한</td><td>실행 안전성</td></tr>
+<li><strong>정의: </strong>학습데이터·알고리즘의 편향으로 특정집단에 불공정한 예측을 내리는 문제</li>
+<li><strong>키워드:</strong> 데이터 편향, 알고리즘 공정성, 대표성 부족, 역사적 편향, 확증 편향, XAI, 공정성 지표, AI 윤리</li>
+<li><strong>분류</strong>: AI 보안</li>
+<li><strong>편향 발생 원인:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>설명</th><th>핵심</th></tr>
+<tr><td><strong>데이터</strong></td><td><strong>샘플링 편향</strong></td><td>특정 집단이 과소·과대 대표된 학습 데이터 수집</td><td>대표성 부족</td></tr>
+<tr><td></td><td><strong>역사적 편향</strong></td><td>과거 차별·불평등이 반영된 데이터 그대로 학습</td><td>과거 차별 재현</td></tr>
+<tr><td></td><td><strong>레이블 편향</strong></td><td>어노테이터 주관·편견이 레이블링에 반영</td><td>주관적 레이블</td></tr>
+<tr><td></td><td><strong>측정 편향</strong></td><td>집단별 데이터 수집·측정 방식의 불일치</td><td>측정 불일치</td></tr>
+<tr><td><strong>알고리즘</strong></td><td><strong>집계 편향</strong></td><td>전체 집단 최적화 과정에서 소수 집단 성능 저하</td><td>소수 집단 소외</td></tr>
+<tr><td></td><td><strong>평가 편향</strong></td><td>편향된 기준·지표로 모델 성능 평가</td><td>잘못된 평가</td></tr>
+<tr><td></td><td><strong>피드백 루프</strong></td><td>편향된 예측이 데이터로 재입력되어 편향 증폭</td><td>편향 자기 강화</td></tr>
+<tr><td><strong>설계·운영</strong></td><td><strong>확증 편향</strong></td><td>기존 가설을 확인하는 데이터만 선택 활용</td><td>선택적 데이터</td></tr>
+<tr><td></td><td><strong>자동화 편향</strong></td><td>AI 결과를 무비판적으로 수용하는 인간 의존</td><td>맹목적 신뢰</td></tr>
 </table></div>
 </li>
-<li><strong>기존 침투테스트와 AI 자율 침투테스트 비교:</strong><div class="table-scroll"><table>
-<tr><th>구분</th><th>전통적 침투테스트</th><th>자동화 침투테스트</th><th>AI 자율 침투테스트</th></tr>
-<tr><td><strong>수행 주체</strong></td><td>보안 전문가</td><td>자동화 도구</td><td>AI 에이전트</td></tr>
-<tr><td><strong>공격 계획</strong></td><td>전문가 판단</td><td>사전 정의 시나리오</td><td>AI 기반 동적 계획</td></tr>
-<tr><td><strong>취약점 탐색</strong></td><td>수동·도구 병행</td><td>규칙·시그니처 기반</td><td>문맥·위험 기반 탐색</td></tr>
-<tr><td><strong>공격 실행</strong></td><td>전문가 직접 수행</td><td>정의된 절차 자동 실행</td><td>도구 선택·실행 자동화</td></tr>
-<tr><td><strong>공격 경로</strong></td><td>전문가 추론</td><td>사전 정의·제한적 조합</td><td>다단계 경로 동적 구성</td></tr>
-<tr><td><strong>환경 변화</strong></td><td>전문가 재판단</td><td>규칙·시나리오 수정</td><td>관찰 결과 기반 재계획</td></tr>
-<tr><td><strong>검증 방식</strong></td><td>전문가 증거 분석</td><td>규칙 기반 판정</td><td>자동 검증·인간 검토</td></tr>
-<tr><td><strong>주요 한계</strong></td><td>인력·시간 소요</td><td>복잡한 공격 대응 한계</td><td>오판·통제·재현성 문제</td></tr>
+<li><strong>대응 방안:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>설명</th><th>핵심</th></tr>
+<tr><td><strong>데이터</strong></td><td><strong>데이터 다양성 확보</strong></td><td>소수 집단 포함 균형 있는 학습 데이터 수집</td><td>대표성 확보</td></tr>
+<tr><td></td><td><strong>재샘플링·증강</strong></td><td>과소 표현 집단 데이터 증강·오버샘플링</td><td>데이터 균형화</td></tr>
+<tr><td></td><td><strong>데이터 감사</strong></td><td>학습 데이터 편향 여부 정기 검토·검증</td><td>데이터 품질 관리</td></tr>
+<tr><td><strong>모델</strong></td><td><strong>편향 완화 알고리즘</strong></td><td>학습 단계에서 공정성 제약 조건 추가</td><td>알고리즘 공정화</td></tr>
+<tr><td></td><td><strong>후처리 보정</strong></td><td>모델 출력 후 집단 간 결과 균등화 보정</td><td>출력 보정</td></tr>
+<tr><td></td><td><strong>XAI 적용</strong></td><td>모델 편향 원인·특징 중요도 투명하게 설명</td><td>편향 원인 탐지</td></tr>
+<tr><td><strong>거버넌스</strong></td><td><strong>편향 감사 체계</strong></td><td>정기적 모델 편향·공정성 독립 감사 수행</td><td>주기적 검증</td></tr>
+<tr><td></td><td><strong>다양성 팀 구성</strong></td><td>다양한 배경·관점의 AI 개발팀 구성</td><td>설계 단계 예방</td></tr>
+<tr><td></td><td><strong>규제 준수</strong></td><td>EU AI Act·공정성 가이드라인 준수</td><td>법적 책임 이행</td></tr>
 </table></div>
 </li>
-<li><strong>AI 자율 침투테스트 한계 및 대응 방안:</strong><div class="table-scroll"><table>
-<tr><th>구분</th><th>주요 한계</th><th>대응 방안</th><th>핵심</th></tr>
-<tr><td><strong>AI 신뢰성</strong></td><td>환각·잘못된 공격 판단</td><td>증거 기반 검증·재현 테스트</td><td>결과 정확성</td></tr>
-<tr><td><strong>실행 안전성</strong></td><td>과도한 공격·서비스 장애</td><td>Sandbox·Rate Limit·Kill Switch</td><td>장애 방지</td></tr>
-<tr><td><strong>권한 관리</strong></td><td>비인가 대상·범위 이탈</td><td>Allowlist·최소 권한·정책 엔진</td><td>범위 통제</td></tr>
-<tr><td><strong>프롬프트 인젝션</strong></td><td>악성 응답으로 Agent 조작</td><td>입력 신뢰 분리·도구 검증</td><td>Agent 보호</td></tr>
-<tr><td><strong>운영 통제</strong></td><td>비가역·고위험 행위 실행</td><td>HITL·위험도 기반 승인</td><td>인간 감독</td></tr>
-<tr><td><strong>감사·재현성</strong></td><td>판단 근거·실행 과정 불투명</td><td>Tool Log·Evidence·실행 이력</td><td>책임 추적</td></tr>
-<tr><td><strong>검증 범위</strong></td><td>복잡한 업무 로직·신규 공격 한계</td><td>전문가 검토·수동 테스트 병행</td><td>검증 보완</td></tr>
-</table></div>
-</li>
+<li><strong>인사이트:</strong> ML 편향은 기술적 문제를 넘어 사회적 차별을 AI가 자동화·증폭시키는 구조적 위험으로, 데이터·알고리즘·거버넌스 3축의 통합적 대응이 필수임. 공정성 지표 간 수학적 상충 관계(Trade-off)가 존재하여 어떤 공정성 기준을 우선할지는 기술이 아닌 사회적 가치 판단의 문제이며, AI 개발 초기부터 다양성 확보와 편향 감사를 설계에 내재화하는 것이 핵심 예방 전략임</li>
 </ul>
 
 </body>
