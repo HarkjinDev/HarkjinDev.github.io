@@ -15,14 +15,46 @@
   </style>
 </head>
 <body>
-<h4>3. 데이터 거래소 (Data Exchange)</h4>
+<h4><strong>3. 데이터 거래소 (Data Exchange)</strong></h4>
 <ul>
-<li><strong>정의</strong>: 데이터 공급자·수요자를 연결해 거래·유통·정산을 중개하는 데이터 마켓플레이스</li>
-<li><strong>키워드</strong>: 데이터 마켓플레이스, 중개 플랫폼, 데이터 품질 인증, 비식별화, KDX, 금융 데이터 거래소</li>
-<li><strong>분류</strong>: 데이터 경제</li>
-<li><strong>구성 요소</strong>: 데이터 카탈로그, 가격 산정 엔진, 계약·정산 시스템, 품질 검증 모듈, 보안 전송 채널</li>
-<li><strong>주요 이슈</strong>: 데이터 품질 신뢰 확보, 개인정보 보호법 준수, 표준 계약서 부재, 가격 산정 객관성</li>
-<li><strong>인사이트</strong>: 데이터 거래소는 <strong>데이터 경제 생태계의 유통 인프라</strong>로, 거래 활성화를 위해 데이터 품질 인증 체계와 표준 라이선스 모델 정립이 선결 과제임.</li>
+<li><strong>정의:</strong> 데이터 공급자와 수요자 간 거래·유통·정산을 중개하는 플랫폼</li>
+<li><strong>키워드:</strong> 데이터 마켓플레이스, 가치평가, 품질인증, 비식별화, 표준계약</li>
+<li><strong>분류:</strong> 데이터 경제</li>
+<li><strong>데이터 거래소 구성요소:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td><strong>상품 관리</strong></td><td>데이터 카탈로그</td><td>데이터 상품 등록·분류·검색 및 메타데이터 관리</td><td>데이터 상품화</td></tr>
+<tr><td></td><td>품질 검증 모듈</td><td>데이터 정확성·완전성·일관성 등 품질 검증</td><td>데이터 품질검증</td></tr>
+<tr><td><strong>거래 관리</strong></td><td>가격 산정 엔진</td><td>수익·원가·시장 접근법 기반 데이터 가치 산정</td><td>경제가치 산정</td></tr>
+<tr><td></td><td>거래 중개 시스템</td><td>공급자와 수요자 간 데이터 상품 매칭</td><td>공급수요 연결</td></tr>
+<tr><td></td><td>계약·정산 시스템</td><td>이용조건·라이선스 계약 및 결제·대금 정산</td><td>거래계약 관리</td></tr>
+<tr><td><strong>보안 관리</strong></td><td>비식별화 모듈</td><td>개인정보 가명·익명처리를 통한 재식별 위험 관리</td><td>개인정보 보호</td></tr>
+<tr><td></td><td>보안 전송 채널</td><td>암호화·인증 기반 안전한 데이터 전송</td><td>안전유통 보장</td></tr>
+<tr><td></td><td>유통 이력 관리</td><td>거래·접근·활용 이력 기록 및 추적</td><td>거래추적 확보</td></tr>
+</table></div>
+</li>
+<li><strong>데이터 거래 절차:</strong> <div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td><strong>거래 준비</strong></td><td>데이터 등록</td><td>공급자의 데이터 상품 및 메타데이터 등록</td><td>상품정보 등록</td></tr>
+<tr><td></td><td>품질·보안 검증</td><td>데이터 품질·개인정보·권리관계 검증</td><td>거래신뢰 확보</td></tr>
+<tr><td></td><td>가치평가</td><td>데이터 경제적 가치평가 및 가격 결정</td><td>상품가격 산정</td></tr>
+<tr><td><strong>거래 수행</strong></td><td>거래 매칭</td><td>수요자의 데이터 검색 및 적합 상품 선정</td><td>공급수요 매칭</td></tr>
+<tr><td></td><td>계약 체결</td><td>데이터 이용범위·기간·가격·책임 협의</td><td>이용조건 확정</td></tr>
+<tr><td></td><td>데이터 전송</td><td>API·파일·보안 분석환경 등을 통한 데이터 제공</td><td>안전전송 보장</td></tr>
+<tr><td><strong>거래 완료</strong></td><td>정산·사후관리</td><td>거래대금 정산 및 계약 이행·활용 이력 관리</td><td>거래이력 관리</td></tr>
+</table></div>
+</li>
+<li><strong>데이터 거래소 주요 이슈 및 대응방안:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td><strong>기술적</strong></td><td>품질 신뢰성</td><td>데이터 품질인증 및 표준화 체계 구축</td><td>품질신뢰 확보</td></tr>
+<tr><td></td><td>상호운용성</td><td>메타데이터·API·데이터 형식 표준화</td><td>유통호환 확보</td></tr>
+<tr><td></td><td>개인정보 보호</td><td>가명·익명처리 및 재식별 위험 검증</td><td>프라이버시 보호</td></tr>
+<tr><td><strong>경제적</strong></td><td>가격 객관성</td><td>표준 가치평가 방법 및 거래가격 정보 축적</td><td>적정가격 산정</td></tr>
+<tr><td></td><td>시장 활성화</td><td>공급자 참여 확대 및 수요자 발굴</td><td>거래생태계 확대</td></tr>
+<tr><td><strong>제도적</strong></td><td>권리관계</td><td>데이터 이용권·재판매·2차 활용 범위 명확화</td><td>이용권리 보장</td></tr>
+<tr><td></td><td>계약 표준화</td><td>표준계약서·라이선스 활용 및 분쟁조정 체계 마련</td><td>거래질서 확립</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트:</strong> 데이터 거래 활성화를 위해 품질인증과 객관적 가치평가 체계를 연계하고, 데이터 이용권·재판매·2차 활용 범위를 명확히 하는 표준계약 및 라이선스 체계 확립이 중요함.</li>
 </ul>
 <hr/>
 

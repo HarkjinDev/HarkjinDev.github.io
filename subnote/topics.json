@@ -1353,226 +1353,230 @@
       },
       {
         "id": "121",
+        "name": "14.우주 사이버보안 (Space Cybersecurity)"
+      },
+      {
+        "id": "122",
         "name": "[Part 9] 양자 보안",
         "random": false
       },
       {
-        "id": "122",
+        "id": "123",
         "name": "0. 큐비트 (Qubit) & 양자 컴퓨팅"
       },
       {
-        "id": "123",
+        "id": "124",
         "name": "1. 양자암호통신 (Quantum Cryptography Communication)"
       },
       {
-        "id": "124",
+        "id": "125",
         "name": "2. 양자내성 암호 (Post-Quantum Cryptography, PQC)"
       },
       {
-        "id": "125",
+        "id": "126",
         "name": "[하위] 2-1.PQC 전환 가속화"
       },
       {
-        "id": "126",
+        "id": "127",
         "name": "[하위] 2-2.격자 기반 암호 (Lattice-Based Cryptography)"
       },
       {
-        "id": "127",
+        "id": "128",
         "name": "[Part 10] AI 보안",
         "random": false
       },
       {
-        "id": "128",
+        "id": "129",
         "name": "1. 적대적 공격 (Adversarial Attack)"
       },
       {
-        "id": "129",
+        "id": "130",
         "name": "2. 모델 전도 공격 (Model Inversion Attack)"
       },
       {
-        "id": "130",
+        "id": "131",
         "name": "3. 프롬프트 인젝션 (Prompt Injection)"
       },
       {
-        "id": "131",
+        "id": "132",
         "name": "4. Model DoS (모델 서비스 거부 공격)"
       },
       {
-        "id": "132",
+        "id": "133",
         "name": "5. Jailbreak (탈옥 공격)"
       },
       {
-        "id": "133",
+        "id": "134",
         "name": "7. MCP 보안 (Model Context Protocol Security)"
       },
       {
-        "id": "134",
+        "id": "135",
         "name": "8. OWASP LLM Top 10(2026)"
       },
       {
-        "id": "135",
+        "id": "136",
         "name": "9. OWASPAgentic Applications Top 10(2026)"
       },
       {
-        "id": "136",
+        "id": "137",
         "name": "10. ML 편향 문제 (Machine Learning Bias)"
       },
       {
-        "id": "137",
+        "id": "138",
         "name": "11. 다크패턴 (Dark Pattern)"
       },
       {
-        "id": "138",
+        "id": "139",
         "name": "12. AI 기반 사이버위협 (AI-based Cyber Threat)"
       },
       {
-        "id": "139",
+        "id": "140",
         "name": "[하위] 12-1.AI 기반 자율 침투테스트 (Autonomous Penetration Testing)"
       },
       {
-        "id": "140",
+        "id": "141",
         "name": "13. 자율형 노출 개선 (Autonomous Exposure Remediation, AER)"
       },
       {
-        "id": "141",
+        "id": "142",
         "name": "14. AI 에이전트 신원 (AI Agent Identity)"
       },
       {
-        "id": "142",
+        "id": "143",
         "name": "15. 에이전트 재킹 (Agent Jacking / AI Agent Hijacking)"
       },
       {
-        "id": "143",
+        "id": "144",
         "name": "16. 멤버십 추론 공격 (Membership Inference Attack, MIA)"
       },
       {
-        "id": "144",
+        "id": "145",
         "name": "[Part 11] 보안관리체계",
         "random": false
       },
       {
-        "id": "145",
+        "id": "146",
         "name": "1. 정보보호 거버넌스 (Information Security Governance)"
       },
       {
-        "id": "146",
+        "id": "147",
         "name": "2. ISMS-P (개인정보보호 관리체계 인증)"
       },
       {
-        "id": "147",
+        "id": "148",
         "name": "[하위] 2-1. ISMS-P 실효성 강화방안(26.4.)"
       },
       {
-        "id": "148",
+        "id": "149",
         "name": "3. 정보보호책임자(CISO, Chief Information Security Officer)"
       },
       {
-        "id": "149",
+        "id": "150",
         "name": "[하위] 3-1. 개인정보보호책임자(CPO, Chief Privacy Officer)"
       },
       {
-        "id": "150",
+        "id": "151",
         "name": "4. 사이버 복원력(Cyber Resilience)"
       },
       {
-        "id": "151",
+        "id": "152",
         "name": "5. 정보보호 컴플라이언스 (Information Security Compliance)"
       },
       {
-        "id": "152",
+        "id": "153",
         "name": "[Part 12] 개인정보보호",
         "random": false
       },
       {
-        "id": "153",
+        "id": "154",
         "name": "1. 개인정보보호법 개정"
       },
       {
-        "id": "154",
+        "id": "155",
         "name": "2. 데이터 3법"
       },
       {
-        "id": "155",
+        "id": "156",
         "name": "3. 개인정보 비식별조치 (De-identification)"
       },
       {
-        "id": "156",
+        "id": "157",
         "name": "4. 익명처리 (Anonymization)"
       },
       {
-        "id": "157",
+        "id": "158",
         "name": "5. 가명처리 (Pseudonymization)"
       },
       {
-        "id": "158",
+        "id": "159",
         "name": "6.프라이버시 보호 모델"
       },
       {
-        "id": "159",
+        "id": "160",
         "name": "7. PET (Privacy Enhancing Technology)"
       },
       {
-        "id": "160",
+        "id": "161",
         "name": "8. PbD (Privacy by Design)"
       },
       {
-        "id": "161",
+        "id": "162",
         "name": "9. 개인정보 안전성 확보조치"
       },
       {
-        "id": "162",
+        "id": "163",
         "name": "[하위] 9-1. 내부관리계획"
       },
       {
-        "id": "163",
+        "id": "164",
         "name": "10. APEC 프라이버시 9원칙"
       },
       {
-        "id": "164",
+        "id": "165",
         "name": "[하위] 10-1. CBPR (Cross Border Privacy Rules)"
       },
       {
-        "id": "165",
+        "id": "166",
         "name": "[하위] 10-2. OECD 프라이버시 8원칙"
       },
       {
-        "id": "166",
+        "id": "167",
         "name": "11. 개인정보 전송요구권 (Right to Data Portability)"
       },
       {
-        "id": "167",
+        "id": "168",
         "name": "[하위] 11-1. 공공 마이데이터"
       },
       {
-        "id": "168",
+        "id": "169",
         "name": "12. 자동화 의사결정 대응권"
       },
       {
-        "id": "169",
+        "id": "170",
         "name": "13. AI 개인정보보호 자율점검표"
       },
       {
-        "id": "170",
+        "id": "171",
         "name": "14. CCTV 개인영상정보 보호"
       },
       {
-        "id": "171",
+        "id": "172",
         "name": "15. 개인정보 보호 법률 체계"
       },
       {
-        "id": "172",
+        "id": "173",
         "name": "16. 잊힐 권리 (Right to be Forgotten)"
       },
       {
-        "id": "173",
+        "id": "174",
         "name": "17. 개인정보 이노베이션 존"
       },
       {
-        "id": "174",
+        "id": "175",
         "name": "18. 개인정보 사전적정성 제도"
       },
       {
-        "id": "175",
+        "id": "176",
         "name": "19. 인공지능기술 개발을 위한 개인정보 처리의 특례(안)(26.5.)"
       }
     ]
@@ -3340,10 +3344,14 @@
       },
       {
         "id": "082",
-        "name": "4. 엣지 컴퓨팅 (Edge Computing)"
+        "name": "[하위] 3-4. AI Factory (AI 팩토리)"
       },
       {
         "id": "083",
+        "name": "4. 엣지 컴퓨팅 (Edge Computing)"
+      },
+      {
+        "id": "084",
         "name": "5. 인터미턴트 컴퓨팅 (Intermittent Computing)"
       }
     ]
@@ -4191,7 +4199,7 @@
       },
       {
         "id": "076",
-        "name": "[하위] 2-1. 데이터 자산화"
+        "name": "[하위] 2-1.데이터 자산화 (Data Assetization)"
       },
       {
         "id": "077",

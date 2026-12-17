@@ -39,12 +39,12 @@
 </table></div>
 </li>
 <li><strong>리랭커 수행 절차:</strong><div class="table-scroll"><table>
-<tr><th>단계</th><th>수행 절차</th><th>주요 활동</th><th>핵심</th></tr>
-<tr><td>1. 질의 입력</td><td>Query Processing</td><td>사용자 질의 분석·정규화</td><td>검색 의도</td></tr>
-<tr><td>2. 후보 검색</td><td>Initial Retrieval</td><td>벡터DB·BM25 기반 후보 문서 검색</td><td>1차 검색</td></tr>
-<tr><td>3. 관련성 평가</td><td>Relevance Scoring</td><td>질의·문서 간 의미적 관련성 산출</td><td>정밀 평가</td></tr>
-<tr><td>4. 재순위화</td><td>Reranking</td><td>관련성 점수 기반 순위 재정렬·Top-K 선정</td><td>검색 최적화</td></tr>
-<tr><td>5. 답변 생성</td><td>Generation</td><td>선정된 문서를 LLM에 전달·응답 생성</td><td>RAG 연계</td></tr>
+<tr><th>단계</th><th>주요 활동</th><th>핵심</th></tr>
+<tr><td>1. 질의 입력</td><td>사용자 질의 분석·정규화</td><td>검색 의도</td></tr>
+<tr><td>2. 후보 검색</td><td>벡터DB·BM25 기반 후보 문서 검색</td><td>1차 검색</td></tr>
+<tr><td>3. 관련성 평가</td><td>질의·문서 간 의미적 관련성 산출</td><td>정밀 평가</td></tr>
+<tr><td>4. 재순위화</td><td>관련성 점수 기반 순위 재정렬·Top-K 선정</td><td>검색 최적화</td></tr>
+<tr><td>5. 답변 생성</td><td>선정된 문서를 LLM에 전달·응답 생성</td><td>RAG 연계</td></tr>
 </table></div>
 </li>
 <li><strong>인사이트:</strong> RAG에서는 1차 검색의 Recall을 충분히 확보한 뒤 Cross-Encoder 기반 재순위화로 Precision을 개선하고, 후보 문서 수와 Top-K를 조정하여 응답 품질·지연시간·토큰 비용을 함께 최적화해야 함.</li>

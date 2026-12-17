@@ -2881,6 +2881,74 @@ TLS 세션키 협상에 사용</td></tr>
 </table></div>
 </li>
 </ul>
+<h4>14. <strong>우주 사이버보안 (Space Cybersecurity)</strong></h4>
+<ul>
+<li><strong>정의:</strong> 위성체·지상국·위성망 보호를 통해 우주 임무의 연속성을 확보하는 활동</li>
+<li><strong>키워드:</strong> 원격명령(TC), 원격측정(TM), 재밍, 스푸핑, 도청, 재전송, </li>
+<li><strong>분류:</strong> 융합보안</li>
+<li><strong>우주 사이버보안 필요성:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td>환경적</td><td>우주산업 확대</td><td>뉴스페이스 시대 민간기업 참여 및 위성 자산 급증</td><td>공격표면 확대</td></tr>
+<tr><td></td><td>국가안보 위협</td><td>핵심 우주 자산에 대한 사이버 위협 증가</td><td>국가안보 확보</td></tr>
+<tr><td>기술적</td><td>시스템 복잡성</td><td>위성·지상국·클라우드·AI 등 이기종 시스템 간 연계 확대</td><td>연계위협 증가</td></tr>
+<tr><td></td><td>무선통신 취약성</td><td>개방된 무선통신 환경으로 인한 도청·재밍·스푸핑 위협</td><td>무선통신 보호</td></tr>
+<tr><td>운영적</td><td>복구 제약</td><td>발사 후 물리적 접근 및 장비 교체·보안 업데이트의 어려움</td><td>원격복구 한계</td></tr>
+<tr><td></td><td>서비스 의존성</td><td>위성통신·항법 장애에 따른 교통·금융·통신 등 기반시설 피해</td><td>임무연속 확보</td></tr>
+</table></div>
+</li>
+<li><strong>위성 시스템 구성요소:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>핵심</th></tr>
+<tr><td>위성체</td><td><strong>EPS</strong> (Electric Power System)</td><td>전력공급 관리</td></tr>
+<tr><td></td><td><strong>ADCS</strong> (Attitude Determination and Control System)</td><td>위성자세 제어</td></tr>
+<tr><td></td><td><strong>CDHS</strong> (Command and Data Handling System)</td><td>명령데이터 처리</td></tr>
+<tr><td></td><td><strong>COM</strong> (Communication Module)</td><td>위성통신 제어</td></tr>
+<tr><td></td><td><strong>Payload</strong> (탑재체)</td><td>고유임무 수행</td></tr>
+<tr><td>위성망</td><td><strong>TC</strong> (Telecommand)</td><td>원격명령 전달</td></tr>
+<tr><td></td><td><strong>TM</strong> (Telemetry)</td><td>원격상태 측정</td></tr>
+<tr><td>지상국</td><td>위성 기지국</td><td>위성통신 중계</td></tr>
+<tr><td></td><td>위성 제어센터</td><td>위성통합 관제</td></tr>
+<tr><td></td><td>지상국 안테나</td><td>위성망 연결</td></tr>
+</table></div>
+</li>
+<li><strong>우주 사이버보안 위협 및 대응방안:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>위협</th><th>대응방안</th></tr>
+<tr><td><strong>위성체</strong></td><td>비인가 명령</td><td>제어권 탈취</td><td>명령 인증</td></tr>
+<tr><td></td><td>소프트웨어 공격</td><td>펌웨어 변조</td><td>보안 부팅</td></tr>
+<tr><td></td><td>시스템 기능 교란</td><td>위성기능 마비</td><td>안전모드 전환</td></tr>
+<tr><td></td><td>탑재체 공격</td><td>임무정보 변조</td><td>무결성 검증</td></tr>
+<tr><td><strong>지상국</strong></td><td>불법 접근</td><td>관제권한 탈취</td><td>접근권한 통제</td></tr>
+<tr><td></td><td>정보 유출</td><td>기밀정보 탈취</td><td>데이터 암호화</td></tr>
+<tr><td></td><td>서비스 거부(DoS)</td><td>관제기능 마비</td><td>지상국 이중화</td></tr>
+<tr><td></td><td>소프트웨어 공격</td><td>관제시스템 침해</td><td>보안패치 적용</td></tr>
+<tr><td></td><td>사회공학 공격</td><td>운영계정 탈취</td><td>다중인증 적용</td></tr>
+<tr><td><strong>위성망</strong></td><td>도청(Sniffing)</td><td>통신정보 탈취</td><td>종단간 암호화</td></tr>
+<tr><td></td><td>재전송(Replay)</td><td>제어명령 재사용</td><td>순서번호 검증</td></tr>
+<tr><td></td><td>트래픽 분석</td><td>운용패턴 노출</td><td>트래픽 은닉</td></tr>
+<tr><td></td><td>데이터 변조</td><td>송수신정보 변조</td><td>메시지 인증</td></tr>
+<tr><td></td><td>재밍(Jamming)</td><td>통신신호 교란</td><td>주파수 도약</td></tr>
+<tr><td></td><td>스푸핑(Spoofing)</td><td>통신신호 위조</td><td>신호 교차검증</td></tr>
+</table></div>
+</li>
+<li><strong>우주시스템 생애주기별 보안대책:</strong> <div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th></tr>
+<tr><td><strong>개발</strong></td><td>기획</td><td>자산 식별·위협 모델링·위험평가 및 보안 요구사항 수립</td></tr>
+<tr><td></td><td>설계</td><td>Security by Design, 보안 아키텍처·암호화·접근통제 설계</td></tr>
+<tr><td></td><td>제작·개발</td><td>HW·SW 공급망 보안, 안전한 코딩, 개발환경·형상관리</td></tr>
+<tr><td></td><td>시험·검증</td><td>취약점 진단·침투테스트·보안 요구사항 및 안전모드 검증</td></tr>
+<tr><td><strong>운용</strong></td><td>발사·초기운용</td><td>초기 인증정보 보호, 통신링크 검증 및 위성 제어권 인계</td></tr>
+<tr><td></td><td>운영·유지보수</td><td>지속적 보안관제, 원격 패치, 암호키 관리, 침해사고 대응 및 복구</td></tr>
+<tr><td><strong>종료</strong></td><td>폐기</td><td>인증정보·암호키 폐기, 접근권한 회수, 잔존정보 보호 및 역공학 방지</td></tr>
+</table></div>
+</li>
+<li><strong>국가적 측면 우주 사이버 대응 방안:</strong><ul>
+<li>다층적 위협 기반 사이버 방어 모델 수립 : 지상/우주/링크 부문 전방위적</li>
+<li>우주 사이버 위협의 비대칭성 완화 : 우주 사이버 운용체계의 전주기 취약점 진단 및 개선</li>
+<li>국가안보전략 등 국가 지침 연계성 강화 : 국가우주안보 전략 강화</li>
+<li>민관 우주 사이버 협력기반 조성</li>
+</ul>
+</li>
+<li><strong>인사이트:</strong> 발사 이후 보안기능 변경과 물리적 복구가 제한되므로 설계 단계부터 Security by Design과 사이버 복원력을 내재화하고, 장기 운용에 대비한 암호 민첩성 확보가 중요함.</li>
+</ul>
 <hr>
 <h3>[Part 9] 양자 보안</h3>
 <h4>0. 큐비트 (Qubit) &amp; 양자 컴퓨팅</h4>
