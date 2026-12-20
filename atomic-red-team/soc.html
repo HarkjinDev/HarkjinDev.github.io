@@ -49,14 +49,14 @@
 
   <section>
     <div class="section-head"><h2>SOC 레벨별 AI 에이전트</h2>
-      <p>실무 SOC의 Tier 1/2/3 역할을 AI 다중 에이전트로 구현했다.</p>
+      <p>SOC에서 Tier 1/2/3이 맡는 일을 세 AI 에이전트가 나눠 처리한다.</p>
     </div>
     <div id="levels"></div>
   </section>
 
   <section>
     <div class="section-head"><h2>전체 흐름</h2>
-      <p>공격 실행부터 IR 리포트까지. 파괴적 단계는 사람 버튼 승인.</p>
+      <p>공격을 실행한 뒤 IR 리포트가 나오기까지의 과정이다. 시스템에 피해를 줄 수 있는 작업은 담당자가 버튼을 눌러 승인해야 한다.</p>
     </div>
     <div id="flow"></div>
   </section>
@@ -64,8 +64,8 @@
 
   <section id="slack-demo">
     <div class="section-head">
-      <h2>실제 구현 화면 · Slack ChatOps</h2>
-      <p>Wazuh 얼럿을 시작으로 L1 → L2 → L3 → 사람 승인 → IR 리포트까지 이어지는 실제 동작 예시.</p>
+      <h2>Slack ChatOps 화면 예시</h2>
+      <p>Wazuh 경보를 L1과 L2가 분석하고 L3가 Sigma 룰을 만든다. 담당자가 운영 반영을 승인하면 같은 스레드에 IR 리포트가 올라온다.</p>
     </div>
     <div class="slack-kicker">T1059.003 · Windows Command Shell</div>
     <div class="slack-demo">
@@ -79,11 +79,11 @@
           <div>
             <div class="slack-meta"><span class="slack-user">SOC-AI-Agent</span><span class="slack-time">오전 9:54</span></div>
             <div class="slack-text">
-              <div class="slack-alertline"><span class="slack-tech">T1059.003</span><span class="slack-badge purple">LEVEL 4 · 탐지공백</span></div>
+              <div class="slack-alertline"><span class="slack-tech">T1059.003</span><span class="slack-badge purple">LEVEL 4 · 탐지 공백</span></div>
               <strong>Windows command prompt started by an abnormal process</strong><br>
               에이전트: <code>win11-lab</code> · 프로세스: <code>cmd.exe</code>
               <br><br><strong>L1 AI 분석</strong><br>
-              <strong>요약:</strong> 비정상적인 부모 프로세스에 의해 Windows 명령어 해석기(<code>cmd.exe</code>)가 실행되었으며, <code>tasklist</code> 명령으로 현재 구동 중인 프로세스 목록을 수집했습니다. 오탐 필터에 해당하지 않으며 MITRE ATT&amp;CK T1059.003 행위에 부합합니다.
+              <strong>요약:</strong> 비정상적인 부모 프로세스가 Windows 명령 해석기(<code>cmd.exe</code>)를 실행했습니다. 이어서 <code>tasklist</code> 명령으로 실행 중인 프로세스 목록을 수집했습니다. 오탐 필터에 해당하지 않으며 MITRE ATT&amp;CK T1059.003 행위에 부합합니다.
               <br><br><strong>위협 가능성:</strong> <span class="slack-badge yellow">Medium</span>
             </div>
           </div>
@@ -96,12 +96,12 @@
               <div class="slack-meta"><span class="slack-user">SOC-AI-Agent</span><span class="slack-time">오전 9:54</span></div>
               <div class="slack-text">
                 <strong>L2 심층 분석</strong><br>
-                SOC L2 심층분석가 관점에서 위협 얼럿을 분석했습니다.
+                부모 프로세스와 명령행을 함께 살펴봤습니다.
                 <ul>
-                  <li><strong>공격 맥락:</strong> <code>cmd.exe</code>를 통해 <code>tasklist</code> 실행 → 시스템 내부 정찰 및 프로세스 식별 행위.</li>
+                  <li><strong>공격 맥락:</strong> <code>cmd.exe</code>에서 <code>tasklist</code>를 실행해 시스템 내부를 정찰하고 프로세스를 식별했습니다.</li>
                   <li><strong>ATT&amp;CK 연계:</strong> T1059.003 (Windows Command Shell) + T1057 (Process Discovery) 연계 가능.</li>
-                  <li><strong>탐지 평가:</strong> 정상 시스템 파일 기반 LOLBin 행위라 프로세스명 단독 탐지는 오탐이 많음.</li>
-                  <li><strong>판정:</strong> 부모 프로세스·명령행·후속 행위를 결합한 탐지 보강 필요.</li>
+                  <li><strong>탐지 평가:</strong> 정상 시스템 파일을 이용하는 LOLBin 행위라 프로세스 이름만 보면 오탐이 많습니다.</li>
+                  <li><strong>판정:</strong> 부모 프로세스와 명령행, 후속 행위를 함께 확인하도록 탐지 룰을 보완해야 합니다.</li>
                 </ul>
               </div>
             </div>
@@ -115,7 +115,7 @@
           <div>
             <div class="slack-meta"><span class="slack-user">SOC-AI-Agent</span><span class="slack-time">오전 9:56</span></div>
             <div class="slack-text">
-              <strong>L3 생성 Sigma</strong> <span class="slack-badge orange">T1059.003</span>
+              <strong>L3가 만든 Sigma 룰</strong> <span class="slack-badge orange">T1059.003</span>
               <div class="slack-code">
                 <div class="slack-code-head"><span>sigma.yml</span><span>experimental</span></div>
                 <pre>title: Suspicious Command Shell Execution with Tasklist
@@ -145,10 +145,10 @@ level: medium</pre>
               <div class="slack-report">
                 <div class="slack-report-title">📄 IR 리포트 · SOC 침해대응 보고서</div>
                 <ul>
-                  <li><strong>사고개요:</strong> 사용자 단말에서 T1059.003 기반 의심 명령어(<code>cmd.exe /c</code>, <code>tasklist</code>) 실행 탐지</li>
-                  <li><strong>탐지내용:</strong> 신규 Sigma 룰로 정찰 목적의 프로세스 실행 행위 식별</li>
+                  <li><strong>사고 개요:</strong> 사용자 단말에서 T1059.003 기반 의심 명령어(<code>cmd.exe /c</code>, <code>tasklist</code>) 실행 탐지</li>
+                  <li><strong>탐지 내용:</strong> 신규 Sigma 룰로 정찰 목적의 프로세스 실행 행위 식별</li>
                   <li><strong>대응:</strong> 프로세스 종료·격리 및 악성 페이로드/후속 행위 정밀 분석</li>
-                  <li><strong>후속조치:</strong> 유사 명령어 패턴 탐지 룰 모니터링 강화</li>
+                  <li><strong>후속 조치:</strong> 유사 명령어 패턴 탐지 룰 모니터링 강화</li>
                 </ul>
               </div>
             </div>
@@ -156,12 +156,12 @@ level: medium</pre>
         </div>
       </div>
     </div>
-    <p class="slack-caption">※ 실제 AI SOC Agent 동작 흐름을 재현한 예시 화면. 운영 반영 단계는 사람 승인 게이트를 유지합니다.</p>
+    <p class="slack-caption">실제 AI SOC Agent의 동작을 재현한 화면이다. 담당자가 ‘운영 반영’을 눌러야 룰이 운영 환경에 적용된다.</p>
   </section>
 
   <section>
     <div class="section-head"><h2>판정 체계</h2>
-      <p>Phase 1~2에서 도출한 판정 개념을 실시간 에이전트에 이식.</p>
+      <p>실시간 에이전트도 Phase 1~2에서 정한 기준으로 경보를 분류한다.</p>
     </div>
     <div id="verdicts"></div>
   </section>
