@@ -1,62 +1,62 @@
 {
   "title": "Slack AI SOC Agent",
-  "subtitle": "Wazuh 탐지를 Slack ChatOps로 연결하고, SOC 레벨(L1/L2/L3)을 AI 다중 에이전트로 구현",
+  "subtitle": "Wazuh가 경보를 보내면 AI 에이전트(L1/L2/L3)가 분석 결과와 새 탐지 룰을 Slack ChatOps에 올린다.",
   "levels": [
     {
       "level": "L1",
       "role": "Triage — 1차 선별",
-      "duty": "얼럿 판정(오탐/심각도/탐지격차) + AI 요약",
+      "duty": "경보의 심각도와 오탐 여부, 탐지 공백을 확인하고 AI로 요약한다.",
       "impl": "Wazuh 30초 폴링 → 판정 로직 → Gemini 요약 → #soc-alerts 카드",
       "color": "#4fb6c4"
     },
     {
       "level": "L2",
       "role": "Analysis — 심층 분석",
-      "duty": "공격 맥락, 탐지 평가, 대응 권고",
-      "impl": "진탐만 → Gemini 심층분석 → 스레드 답글, 탐지공백이면 L3 후보 표시",
+      "duty": "공격 맥락을 분석하고 탐지 결과를 평가해 대응 방법을 제안한다.",
+      "impl": "진탐만 Gemini로 심층 분석해 스레드에 답글을 남긴다. 탐지 공백이 있으면 L3 검토 후보로 표시한다.",
       "color": "#e3b341"
     },
     {
       "level": "L3",
       "role": "Engineering — 탐지 엔지니어링",
       "duty": "Sigma 룰 생성 → 적용 → IR 리포트",
-      "impl": "Gemini Sigma 생성 → Wazuh 적용 → 사람 승인 버튼 → IR 리포트",
+      "impl": "Gemini Sigma 생성 → Wazuh 적용 → 담당자 승인 → IR 리포트",
       "color": "#e0913b"
     }
   ],
   "flow": [
     "Atomic Red Team 공격 실행",
-    "Wazuh 탐지 → 얼럿 발생",
+    "Wazuh 탐지 → 경보 발생",
     "L1: 판정 + AI 요약 → Slack 카드",
-    "L2: 심층 분석 → 스레드 답글 (탐지공백 표시)",
-    "[⚙️ Sigma 생성] 버튼 (사람 승인 1)",
+    "L2: 심층 분석 → 스레드 답글 (탐지 공백 표시)",
+    "[⚙️ Sigma 생성] 버튼 (담당자 1차 승인)",
     "L3: Gemini Sigma 생성 → Wazuh 적용",
-    "[✅ 운영 반영] 버튼 (사람 승인 2)",
+    "[✅ 운영 반영] 버튼 (담당자 2차 승인)",
     "IR 리포트 자동 생성"
   ],
   "verdicts": [
-    {"name": "오탐후보", "desc": "알려진 오탐 필터 해당 → L2 생략", "color": "#8b96a3"},
-    {"name": "탐지공백", "desc": "실행됐으나 대상 기법 미탐(부수 로그만) → L3 후보", "color": "#c5a3d6"},
-    {"name": "탐지됨", "desc": "대상 기법 정탐 → 격차 없음 확인", "color": "#57c26a"}
+    {"name": "오탐 후보", "desc": "기존 오탐 필터에 걸리면 L2 분석을 건너뛴다.", "color": "#8b96a3"},
+    {"name": "탐지 공백", "desc": "공격은 실행됐지만 부수적인 로그만 남고 대상 기법은 탐지되지 않았다. L3 검토 후보로 분류한다.", "color": "#c5a3d6"},
+    {"name": "탐지됨", "desc": "대상 기법을 정확히 탐지해 탐지 공백이 없다.", "color": "#57c26a"}
   ],
   "stack": [
     "Slack Bolt(Python) + Socket Mode — 메시지 + 승인 버튼",
     "Gemini 무료 API (gemini-flash-lite-latest)",
     "Wazuh Indexer API 폴링 + docker exec 룰 적용",
-    "validate_sigma(3종 검증)로 룰 실동작 별도 확인"
+    "validate_sigma(3종 검증)로 룰이 실제로 작동하는지 별도 확인"
   ],
   "insights": [
     {
-      "title": "사람 승인 게이트",
-      "text": "AI 생성 Sigma를 무검증 자동 반영하지 않음. Sigma 생성·운영 반영 2단계를 사람 버튼으로 승인. AI 자동화의 안전성 확보."
+      "title": "담당자가 두 번 승인하는 이유",
+      "text": "AI가 만든 Sigma 룰이 검증 없이 운영 환경에 적용되는 일을 막기 위해 승인 절차를 두었다. 담당자는 ‘Sigma 생성’과 ‘운영 반영’ 버튼을 차례로 눌러 각 단계를 승인한다."
     },
     {
-      "title": "로컬 SLM vs 클라우드 LLM 트레이드오프",
-      "text": "로컬 CyberSecQwen-4B는 응답 120초 초과로 L1(신속 선별)에 부적합. Gemini 무료 API로 전환. L1은 속도 우선, 로컬 SLM은 데이터 보안이 중요한 심층 분석에 적합."
+      "title": "로컬 SLM과 클라우드 LLM의 선택 기준",
+      "text": "로컬에서 CyberSecQwen-4B를 실행하니 응답에 120초가 넘게 걸렸다. 경보를 빠르게 선별해야 하는 L1은 Gemini 무료 API로 바꿨다. 데이터 보안이 중요한 심층 분석에는 로컬 SLM이 적합하다."
     },
     {
-      "title": "재실행 검증 분리",
-      "text": "L3 재실행 검증은 재공격이 폴링에 잡혀 중복 알림 발생. 검증은 validate_sigma로 분리하고 L3는 생성·적용·승인으로 단순화. 역할 명확화."
+      "title": "룰 검증과 중복 알림",
+      "text": "L3에서 룰을 검증하려고 공격을 다시 실행하자 폴링 과정에서 같은 공격을 또 감지해 알림이 중복으로 왔다. 검증은 validate_sigma로 분리하고 L3에는 룰 생성과 적용, 승인 절차만 남겼다."
     }
   ]
 }
