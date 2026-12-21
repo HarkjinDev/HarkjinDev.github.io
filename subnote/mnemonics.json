@@ -2018,6 +2018,12 @@
   {
     "domain": "GR",
     "fname": "gr",
+    "topic": "15. 행정·공공기관 정보시스템 표준운영절차 가이드(2026.6, 행안부)",
+    "mnemonic": "<요변장문 / 구이서백 / 배테연형운>"
+  },
+  {
+    "domain": "GR",
+    "fname": "gr",
     "topic": "1. 디지털 권리장전(Digital Bill of Rights)",
     "mnemonic": "<자공안디인>"
   },
