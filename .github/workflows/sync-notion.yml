@@ -123,6 +123,15 @@ jobs:
       - name: Validate subnotes before publishing
         run: python3 scripts/validate_subnotes.py
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Pre-render Notion equations
+        run: |
+          npm ci --prefix scripts/math --ignore-scripts --no-audit --no-fund
+          node scripts/math/render.cjs
+
       - name: Commit and push
         run: |
           git config user.name  "github-actions[bot]"

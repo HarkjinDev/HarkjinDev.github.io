@@ -89,7 +89,11 @@ def rt_to_html(rich_texts):
     """rich_text 배열 → HTML 문자열"""
     parts = []
     for rt in rich_texts:
-        text = esc(rt.get("plain_text", ""))
+        if rt.get("type") == "equation":
+            expr = esc(rt["equation"]["expression"])
+            text = f'<span data-tex="inline">{expr}</span>'
+        else:
+            text = esc(rt.get("plain_text", ""))
         if not text:
             continue
         a = rt.get("annotations", {})
@@ -169,7 +173,7 @@ def block_html(b, depth=0):
         return f'<pre><code class="language-{lang}">{code}</code></pre>\n'
     if t == "equation":
         expr = esc(c.get("expression", ""))
-        return f'<div class="equation">{expr}</div>\n'
+        return f'<span data-tex="block">{expr}</span>\n'
     if t == "divider":
         return "<hr>\n"
     if t == "table_of_contents":
@@ -333,7 +337,11 @@ CSS = """
   details { margin: 0.3rem 0; }
   summary { cursor: pointer; font-weight: 500; padding: 4px 0; }
   hr { border: none; border-top: 1px solid var(--border); margin: 1rem 0; }
-  .equation { font-family: monospace; background: var(--pre-bg); padding: 8px 12px; border-radius: 4px; margin: 0.5rem 0; }
+  .math-inline, .math-block { max-width: 100%; overflow-x: auto; padding: .15em 0; font-weight: normal; }
+  .math-inline { display: inline-block; vertical-align: middle; }
+  .math-block { display: block; margin: .5rem 0; }
+  .math-block .katex-display { width: max-content; min-width: 100%; margin: 0; }
+  .math-fallback { white-space: pre; }
   .column-list { display: flex; gap: 16px; margin: 0.5rem 0; }
   .column { flex: 1; min-width: 0; }
   a { color: #0b6e99; text-decoration: none; }
