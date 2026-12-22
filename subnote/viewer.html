@@ -439,7 +439,10 @@ function updateSearch() {
     searchStatus.textContent = '검색어를 입력하세요.';
     return;
   }
-  const matches = allTopics.filter(t => t.titleKey.includes(query) || t.domainKey.includes(query));
+  const matches = allTopics.filter(t =>
+    !/^\[part\d/.test(t.titleKey) &&
+    (t.titleKey.includes(query) || t.domainKey.includes(query))
+  );
   matches.sort((a, b) => Number(b.titleKey.includes(query)) - Number(a.titleKey.includes(query)));
   searchStatus.textContent = matches.length ? '검색 결과 ' + matches.length + '개' : '검색 결과가 없습니다.';
   const items = document.createDocumentFragment();
