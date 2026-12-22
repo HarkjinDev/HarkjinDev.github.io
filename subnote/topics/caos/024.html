@@ -13,6 +13,7 @@
     table { display: table !important; width: max-content; min-width: 100%; }
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   </style>
+<link rel="stylesheet" href="../../katex/katex.min.css">
 </head>
 <body>
 <h4>[하위] 4-1. 은행가 알고리즘 (Banker’s Algorithm)</h4>
@@ -30,7 +31,7 @@
 </table></div>
 </li>
 <li><strong>안전 상태 판단</strong>: Need ≤ Available인 프로세스를 순차 실행 가능 → 안전 순서열 존재 → 안전 상태<ul>
-<li>안전여부 확인하는데 (m*n^2) 개의 연산이 필요 → 프로세스수(N)에 따른 오버헤드 큼</li>
+<li>안전여부 확인하는데 <span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>m</mi><mo>∗</mo><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(m*n^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span>) 개의 연산이 필요 → 프로세스수(N)에 따른 오버헤드 큼</li>
 </ul>
 </li>
 <li><strong>동작</strong>: 준비 → 자원 할당 요청 → 안정상태 확인 → (안정 상태) 자원할당 → (불안정 상태) 할당 거부</li>

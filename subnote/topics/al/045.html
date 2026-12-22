@@ -13,6 +13,7 @@
     table { display: table !important; width: max-content; min-width: 100%; }
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   </style>
+<link rel="stylesheet" href="../../katex/katex.min.css">
 </head>
 <body>
 <h4>3. 모의 담금질 (Simulated Annealing)</h4>
@@ -22,7 +23,7 @@
 <li><strong>분류</strong>: 최적화 알고리즘</li>
 <li><strong>핵심 개념: </strong><span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;수냉온&gt;</strong></span><div class="table-scroll"><table>
 <tr><th>항목</th><th>설명</th><th>핵심</th></tr>
-<tr><td><strong>수용 확률</strong></td><td>나쁜 해를 e^{-\frac{\Delta E}{T}} 확률로 수용 (온도 높을수록 수용 확률 높음)</td><td>볼츠만 함수</td></tr>
+<tr><td><strong>수용 확률</strong></td><td>나쁜 해를 <span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mo>−</mo><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>E</mi></mrow><mi>T</mi></mfrac></mrow></msup></mrow><annotation encoding="application/x-tex">e^{-\frac{\Delta E}{T}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9735em;"></span><span class="mord"><span class="mord mathnormal">e</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9735em;"><span style="top:-3.363em;margin-right:0.05em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight"><span class="mopen nulldelimiter katex-sizing reset-size3 size6"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8721em;"><span style="top:-2.656em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.1389em;">T</span></span></span></span><span style="top:-3.2255em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line mtight" style="border-bottom-width:0.049em;"></span></span><span style="top:-3.384em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size3 size1 mtight"><span class="mord mtight"><span class="mord mtight">Δ</span><span class="mord mathnormal mtight" style="margin-right:0.0576em;">E</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.344em;"><span></span></span></span></span></span><span class="mclose nulldelimiter katex-sizing reset-size3 size6"></span></span></span></span></span></span></span></span></span></span></span></span></span></span> 확률로 수용 (온도 높을수록 수용 확률 높음)</td><td>볼츠만 함수</td></tr>
 <tr><td><strong>냉각 스케줄</strong></td><td>온도를 감소시키는 방식 (지수·선형·로그 등)</td><td>수렴 속도 결정</td></tr>
 <tr><td><strong>온도(T)</strong></td><td>높을수록 탐색 범위 넓음, 낮을수록 탐색 수렴</td><td>탐색-수렴 균형</td></tr>
 </table></div>

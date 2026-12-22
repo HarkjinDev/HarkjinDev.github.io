@@ -13,6 +13,7 @@
     table { display: table !important; width: max-content; min-width: 100%; }
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   </style>
+<link rel="stylesheet" href="../../katex/katex.min.css">
 </head>
 <body>
 <h4>6. 경사하강법 (Gradient Descent)</h4>
@@ -23,7 +24,7 @@
 <li><strong>핵심 구성 요소</strong>:<div class="table-scroll"><table>
 <tr><th><strong>핵심 요소</strong></th><th><strong>설명</strong></th><th><strong>역할</strong></th></tr>
 <tr><td><strong>손실 함수</strong></td><td>예측값과 실제값의 차이를 수치화</td><td>최적화의 목표지점 설정</td></tr>
-<tr><td><strong>학습률 (</strong><strong>\eta</strong><strong>)</strong></td><td>가중치 갱신 시 이동하는 보폭</td><td>학습 속도 및 안정성 결정</td></tr>
+<tr><td><strong>학습률 (</strong><strong><span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>η</mi></mrow><annotation encoding="application/x-tex">\eta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">η</span></span></span></span></span></strong><strong>)</strong></td><td>가중치 갱신 시 이동하는 보폭</td><td>학습 속도 및 안정성 결정</td></tr>
 <tr><td><strong>기울기 (Gradient)</strong></td><td>손실 함수를 편미분하여 얻은 값</td><td>업데이트 방향 및 크기 제공</td></tr>
 </table></div>
 </li>

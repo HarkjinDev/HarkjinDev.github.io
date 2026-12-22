@@ -13,6 +13,7 @@
     table { display: table !important; width: max-content; min-width: 100%; }
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   </style>
+<link rel="stylesheet" href="../../katex/katex.min.css">
 </head>
 <body>
 <h4>[하위] 2-2. DBSCAN (Density-Based Spatial Clustering)</h4>
@@ -22,7 +23,7 @@
 <li><strong>분류</strong>: 비지도학습</li>
 <li><strong>핵심 구성 요소</strong>:<div class="table-scroll"><table>
 <tr><th><strong>구성 요소</strong></th><th><strong>설명</strong></th><th><strong>핵심</strong></th></tr>
-<tr><td><strong>Epsilon (</strong><strong>\epsilon</strong><strong>)</strong></td><td>탐색 반경 거리 기준</td><td>군집 크기 결정 파라미터</td></tr>
+<tr><td><strong>Epsilon (</strong><strong><span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϵ</mi></mrow><annotation encoding="application/x-tex">\epsilon</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal">ϵ</span></span></span></span></span></strong><strong>)</strong></td><td>탐색 반경 거리 기준</td><td>군집 크기 결정 파라미터</td></tr>
 <tr><td><strong>MinPts</strong></td><td>군집 형성 최소 포인트 수</td><td>밀도 판단 임계값</td></tr>
 <tr><td><strong>Core Point</strong></td><td>반경 내 MinPts 이상 존재</td><td>군집 생성의 시작점</td></tr>
 <tr><td><strong>Border Point</strong></td><td>핵심점 반경 내 일반 점</td><td>군집 가장자리 데이터</td></tr>

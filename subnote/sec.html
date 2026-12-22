@@ -37,7 +37,11 @@
   details { margin: 0.3rem 0; }
   summary { cursor: pointer; font-weight: 500; padding: 4px 0; }
   hr { border: none; border-top: 1px solid var(--border); margin: 1rem 0; }
-  .equation { font-family: monospace; background: var(--pre-bg); padding: 8px 12px; border-radius: 4px; margin: 0.5rem 0; }
+  .math-inline, .math-block { max-width: 100%; overflow-x: auto; padding: .15em 0; font-weight: normal; }
+  .math-inline { display: inline-block; vertical-align: middle; }
+  .math-block { display: block; margin: .5rem 0; }
+  .math-block .katex-display { width: max-content; min-width: 100%; margin: 0; }
+  .math-fallback { white-space: pre; }
   .column-list { display: flex; gap: 16px; margin: 0.5rem 0; }
   .column { flex: 1; min-width: 0; }
   a { color: #0b6e99; text-decoration: none; }
@@ -49,6 +53,7 @@
     h2 { font-size: 1.3rem; }
   }
 </style>
+<link rel="stylesheet" href="katex/katex.min.css">
 </head>
 <body>
 <h1>서브노트 — SEC <small style="font-size:.6em;color:#888">정보보안</small></h1>
@@ -368,13 +373,13 @@ TLS 세션키 협상에 사용</td></tr>
 <li><strong>분류</strong>: 암호학</li>
 <li><strong>동작 원리</strong>:<ul>
 <li>① 공개 파라미터 합의: 소수 p, 원시근 g 공개</li>
-<li>② Alice: 개인키 x 선택 → 공개값 A = g^x mod p 전송</li>
-<li>③ Bob: 개인키 y 선택 → 공개값 B = g^y mod p 전송</li>
-<li>④ 공유 비밀키 계산: Alice → K = B^x mod p, Bob → K = A^y mod p</li>
+<li>② Alice: 개인키 x 선택 → 공개값 A = <span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>g</mi><mi>x</mi></msup></mrow><annotation encoding="application/x-tex">g^x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8588em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span></span></span></span></span></span></span></span></span> mod p 전송</li>
+<li>③ Bob: 개인키 y 선택 → 공개값 B = <span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>g</mi><mi>y</mi></msup></mrow><annotation encoding="application/x-tex">g^y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8588em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">y</span></span></span></span></span></span></span></span></span></span></span></span> mod p 전송</li>
+<li>④ 공유 비밀키 계산: Alice → K = <span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>B</mi><mi>x</mi></msup></mrow><annotation encoding="application/x-tex">B^x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span></span></span></span></span></span></span></span></span> mod p, Bob → K = <span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>y</mi></msup></mrow><annotation encoding="application/x-tex">A^y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0359em;">y</span></span></span></span></span></span></span></span></span></span></span></span> mod p</li>
 <li>⑤ 두 값이 동일한 K로 일치 → 세션키로 활용( g^xy mod p )</li>
 </ul>
 </li>
-<li><strong>보안 근거</strong>: 이산대수 문제 — g^x mod p에서 x를 역산하기 계산상 불가능</li>
+<li><strong>보안 근거</strong>: 이산대수 문제 — <span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>g</mi><mi>x</mi></msup></mrow><annotation encoding="application/x-tex">g^x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8588em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span></span></span></span></span></span></span></span></span> mod p에서 x를 역산하기 계산상 불가능</li>
 <li><strong>DH vs ECDH 비교</strong>:<div class="table-scroll"><table>
 <tr><th>구분</th><th>DH (Diffie-Hellman)</th><th>ECDH (Elliptic Curve DH)</th></tr>
 <tr><td>수학적 기반</td><td>유한체 이산대수</td><td>타원곡선 이산대수</td></tr>
@@ -394,7 +399,7 @@ TLS 세션키 협상에 사용</td></tr>
 <h4>7. RSA (Rivest-Shamir-Adleman)</h4>
 <ul>
 <li><strong>정의</strong>: 큰 수의 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>소인수 분해</strong></u></span> 난이도에 기반한 공개키 암호 알고리즘</li>
-<li><strong>키워드</strong>: 소인수 분해, 소수(p,q), C=M^e mod n, M=C^d mod n, 공개키(n,e), 개인키(n, d), Shor 알고리즘</li>
+<li><strong>키워드</strong>: 소인수 분해, 소수(p,q), C=<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>M</mi><mi>e</mi></msup></mrow><annotation encoding="application/x-tex">M^e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span></span></span></span></span></span></span></span></span> mod n, M=<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>C</mi><mi>d</mi></msup></mrow><annotation encoding="application/x-tex">C^d</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">d</span></span></span></span></span></span></span></span></span></span></span></span> mod n, 공개키(n,e), 개인키(n, d), Shor 알고리즘</li>
 <li><strong>분류</strong>: 암호학</li>
 <li><strong>키 생성 절차</strong>:<ul>
 <li>① 두 소수 p, q 선택 → n = p × q 계산</li>

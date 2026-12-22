@@ -13,6 +13,7 @@
     table { display: table !important; width: max-content; min-width: 100%; }
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   </style>
+<link rel="stylesheet" href="../../katex/katex.min.css">
 </head>
 <body>
 <h4>1. 파라미터 (Parameter) &amp; 하이퍼파라미터 (Hyperparameter)</h4>
@@ -22,8 +23,8 @@
 <li><strong>분류</strong>: 학습/최적화</li>
 <li><strong>파라미터:</strong><div class="table-scroll"><table>
 <tr><th><strong>유형</strong></th><th><strong>설명</strong></th><th><strong>모델 예시</strong></th></tr>
-<tr><td><strong>가중치 (</strong><strong>w</strong><strong>)</strong></td><td>입력 신호의 영향력을 조절하는 값</td><td>인공신경망, 선형 회귀</td></tr>
-<tr><td><strong>편향 (</strong><strong>b</strong><strong>)</strong></td><td>활성화 임계치를 조절하는 상숫값</td><td>인공신경망, 로지스틱 회귀</td></tr>
+<tr><td><strong>가중치 (</strong><strong><span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi></mrow><annotation encoding="application/x-tex">w</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0269em;">w</span></span></span></span></span></strong><strong>)</strong></td><td>입력 신호의 영향력을 조절하는 값</td><td>인공신경망, 선형 회귀</td></tr>
+<tr><td><strong>편향 (</strong><strong><span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">b</span></span></span></span></span></strong><strong>)</strong></td><td>활성화 임계치를 조절하는 상숫값</td><td>인공신경망, 로지스틱 회귀</td></tr>
 <tr><td><strong>평균 및 분산</strong></td><td>데이터 분포의 통계적 특성치</td><td>가우시안 혼합 모델(GMM)</td></tr>
 <tr><td><strong>분기점 (Split)</strong></td><td>노드를 나누는 특정 변수와 기준값</td><td>결정 트리 (Decision Tree)</td></tr>
 <tr><td><strong>서포트 벡터</strong></td><td>클래스 구분 경계가 되는 데이터 포인트</td><td>SVM (Support Vector Machine)</td></tr>
@@ -31,12 +32,12 @@
 </li>
 <li><strong>하이퍼파라미터: </strong><div class="table-scroll"><table>
 <tr><th><strong>유형</strong></th><th><strong>설명</strong></th><th><strong>비고</strong></th></tr>
-<tr><td><strong>학습률 (</strong><strong>\eta</strong><strong>)</strong></td><td>가중치 갱신 시 이동하는 보폭의 크기</td><td>너무 크면 발산, 작으면 느림</td></tr>
+<tr><td><strong>학습률 (</strong><strong><span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>η</mi></mrow><annotation encoding="application/x-tex">\eta</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">η</span></span></span></span></span></strong><strong>)</strong></td><td>가중치 갱신 시 이동하는 보폭의 크기</td><td>너무 크면 발산, 작으면 느림</td></tr>
 <tr><td><strong>에포크 (Epochs)</strong></td><td>전체 데이터셋의 반복 학습 횟수</td><td>과적합(Overfitting)과 직결</td></tr>
 <tr><td><strong>은닉층 수</strong></td><td>신경망 내부 레이어 및 노드 개수</td><td>모델의 복잡도(용량) 결정</td></tr>
 <tr><td><strong>배치 사이즈</strong></td><td>한 번에 학습할 데이터 묶음 단위</td><td>메모리 사용량 및 학습 속도 결정</td></tr>
 <tr><td><strong>K값</strong></td><td>고려할 인접 이웃의 개수</td><td><strong>k-NN</strong> 알고리즘의 핵심</td></tr>
-<tr><td><strong>규제 계수 (</strong><strong>C, \lambda</strong><strong>)</strong></td><td>가중치가 커지지 않도록 제약하는 강도</td><td>L1, L2 규제(Regularization)</td></tr>
+<tr><td><strong>규제 계수 (</strong><strong><span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo separator="true">,</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">C, \lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">λ</span></span></span></span></span></strong><strong>)</strong></td><td>가중치가 커지지 않도록 제약하는 강도</td><td>L1, L2 규제(Regularization)</td></tr>
 <tr><td><strong>트리 개수</strong></td><td>앙상블 모델 내 생성할 결정 트리 수</td><td><strong>Random Forest</strong> 등에서 활용</td></tr>
 </table></div>
 </li>

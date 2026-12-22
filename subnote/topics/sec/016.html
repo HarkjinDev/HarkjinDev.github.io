@@ -13,12 +13,13 @@
     table { display: table !important; width: max-content; min-width: 100%; }
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   </style>
+<link rel="stylesheet" href="../../katex/katex.min.css">
 </head>
 <body>
 <h4>7. RSA (Rivest-Shamir-Adleman)</h4>
 <ul>
 <li><strong>정의</strong>: 큰 수의 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>소인수 분해</strong></u></span> 난이도에 기반한 공개키 암호 알고리즘</li>
-<li><strong>키워드</strong>: 소인수 분해, 소수(p,q), C=M^e mod n, M=C^d mod n, 공개키(n,e), 개인키(n, d), Shor 알고리즘</li>
+<li><strong>키워드</strong>: 소인수 분해, 소수(p,q), C=<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>M</mi><mi>e</mi></msup></mrow><annotation encoding="application/x-tex">M^e</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">e</span></span></span></span></span></span></span></span></span></span></span></span> mod n, M=<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>C</mi><mi>d</mi></msup></mrow><annotation encoding="application/x-tex">C^d</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8491em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">d</span></span></span></span></span></span></span></span></span></span></span></span> mod n, 공개키(n,e), 개인키(n, d), Shor 알고리즘</li>
 <li><strong>분류</strong>: 암호학</li>
 <li><strong>키 생성 절차</strong>:<ul>
 <li>① 두 소수 p, q 선택 → n = p × q 계산</li>
