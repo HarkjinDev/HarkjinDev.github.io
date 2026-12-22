@@ -235,7 +235,7 @@
 
 <dialog id="searchDialog" aria-label="토픽 검색">
   <div class="search-row">
-    <input id="searchInput" type="search" aria-label="토픽명 또는 분야" placeholder="토픽명 또는 분야 검색" autocomplete="off" enterkeyhint="search" autofocus>
+    <input id="searchInput" type="search" aria-label="토픽명" placeholder="토픽명 검색" autocomplete="off" enterkeyhint="search" autofocus>
     <button id="searchClose" aria-label="검색 닫기">×</button>
   </div>
   <p id="searchStatus" role="status"></p>
@@ -441,9 +441,8 @@ function updateSearch() {
   }
   const matches = allTopics.filter(t =>
     !/^\[part\d/.test(t.titleKey) &&
-    (t.titleKey.includes(query) || t.domainKey.includes(query))
+    t.titleKey.includes(query)
   );
-  matches.sort((a, b) => Number(b.titleKey.includes(query)) - Number(a.titleKey.includes(query)));
   searchStatus.textContent = matches.length ? '검색 결과 ' + matches.length + '개' : '검색 결과가 없습니다.';
   const items = document.createDocumentFragment();
   for (const topic of matches) {
@@ -513,7 +512,7 @@ function renderNav(data) {
     info.topics.forEach(t => {
       allTopics.push({
         domain: fname, ...t, label: info.label, index: allTopics.length,
-        titleKey: normalize(t.name), domainKey: normalize(info.label + '|' + info.desc)
+        titleKey: normalize(t.name)
       });
     });
 
