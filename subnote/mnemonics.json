@@ -482,12 +482,6 @@
   {
     "domain": "SEC",
     "fname": "sec",
-    "topic": "5. XSS (Cross-Site Scripting)",
-    "mnemonic": "<·>"
-  },
-  {
-    "domain": "SEC",
-    "fname": "sec",
     "topic": "8. 공격 벡터 (Attack Vector)",
     "mnemonic": "<거식보/탐대복>"
   },
@@ -718,6 +712,12 @@
     "fname": "nw",
     "topic": "4. IPv6 (Internet Protocol version 6)",
     "mnemonic": "<듀터트>"
+  },
+  {
+    "domain": "NW",
+    "fname": "nw",
+    "topic": "[하위] 2-1. TCP 3-way Handshake",
+    "mnemonic": "<SSAA/FAFA>"
   },
   {
     "domain": "NW",
@@ -1298,6 +1298,12 @@
   {
     "domain": "CA/OS",
     "fname": "caos",
+    "topic": "3. 캐시 메모리 (Cache Memory)",
+    "mnemonic": "<태라단 / 태단 / 태세단>"
+  },
+  {
+    "domain": "CA/OS",
+    "fname": "caos",
     "topic": "[하위] 3-1. 캐시 일관성 (Cache Coherence)",
     "mnemonic": "<캐변/스디엠>"
   },
@@ -1436,6 +1442,12 @@
   {
     "domain": "CA/OS",
     "fname": "caos",
+    "topic": "4. CXL (Compute Express Link)",
+    "mnemonic": "<IC/ICM/IM>"
+  },
+  {
+    "domain": "CA/OS",
+    "fname": "caos",
     "topic": "1. 고가용성 (HA, High Availability)",
     "mnemonic": "<핫뮤컨>"
   },
@@ -1474,6 +1486,12 @@
     "fname": "bizpm",
     "topic": "[하위] 2-1. 소규모 정보시스템 구축 사업",
     "mnemonic": "<연시타클적>"
+  },
+  {
+    "domain": "BIZ/PM",
+    "fname": "bizpm",
+    "topic": "3. ISMP (Information System Master Plan)",
+    "mnemonic": "<착방업정이 / 경프계 / 전벤정검 / 현업정검 / 아연작검 / 계분예제평>"
   },
   {
     "domain": "BIZ/PM",
