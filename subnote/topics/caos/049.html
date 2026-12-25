@@ -21,11 +21,23 @@
 <li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>Core dumped</strong></u></span>, 잘못된 포인터 참조, 배열 인덱스 오류, NULL 포인터, 스택 오버플로우</li>
 <li><strong>분류</strong>: 메모리 관리</li>
 <li><strong>발생 원인 및 해결방안:</strong><div class="table-scroll"><table>
-<tr><th><strong>측면</strong></th><th><strong>발생 원인</strong></th><th><strong>해결 방안</strong></th></tr>
-<tr><td><strong>프로그래밍</strong></td><td>포인터 초기화 누락, NULL 역참조, 배열 범위 초과 접근, Use-After-Free</td><td>포인터 초기화 및 NULL 체크, 배열 경계 검증, 메모리 해제 후 포인터 NULL 설정</td></tr>
-<tr><td><strong>메모리 관리</strong></td><td>메모리 누수, 이중 해제(Double Free), 미사용 동적 메모리 접근</td><td>할당·해제 짝 맞추기, 스마트 포인터(C++) 사용, 해제 후 참조 금지</td></tr>
-<tr><td><strong>운영체제/보안</strong></td><td>권한 없는 영역 접근, 스택/힙 경계 초과, 코드 실행 금지(NX) 영역 접근</td><td>접근 제어 정책 강화, ASLR, NX bit, Stack Guard 등 보호 기법 활용</td></tr>
-<tr><td><strong>디버깅/도구</strong></td><td>원인 파악 어려움, 숨겨진 포인터 오류, 실행 중 메모리 충돌</td><td>Valgrind/ASan 동적 분석, gdb 위치 추적, 정적 분석 도구(cppcheck) 활용</td></tr>
+<tr><th>구분</th><th>발생 원인</th><th>해결 방안</th></tr>
+<tr><td><strong>프로그래밍</strong></td><td>포인터 초기화 누락</td><td>포인터 선언 시 NULL 또는 유효 주소 할당</td></tr>
+<tr><td></td><td>NULL 역참조</td><td>포인터 사용 전 NULL 여부 검증</td></tr>
+<tr><td></td><td>배열 범위 초과 접근</td><td>배열 인덱스 및 버퍼 경계 검증</td></tr>
+<tr><td></td><td>잘못된 포인터 연산</td><td>포인터 자료형 및 주소 범위 검증</td></tr>
+<tr><td><strong>메모리 관리</strong></td><td>해제 후 접근(Use-After-Free)</td><td>해제 후 참조 금지 및 포인터 NULL 설정</td></tr>
+<tr><td></td><td>이중 해제(Double Free)</td><td>메모리 소유권 관리 및 스마트 포인터 활용</td></tr>
+<tr><td></td><td>미할당 메모리 접근</td><td>동적 메모리 할당 성공 여부 검증</td></tr>
+<tr><td></td><td>스택 오버플로우</td><td>재귀 호출 깊이 제한 및 반복문 전환</td></tr>
+<tr><td></td><td>힙 버퍼 오버플로우</td><td>동적 할당 크기 및 쓰기 범위 검증</td></tr>
+<tr><td><strong>운영체제·보안</strong></td><td>접근 권한 위반</td><td>메모리 영역별 읽기·쓰기 권한 검증</td></tr>
+<tr><td></td><td>읽기 전용 영역 수정</td><td>쓰기 가능한 메모리 영역에 복사 후 수정</td></tr>
+<tr><td></td><td>실행 금지(NX) 영역 실행</td><td>실행 권한 및 함수 포인터 유효성 검증</td></tr>
+<tr><td></td><td>매핑 해제 영역 접근</td><td>메모리 매핑 상태 및 생명주기 관리</td></tr>
+<tr><td><strong>디버깅·분석</strong></td><td>비정상 종료 위치 식별 곤란</td><td>GDB·Core Dump 기반 호출 스택 추적</td></tr>
+<tr><td></td><td>잠재적 메모리 접근 오류</td><td>Valgrind·AddressSanitizer(ASan) 활용</td></tr>
+<tr><td></td><td>소스코드 내 포인터 결함</td><td>Cppcheck 등 정적 분석 도구 활용</td></tr>
 </table></div>
 </li>
 <li><strong>인사이트</strong>: Segmentation Fault는 메모리 보호 메커니즘이 제대로 동작한다는 신호이며, 오류 발생 즉시 프로세스를 종료하여 추가 피해를 막음. 보안 관점에서 Stack Canary, ASLR이 Segfault를 이용한 공격을 방어함</li>

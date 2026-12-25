@@ -54,6 +54,7 @@
 <li>프로세스에 페이지 프레임을 더 할당하였음에도 페이지 부재율이 증가하는 현상</li>
 <li>원인: Locality를 고려하지 않은 FIFO의 한계로 인한 page fault 증가 발생</li>
 <li>영향: 페이지 부재율 증가로 인한 성능 저하 및 스레싱 발생</li>
+<li>해결방안: <strong>스택 알고리즘(Stack Algorithm) 적용</strong> (포함성을 만족하는 OPT, LRU, LFU 등 사용)</li>
 </ul>
 </li>
 <li><strong>인사이트</strong>: 스레싱은 단순히 메모리를 추가하는 것으로 해결되지 않으며, 프로세스별 워킹셋 크기를 분석하여 적절한 메모리 할당이 근본적 해결책. 현대 시스템에서는 OOM(Out-Of-Memory) Killer가 스레싱 상황에서 일부 프로세스를 강제 종료함</li>

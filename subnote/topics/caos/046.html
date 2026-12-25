@@ -23,8 +23,11 @@
 <li><strong>페이지 교체 알고리즘: </strong><div class="table-scroll"><table>
 <tr><th>알고리즘</th><th>기준</th><th>특징</th><th>비고</th></tr>
 <tr><td><strong>FIFO</strong></td><td>가장 먼저 들어온 페이지</td><td>구현 간단</td><td>벨라디 이상(Belady’s Anomaly) 발생 가능</td></tr>
-<tr><td><strong>LRU</strong></td><td>가장 오래 전에 사용된 페이지</td><td>시간적 지역성 활용, 성능 우수</td><td>구현 비용 높음 (타임스탬프 필요)</td></tr>
-<tr><td><strong>LFU</strong></td><td>사용 빈도가 가장 낮은 페이지</td><td>빈도 기반</td><td>초기 페이지에 불리, 최근 패턴 반영 어려움</td></tr>
+<tr><td><strong>LRU</strong></td><td>가장 오래 전에 사용된 페이지</td><td>시간적 지역성 활용, 
+성능 우수</td><td>구현 비용 높음 
+(타임스탬프 필요)</td></tr>
+<tr><td><strong>LFU</strong></td><td>사용 빈도가 가장 낮은 페이지</td><td>빈도 기반</td><td>초기 페이지에 불리, 
+최근 패턴 반영 어려움</td></tr>
 <tr><td><strong>최적 (OPT)</strong></td><td>앞으로 가장 오래 사용되지 않을 페이지</td><td>이론적 최적</td><td>미래 예측 불가 → 성능 비교 기준(Benchmark)으로만 활용</td></tr>
 <tr><td><strong>클럭 (Clock/NRU)</strong></td><td>참조 비트 기반 LRU 근사</td><td>LRU 근사, 구현 효율적</td><td>실제 OS에서 가장 많이 채택</td></tr>
 </table></div>

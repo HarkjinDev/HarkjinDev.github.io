@@ -1442,6 +1442,12 @@
   {
     "domain": "CA/OS",
     "fname": "caos",
+    "topic": "[하위] 2-1. 오브젝트 스토리지(Object Storage)",
+    "mnemonic": "<데메키/버게노>"
+  },
+  {
+    "domain": "CA/OS",
+    "fname": "caos",
     "topic": "4. CXL (Compute Express Link)",
     "mnemonic": "<IC/ICM/IM>"
   },
@@ -1988,55 +1994,55 @@
   {
     "domain": "GR",
     "fname": "gr",
-    "topic": "7. 정보시스템 운영 성과측정 메뉴얼(25.11.)",
-    "mnemonic": "<운유비/기업공고>"
+    "topic": "[하위] 6-2. 인공지능(AI) 구축사업 대가산정(26.11. 개정안 참고)",
+    "mnemonic": "<서커특시인>"
   },
   {
     "domain": "GR",
     "fname": "gr",
-    "topic": "8. 생성형 AI 서비스 이용자를 위한 개인정보 보호 가이드(26. 5.)",
+    "topic": "7. 생성형 AI 서비스 이용자를 위한 개인정보 보호 가이드(26. 5.)",
     "mnemonic": "<원전후가/프실기외>"
   },
   {
     "domain": "GR",
     "fname": "gr",
-    "topic": "9. 금융분야 인공지능 가이드라인 (2026.6.)",
+    "topic": "8. 금융분야 인공지능 가이드라인 (2026.6.)",
     "mnemonic": "<거합보신/안신보>"
   },
   {
     "domain": "GR",
     "fname": "gr",
-    "topic": "9. 금융분야 인공지능 가이드라인 (2026.6.)",
+    "topic": "8. 금융분야 인공지능 가이드라인 (2026.6.)",
     "mnemonic": "<휴오킬사>"
   },
   {
     "domain": "GR",
     "fname": "gr",
-    "topic": "12. AI 보안 위협 대응 메뉴얼(KISA, 26.7.)",
+    "topic": "11. AI 보안 위협 대응 메뉴얼(KISA, 26.7.)",
     "mnemonic": "<편환정확>"
   },
   {
     "domain": "GR",
     "fname": "gr",
-    "topic": "12. AI 보안 위협 대응 메뉴얼(KISA, 26.7.)",
+    "topic": "11. AI 보안 위협 대응 메뉴얼(KISA, 26.7.)",
     "mnemonic": "<탈모공고>"
   },
   {
     "domain": "GR",
     "fname": "gr",
-    "topic": "12. AI 보안 위협 대응 메뉴얼(KISA, 26.7.)",
+    "topic": "11. AI 보안 위협 대응 메뉴얼(KISA, 26.7.)",
     "mnemonic": "<데개모애사>"
   },
   {
     "domain": "GR",
     "fname": "gr",
-    "topic": "13. 공공데이터 인공지능 친화적 관리 가이드라인(v1, 26.3.)",
+    "topic": "12. 공공데이터 인공지능 친화적 관리 가이드라인(v1, 26.3.)",
     "mnemonic": "<완일정/적유유>"
   },
   {
     "domain": "GR",
     "fname": "gr",
-    "topic": "15. 행정·공공기관 정보시스템 표준운영절차 가이드(2026.6, 행안부)",
+    "topic": "14. 행정·공공기관 정보시스템 표준운영절차 가이드(2026.6, 행안부)",
     "mnemonic": "<요변장문 / 구이서백 / 배테연형운>"
   },
   {
