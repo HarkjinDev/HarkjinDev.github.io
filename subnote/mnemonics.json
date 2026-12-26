@@ -1718,6 +1718,12 @@
   {
     "domain": "BIZ/PM",
     "fname": "bizpm",
+    "topic": "[하위] 1-2. SNAP(Software Non-functional Assessment Process)",
+    "mnemonic": "<데인기아>"
+  },
+  {
+    "domain": "BIZ/PM",
+    "fname": "bizpm",
     "topic": "[하위] 5-2. 분할 발주제도",
     "mnemonic": "<공기부>"
   },
@@ -1828,6 +1834,12 @@
     "fname": "ds",
     "topic": "7. 오토 스케일링 (Auto Scaling)",
     "mnemonic": "<반예스>"
+  },
+  {
+    "domain": "DS",
+    "fname": "ds",
+    "topic": "7. 오토 스케일링 (Auto Scaling)",
+    "mnemonic": "<로헬트에>"
   },
   {
     "domain": "DS",
