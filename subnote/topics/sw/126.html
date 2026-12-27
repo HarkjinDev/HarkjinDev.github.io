@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>6. 워크플로우 관리 (Workflow Management)</title>
+  <title>4. 리버스 프록시 (Reverse Proxy)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,28 +15,30 @@
   </style>
 </head>
 <body>
-<h4>6. 워크플로우 관리 (Workflow Management)</h4>
+<h4>4. 리버스 프록시 (Reverse Proxy)</h4>
 <ul>
-<li><strong>정의</strong>: 업무 프로세스의 단계·조건·참여자·자동화 규칙을 정의하고 실행·모니터링하는 시스템</li>
-<li><strong>키워드</strong>: DAG(Directed Acyclic Graph), 오케스트레이션, Apache Airflow, 태스크 의존성, 스케줄링, 재시도</li>
+<li><strong>정의</strong>: 클라이언트와 백엔드 서버 사이에서 클라이언트 요청을 대신 받아 내부 서버로 전달하고 응답을 반환하는 중간 서버</li>
+<li><strong>키워드</strong>: 포워드 프록시, Nginx, HAProxy, 캐싱, SSL 종료, 로드밸런싱, 보안</li>
 <li><strong>분류</strong>: 형상관리/배포</li>
-<li><strong>워크플로우 관리 핵심 개념</strong>:<div class="table-scroll"><table>
-<tr><th><strong>개념</strong></th><th><strong>설명</strong></th></tr>
-<tr><td><strong>DAG</strong></td><td>태스크 간 방향성 있는 비순환 의존 그래프</td></tr>
-<tr><td><strong>오케스트레이션</strong></td><td>중앙 조율자가 태스크 실행 순서·조건 제어</td></tr>
-<tr><td><strong>코레오그래피</strong></td><td>각 서비스가 이벤트로 자율적으로 반응</td></tr>
-<tr><td><strong>스케줄링</strong></td><td>시간·이벤트 기반 워크플로우 자동 트리거</td></tr>
+<li><strong>포워드 프록시 vs 리버스 프록시 비교</strong>:<div class="table-scroll"><table>
+<tr><th>구분</th><th>포워드 프록시</th><th>리버스 프록시</th></tr>
+<tr><td>위치</td><td>클라이언트 앞</td><td>서버 앞</td></tr>
+<tr><td>대리 대상</td><td>클라이언트</td><td>서버</td></tr>
+<tr><td>주요 용도</td><td>클라이언트 익명화, 우회</td><td>서버 보호, 로드밸런싱</td></tr>
+<tr><td>서버 인지</td><td>서버가 클라이언트 실IP 모름</td><td>클라이언트가 서버 구성 모름</td></tr>
 </table></div>
 </li>
-<li><strong>주요 워크플로우 관리 도구</strong>:<div class="table-scroll"><table>
-<tr><th>도구</th><th>특징</th></tr>
-<tr><td>Apache Airflow</td><td>Python DAG 기반, 데이터 파이프라인</td></tr>
-<tr><td>Prefect</td><td>현대적 Python 워크플로우, 동적 구성</td></tr>
-<tr><td>Argo Workflows</td><td>Kubernetes 네이티브 컨테이너 워크플로우</td></tr>
-<tr><td>AWS Step Functions</td><td>서버리스 시각적 워크플로우</td></tr>
+<li><strong>구성요소·기술요소:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>구성요소</th><th>핵심 기술</th></tr>
+<tr><td><strong>트래픽제어</strong></td><td><strong>로드밸런싱 알고리즘</strong></td><td>라운드로빈·최소연결 등 분산방식</td></tr>
+<tr><td></td><td><strong>헬스체크</strong></td><td>백엔드서버 상태 주기적 확인</td></tr>
+<tr><td><strong>보안</strong></td><td><strong>SSL/TLS Termination</strong></td><td>암호화 연결을 프록시에서 종료처리</td></tr>
+<tr><td></td><td><strong>WAF/DDOS 연계</strong></td><td>공격 패턴 탐지·차단</td></tr>
+<tr><td><strong>성능최적화</strong></td><td><strong>캐싱</strong></td><td>자주요청되는 응답 임시저장</td></tr>
+<tr><td></td><td><strong>압축(Gzip)</strong></td><td>응답데이터 압축전송</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 오케스트레이션과 코레오그래피는 <strong>MSA 내 서비스 협력 방식의 두 축</strong>으로, 오케스트레이션은 중앙 제어로 가시성이 높고 코레오그래피는 분산 자율로 결합도가 낮음.</li>
+<li><strong>인사이트</strong>: 리버스 프록시는 <strong>백엔드 서버 구조를 클라이언트에 완전히 숨기는 추상화 계층</strong>으로, MSA에서 API Gateway와 함께 외부 노출 지점을 단일화하는 핵심 인프라.</li>
 </ul>
 
 </body>

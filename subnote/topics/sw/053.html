@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 2-3. fan-in / fan-out</title>
+  <title>[하위] 2-2. 결합도 (Coupling)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,25 +15,22 @@
   </style>
 </head>
 <body>
-<h4>[하위] 2-3. fan-in / fan-out</h4>
+<h4>[하위] 2-2. 결합도 (Coupling)</h4>
 <ul>
-<li><strong>정의</strong>: fan-in은 특정 모듈을 호출하는 상위 모듈의 수, fan-out은 특정 모듈이 호출하는 하위 모듈의 수</li>
-<li><strong>키워드</strong>: 구조도(Structure Chart), 모듈 복잡도, 재사용성, 제어 범위</li>
+<li><strong>정의</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>모듈 간 상호 의존</strong></u></span>하는 정도를 나타내는 척도로, 낮을수록 모듈 독립성이 높음</li>
+<li><strong>키워드</strong>: 6단계, 내용 결합도, 자료 결합도, 낮을수록 좋음</li>
 <li><strong>분류</strong>: 설계 원리/패턴</li>
-<li><strong>fan-in / fan-out 특성</strong>:  <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;인상아하&gt;</strong></span><div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>fan-in</strong></th><th><strong>fan-out</strong></th></tr>
-<tr><td>정의</td><td>해당 모듈을 호출하는 모듈 수</td><td>해당 모듈이 호출하는 모듈 수</td></tr>
-<tr><td>높을 때</td><td>재사용성 높음</td><td>복잡도 높음, 오류 전파 위험</td></tr>
-<tr><td>낮을 때</td><td>재사용 미흡</td><td>단순하고 독립적</td></tr>
-<tr><td>이상적 설계</td><td>높음 (공유 모듈 활용)</td><td>낮음 (7 이하 권장)</td></tr>
+<li><strong>결합도 6단계 (낮음 → 높음)</strong>:   <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;자료구조제어는외부공통내용이다&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>수준</th><th>유형</th><th>설명</th></tr>
+<tr><td>최저</td><td>자료 (Data)</td><td>단순 값(파라미터)만 전달 (최이상적)</td></tr>
+<tr><td>↑</td><td>스탬프 (Stamp)</td><td>자료 구조(레코드) 전달</td></tr>
+<tr><td>↑</td><td>제어 (Control)</td><td>제어 플래그 전달로 동작 제어</td></tr>
+<tr><td>↑</td><td>외부 (External)</td><td>외부 환경·포맷에 의존</td></tr>
+<tr><td>↑</td><td>공통 (Common)</td><td>전역 변수 공유</td></tr>
+<tr><td>최고</td><td>내용 (Content)</td><td>다른 모듈 내부 직접 참조·수정</td></tr>
 </table></div>
 </li>
-<li><strong>설계 지침</strong>:<ul>
-<li>fan-in 높은 모듈: 공통 유틸리티로 품질 관리 집중</li>
-<li>fan-out 높은 모듈: 하위 모듈 수 축소 또는 중간 모듈 삽입</li>
-</ul>
-</li>
-<li><strong>인사이트</strong>: fan-in이 높으면 <strong>재사용성은 높지만 해당 모듈의 오류가 전체에 영향</strong>을 미치므로 철저한 테스트가 필수이며, fan-out이 과다하면 모듈 분리 설계 재검토 필요.</li>
+<li><strong>인사이트</strong>: <strong>자료 결합도(가장 낮음) ↔︎ 내용 결합도(가장 높음)</strong>의 양 극단을 기준점으로 기억하며, 결합도는 <strong>테스트·유지보수 난이도와 비례 관계</strong>임을 강조.</li>
 </ul>
 
 </body>

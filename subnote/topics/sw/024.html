@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>3. CBD 방법론 (Component Based Development)</title>
+  <title>2. 정보공학 방법론 (Information Engineering Methodology)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,23 +15,26 @@
   </style>
 </head>
 <body>
-<h4>3. CBD 방법론 (Component Based Development)</h4>
+<h4>2. 정보공학 방법론 (Information Engineering Methodology)</h4>
 <ul>
-<li><strong>정의:</strong> 독립적인 기능을 수행하는 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>소프트웨어 컴포넌트를 부품처럼 조립</strong></u></span>하여 시스템을 구축하는 재사용 중심의 개발 방법론</li>
-<li><strong>키워드:</strong> 컴포넌트(Component), 인터페이스(Interface), 블랙박스 재사용(Black-box Reuse), 리포지토리(Repository), 조립(Assembly)</li>
+<li><strong>정의:</strong> <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>비즈니스 데이터 중심으로 전사적 관점</strong></u></span>에서 분석·설계하는 데이터 중심 개발 방법론</li>
+<li><strong>키워드:</strong> ISP(Information Strategy Planning), 데이터 중심(Data-Driven), CASE 도구, CRUD 매트릭스, 정보 피라미드, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>분할과 정복(Top-Down)</strong></u></span>, BAA, BSD, SC</li>
 <li><strong>분류:</strong> 개발 방법론</li>
-<li><strong>특징: </strong>생산성, 고품질, 재사용, 변경용이성, 기술집약성, 관리용이성, 사용자 중심</li>
+<li><strong>특징:</strong> 기업 중심 방법론, 데이터 중심 설계, 분할과 정복, 공학적 접근 방식, 사용자 참여 유도</li>
 <li><strong>단계별 주요 산출물 및 구성요소: </strong><div class="table-scroll"><table>
-<tr><th><strong>단계</strong></th><th><strong>연관 항목 및 산출물</strong></th><th><strong>설명</strong></th></tr>
-<tr><td><strong>1. 분석 (Analysis)</strong></td><td>비즈니스 모델 / 컴포넌트 추출</td><td>요구사항 분석 및 컴포넌트 식별</td></tr>
-<tr><td><strong>2. 설계 (Design)</strong></td><td>컴포넌트 명세서 (CS)</td><td>인터페이스 및 외부 속성 정의</td></tr>
-<tr><td></td><td>컴포넌트 설계서 (CD)</td><td>내부 로직 및 데이터 구조 설계</td></tr>
-<tr><td><strong>3. 구현 (Implementation)</strong></td><td>컴포넌트 제작 / 단위 테스트</td><td>컴포넌트 코딩 및 품질 검증</td></tr>
-<tr><td><strong>4. 조립 및 통합 (Assembly)</strong></td><td>컴포넌트 조립도 / 통합 테스트</td><td>컴포넌트 결합 및 시스템 완성</td></tr>
-<tr><td><strong>5. 인도 (Deployment)</strong></td><td>사용자 매뉴얼 / 설치 파일</td><td>시스템 배포 및 유지보수 가동</td></tr>
+<tr><th><strong>단계</strong></th><th><strong>연관 항목 및 산출물</strong></th><th><strong>설명 </strong></th></tr>
+<tr><td><strong>1. 정보전략계획 (ISP)</strong></td><td>경영전략/업무프로세스 분석</td><td>전략 도출 및 아키텍처 개발</td></tr>
+<tr><td><strong>2. 업무영역분석 (BAA)</strong></td><td>CRUD 매트릭스</td><td>프로세스·데이터 상관관계 시각화</td></tr>
+<tr><td></td><td>데이터 모델 다이어그램</td><td>ERD를 상세히 확장한 도표</td></tr>
+<tr><td></td><td>프로세스 분할/의존도</td><td>기능 트리 분할 및 관계 파악</td></tr>
+<tr><td><strong>3. 업무시스템설계 (BSD)</strong></td><td>상세 ERD / 액션 다이어그램</td><td>관계 시각화 및 로직 상세 설계</td></tr>
+<tr><td></td><td>데이터 흐름도 (DFD)</td><td>프로세스별 데이터 흐름 표현</td></tr>
+<tr><td></td><td>결정 트리 (Decision Tree)</td><td>로직 분기 및 조건·결과 기술</td></tr>
+<tr><td><strong>4. 시스템구축 (SC)</strong></td><td>데이터 사용 분석</td><td>경로별 관계비를 숫자로 표현</td></tr>
+<tr><td></td><td>물리적 데이터베이스 설계</td><td>성능 최적화 물리 DB 설계</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트:</strong> CBD 방법론은 "만드는 것(Build)"에서 "조립하는 것(Buy/Assemble)"으로 소프트웨어 패러다임을 전환했습니다. 특히 <strong>Black-box Reuse</strong>를 통해 내부 로직의 수정을 막고 인터페이스 준수만을 강제함으로써, 현대의 <strong>MSA(Microservice Architecture)</strong>와 클라우드 기반 서비스 확장의 기술적 토대가 되었습니다.</li>
+<li><strong>인사이트:</strong> 정보공학 방법론은 업무 절차보다 데이터(Data)의 안정성을 우선시하여 시스템 유지보수성을 극대화한 방법론입니다. 특히 <strong>ISP를 통한 경영 전략과의 연계(Alignment)가 핵심</strong>이며, 전사적인 대규모 공공·기업 시스템 구축 프로젝트에 최적화되어 있습니다.</li>
 </ul>
 
 </body>

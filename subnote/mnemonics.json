@@ -1064,6 +1064,12 @@
   {
     "domain": "SW",
     "fname": "sw",
+    "topic": "[하위] 3-2. 릴리즈(Release)",
+    "mnemonic": "<일카점다에>"
+  },
+  {
+    "domain": "SW",
+    "fname": "sw",
     "topic": "[하위] 1-5. STPA (System Theoretic Process Analysis)",
     "mnemonic": "<미불타지>"
   },

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[Part 4] 지침</title>
+  <title>7. ISO/IEC 27090:2026 (AI 시스템 보안 위협 및 침해 대응)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,7 +15,61 @@
   </style>
 </head>
 <body>
-<h3>[Part 4] 지침</h3>
+<h4><strong>7. ISO/IEC 27090:2026 (AI 시스템 보안 위협 및 침해 대응)</strong></h4>
+<ul>
+<li><strong>정의:</strong> AI 시스템 생애주기 전반의 보안 위협 탐지·완화 국제표준</li>
+<li><strong>키워드:</strong> AI 보안, 데이터 오염, 적대적 공격, 모델 탈취, 심층방어, AI 공급망</li>
+<li><strong>분류:</strong> 정보보호 / AI 보안</li>
+<li><strong>리드문:</strong> AI 생애주기 전반의 신뢰성 확보, ISO/IEC 27090의 개념</li>
+<li><strong>정식 명칭:</strong> Cybersecurity — Artificial intelligence (AI) — Addressing security threats and compromises to AI systems</li>
+<li><strong>ISO/IEC 27090 표준 구성체계:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td>기본사항</td><td>1~4장</td><td>적용범위, 인용표준, 용어 정의, 약어</td><td>기본사항 정의</td></tr>
+<tr><td>주요사항</td><td>5장. 정보보안 적용</td><td>AI 거버넌스, 제로트러스트, 공급망 관리 등</td><td>예방체계 구축</td></tr>
+<tr><td></td><td>6장. AI 시스템 침해 유형</td><td>9대 보안 위협별 특성·영향·탐지·완화 방안</td><td>위협유형 분석</td></tr>
+<tr><td></td><td>7장. 완화 대책 및 상호작용</td><td>보안대책 간 충돌, 지속성, 효과 저하 관리</td><td>대응효과 유지</td></tr>
+<tr><td>부속서</td><td>Annex A</td><td>AI 생애주기·보호자산별 공격 매핑</td><td>공격대상 식별</td></tr>
+<tr><td></td><td>Annex B</td><td>기존 사이버공격의 AI 특화 형태</td><td>기존위협 확장</td></tr>
+</table></div>
+</li>
+<li><strong>AI 시스템 정보보안 적용 방안(5장): </strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th></tr>
+<tr><td>관리적</td><td>AI 거버넌스</td><td>AI 보안 정책, 책임체계, 위험관리 절차 수립</td></tr>
+<tr><td></td><td>공급망 관리</td><td>외부 모델·데이터·라이브러리 출처 및 무결성 검증</td></tr>
+<tr><td>기술적</td><td>제로트러스트</td><td>사용자·모델·데이터 접근 지속 검증 및 최소권한 적용</td></tr>
+<tr><td></td><td>SW공학 모범사례</td><td>시큐어코딩, 형상관리, 보안 개발 생명주기 적용</td></tr>
+<tr><td>검증적</td><td>위협 모델링</td><td>AI 자산, 공격표면, 위협 시나리오 식별</td></tr>
+<tr><td></td><td>레드팀</td><td>적대적 모의시험을 통한 AI 취약점 및 방어력 검증</td></tr>
+</table></div>
+</li>
+<li><strong>AI 시스템 9대 보안 위협 및 대응방안(6장): </strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>보안 위협</th><th>주요 내용</th><th>대응방안</th></tr>
+<tr><td>데이터</td><td>데이터 오염</td><td>학습데이터 조작으로 모델의 판단 왜곡</td><td>출처·무결성 검증</td></tr>
+<tr><td></td><td>멤버십 추론</td><td>특정 데이터의 학습 참여 여부 추론</td><td>차등프라이버시</td></tr>
+<tr><td></td><td>모델 역전</td><td>모델 출력으로 학습데이터 특성 복원·추정</td><td>출력정보 제한</td></tr>
+<tr><td>모델</td><td>회피 공격</td><td>추론 단계 입력값 조작으로 오분류 유도</td><td>적대적 학습</td></tr>
+<tr><td></td><td>모델 탈취</td><td>모델 파일 유출 또는 반복 질의를 통한 모델 복제</td><td>접근·질의 제한</td></tr>
+<tr><td></td><td>직접 모델 오염</td><td>모델 가중치·파라미터 직접 변조</td><td>모델 서명 검증</td></tr>
+<tr><td>입출력</td><td>민감정보 출력</td><td>모델 응답을 통한 개인정보·기밀정보 노출</td><td>출력 필터링</td></tr>
+<tr><td></td><td>프롬프트 인젝션</td><td>악의적 지시를 주입하여 모델 행동 조작</td><td>지시·데이터 분리</td></tr>
+<tr><td></td><td>출력 내 인젝션</td><td>모델 출력에 포함된 악성 명령이 후속 시스템에 전달</td><td>출력 검증·격리</td></tr>
+</table></div>
+</li>
+<li><strong>AI 보안 위협 완화 대책(7장): </strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td>관리적</td><td>완화 대책 간 충돌 관리</td><td>보안대책 간 상충 및 부작용 분석</td><td>통제충돌 방지</td></tr>
+<tr><td></td><td>생애주기 연속성</td><td>개발·배포·운영 전반에 보안대책 지속 적용</td><td>보호연속성 확보</td></tr>
+<tr><td></td><td>보안 효과 저하 관리</td><td>모델 및 방어기법의 시간 경과에 따른 성능 재평가</td><td>방어성능 유지</td></tr>
+<tr><td>탐지적</td><td>로깅·모니터링</td><td>모델 입출력, 접근 이력, 이상행위 추적</td><td>이상행위 탐지</td></tr>
+<tr><td></td><td>악성 입력 탐지·필터링</td><td>분포 외 입력(OOD), 적대적 입력 식별</td><td>비정상입력 차단</td></tr>
+<tr><td>예방적</td><td>개발환경 보호</td><td>학습환경·저장소·AI 개발 파이프라인 보호</td><td>개발환경 격리</td></tr>
+<tr><td></td><td>모델 사용 제한</td><td>API 호출 빈도·사용량 제한으로 모델 추출 위험 완화</td><td>과다질의 제한</td></tr>
+<tr><td></td><td>모델 크기 최적화</td><td>업무 목적과 보안 위험을 고려한 모델 규모 조정</td><td>모델규모 최적화</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트:</strong> ISO/IEC 42001 기반 AI 관리체계에 ISO/IEC 27090의 기술적 보안대책을 연계하고, 에이전틱 AI 환경에서는 OWASP Agentic Top 10을 활용하여 메모리·도구·권한 관련 위협까지 보완 필요.</li>
+</ul>
+<hr/>
 
 </body>
 </html>

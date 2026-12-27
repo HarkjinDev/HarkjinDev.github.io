@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>6. UNIX 파일 시스템 (UNIX File System)</title>
+  <title>4. 메모리 누수 (Memory Leak)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,22 +15,20 @@
   </style>
 </head>
 <body>
-<h4>6. UNIX 파일 시스템 (UNIX File System)</h4>
+<h4>4. 메모리 누수 (Memory Leak)</h4>
 <ul>
-<li><strong>정의</strong>: UNIX 운영체제에서 파일 저장 및 관리를 위한 계층적 디렉토리 구조와 i-node 기반의 파일 시스템</li>
-<li><strong>키워드</strong>: 부트블록, 슈퍼블록, i-node, 데이터블록, 접근제어</li>
+<li><strong>정의</strong>: 프로그램이 할당한 메모리를 더 이상 사용하지 않음에도 해제하지 않아 가용 메모리가 점진적으로 감소하는 현상</li>
+<li><strong>키워드</strong>: 참조 카운팅, 가비지 컬렉터, 순환 참조, 힙 메모리 고갈</li>
 <li><strong>분류</strong>: 메모리 관리</li>
-<li><strong>구성 요소:   </strong><span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;부슈아데&gt;</strong></span><div class="table-scroll"><table>
-<tr><th>구성요소</th><th>역할</th><th>핵심</th></tr>
-<tr><td><strong>부트 블록 (Boot Block)</strong></td><td>부팅 시 필요한 부트스트랩 코드 저장</td><td>부팅 코드 저장</td></tr>
-<tr><td><strong>슈퍼 블록 (Super Block)</strong></td><td>파일 시스템 전체 정보 저장 
-(블록 크기·빈 블록 수·i-node 수)</td><td>파일 시스템 메타</td></tr>
-<tr><td><strong>i-node 블록</strong></td><td>각 파일의 메타데이터 저장 (i-node 테이블)</td><td>파일 메타데이터</td></tr>
-<tr><td><strong>데이터 블록</strong></td><td>실제 파일 내용 저장</td><td>파일 실제 내용</td></tr>
+<li><strong>언어별 메모리 관리: </strong><div class="table-scroll"><table>
+<tr><th>언어</th><th>메모리 관리 방식</th><th>메모리 누수 대응</th></tr>
+<tr><td>C/C++</td><td>수동 관리 (malloc/free, new/delete)</td><td>스마트 포인터(unique_ptr, shared_ptr), RAII 패턴</td></tr>
+<tr><td>Java</td><td>가비지 컬렉터(GC) 자동 관리</td><td>정적 컬렉션의 순환 참조 주의, WeakReference 활용</td></tr>
+<tr><td>Python</td><td>참조 카운팅 + GC</td><td>순환 참조는 GC가 처리, gc.collect() 명시 호출</td></tr>
+<tr><td>Rust</td><td>소유권(Ownership) 시스템</td><td>컴파일 타임에 메모리 누수 방지 (GC 불필요)</td></tr>
 </table></div>
 </li>
-<li><strong>접근 권한</strong>: <code>rwxrwxrwx</code> — 소유자/그룹/기타 사용자 각 3비트</li>
-<li><strong>인사이트</strong>: UNIX 파일 시스템은 모든 것을 파일로 추상화하는 철학(Everything is a file)이 특징이며, 하드 링크(i-node 공유)와 심볼릭 링크(경로 참조)의 차이를 시험에서 자주 출제함</li>
+<li><strong>인사이트</strong>: 가비지 컬렉터가 있는 언어도 순환 참조나 정적 캐시 미관리로 논리적 메모리 누수가 발생할 수 있음. 장기 실행 서버에서 메모리 사용량 모니터링과 힙 덤프 분석은 필수 운영 역량임</li>
 </ul>
 
 </body>

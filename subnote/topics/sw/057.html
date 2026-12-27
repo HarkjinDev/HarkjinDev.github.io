@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>5. 소프트웨어 3R (Reverse/Re-engineering/Reuse)</title>
+  <title>[하위] 4-1. 코드스멜 (Code Smell)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,46 +15,23 @@
   </style>
 </head>
 <body>
-<h4>5. 소프트웨어 3R (Reverse/Re-engineering/Reuse)</h4>
+<h4>[하위] 4-1. 코드스멜 (Code Smell)</h4>
 <ul>
-<li><strong>정의</strong>: 기존 소프트웨어를 분석(역공학), 변환(재공학), 재활용(재사용)하여 소프트웨어 생산성과 품질을 향상시키는 활동의 총칭</li>
-<li><strong>키워드</strong>: 역공학(Reverse Engineering), 재공학(Re-engineering), 재사용(Reuse), 레거시 시스템, 마이그레이션</li>
+<li><strong>정의</strong>: 코드에 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>잠재적 문제가 있음을 시사하는 표면적 징후</strong></u></span>로, 리팩토링이 필요함을 나타내는 신호</li>
+<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>기술 부채</strong></u></span>, 리팩토링 트리거, 잠재적 위험, 나쁜 코드 패턴, 스파게티 코드, 에일리언 코드, 설계 악취</li>
 <li><strong>분류</strong>: 설계 원리/패턴</li>
-<li><strong>3R 관계</strong>: 순공학(분석 → 설계 → 구현)<div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>방향</strong></th><th><strong>목적</strong></th></tr>
-<tr><td><strong>역공학 (Reverse)</strong></td><td>구현 → 설계/명세</td><td>레거시 이해·문서화</td></tr>
-<tr><td><strong>재공학(재구조화, Re-engineering)</strong></td><td>구현 → (개선) → 구현</td><td>시스템 현대화·품질 향상</td></tr>
-<tr><td><strong>재사용 (Reuse)</strong></td><td>기존 자산 → 신규 시스템</td><td>개발 생산성 향상</td></tr>
+<li><strong>주요 코드스멜 유형</strong>:<div class="table-scroll"><table>
+<tr><th>유형</th><th>설명</th></tr>
+<tr><td><strong>긴 메서드 (Long Method)</strong></td><td>지나치게 긴 메서드, 이해·테스트 어려움</td></tr>
+<tr><td><strong>거대한 클래스 (Large Class)</strong></td><td>너무 많은 필드·메서드, SRP 위반</td></tr>
+<tr><td><strong>중복 코드 (Duplicated Code)</strong></td><td>동일 코드 반복, DRY 원칙 위반</td></tr>
+<tr><td><strong>긴 매개변수 목록 (Long Parameter List)</strong></td><td>파라미터 과다, 가독성 저하</td></tr>
+<tr><td><strong>데이터 덩어리 (Data Clumps)</strong></td><td>항상 함께 등장하는 데이터 그룹</td></tr>
+<tr><td><strong>기능 편애 (Feature Envy)</strong></td><td>다른 클래스 데이터를 과도하게 참조</td></tr>
+<tr><td><strong>주석 과다 (Comments)</strong></td><td>이해하기 어려운 코드를 주석으로 설명</td></tr>
 </table></div>
 </li>
-<li><strong>주요 활동:</strong><div class="table-scroll"><table>
-<tr><th>구분</th><th>주요 활동</th><th>설명</th><th>핵심</th></tr>
-<tr><td><strong>역공학</strong></td><td><strong>소스코드 분석</strong></td><td>기존 소스코드에서 설계·구조 정보 추출</td><td>코드→설계 추출</td></tr>
-<tr><td></td><td><strong>바이너리 분석</strong></td><td>실행파일의 추출 및 분석(디컴파일)</td><td>디지털 포렌식</td></tr>
-<tr><td></td><td><strong>설계 문서 복원</strong></td><td>코드 기반으로 클래스·컴포넌트·ERD 재생성</td><td>문서 재생성</td></tr>
-<tr><td></td><td><strong>아키텍처 복원</strong></td><td>시스템 전체 구조·의존성 관계 역추출</td><td>구조 파악</td></tr>
-<tr><td></td><td><strong>데이터 구조 분석</strong></td><td>DB 스키마·데이터 흐름 역분석</td><td>DB 구조 복원</td></tr>
-<tr><td></td><td><strong>요구사항 복원</strong></td><td>현행 시스템 기능에서 요구사항 역도출</td><td>요구사항 재정의</td></tr>
-<tr><td><strong>재공학</strong></td><td><strong>코드 재구조화</strong></td><td>기능 변경 없이 코드 품질·구조 개선</td><td>리팩토링</td></tr>
-<tr><td></td><td><strong>아키텍처 재설계</strong></td><td>노후 아키텍처를 현대적 구조로 전환</td><td>구조 혁신</td></tr>
-<tr><td></td><td><strong>플랫폼 전환</strong></td><td>레거시 플랫폼을 최신 플랫폼으로 이관</td><td>기술 현대화</td></tr>
-<tr><td></td><td><strong>데이터 마이그레이션</strong></td><td>기존 데이터를 새 구조·시스템으로 이전</td><td>데이터 이전</td></tr>
-<tr><td></td><td><strong>인터페이스 현대화</strong></td><td>UI·API를 현대적 표준으로 재설계</td><td>인터페이스 혁신</td></tr>
-<tr><td><strong>재사용</strong></td><td><strong>컴포넌트 식별</strong></td><td>재사용 가능한 모듈·컴포넌트 식별·분류</td><td>재사용 자산 발굴</td></tr>
-<tr><td></td><td><strong>컴포넌트 저장소 구축</strong></td><td>재사용 자산을 체계적으로 등록·관리</td><td>자산 라이브러리</td></tr>
-<tr><td></td><td><strong>재사용 표준화</strong></td><td>인터페이스·명세 표준화로 재사용성 향상</td><td>표준화</td></tr>
-<tr><td></td><td><strong>SPL 연계</strong></td><td>제품계열 기반 체계적 재사용 체계 구축</td><td>계획적 재사용</td></tr>
-<tr><td></td><td><strong>재사용 효과 측정</strong></td><td>재사용률·비용 절감 효과 정량 측정</td><td>재사용 ROI</td></tr>
-</table></div>
-</li>
-<li><strong>AI 개발 관점 3R 활용:</strong><div class="table-scroll"><table>
-<tr><th>3R</th><th>AI 개발 관점</th><th>주요 활동</th><th>AI 활용</th></tr>
-<tr><td><strong>역공학</strong></td><td><strong>AI 분석</strong></td><td>기존 코드·모델·데이터·프롬프트 분석</td><td>LLM 코드 분석, 모델 구조 분석</td></tr>
-<tr><td><strong>재공학</strong></td><td><strong>AI 구조개선</strong></td><td>데이터·모델·Prompt·RAG·Pipeline 재구조화</td><td>AI 기반 리팩토링·최적화</td></tr>
-<tr><td><strong>재사용</strong></td><td><strong>AI 재개발</strong></td><td>기존 AI를 새로운 모델/아키텍처로 재구축</td><td>Copilot, Agent, 생성형 AI 활용</td></tr>
-</table></div>
-</li>
-<li><strong>인사이트</strong>: 3R은 <strong>레거시 시스템 현대화 전략</strong>의 핵심으로,<span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong> 역공학으로 현황 파악 → 재공학으로 개선 → 추출된 자산을 재사용하는 순환 프로세스</strong></u></span>로 이해하면 답안 구조화에 효과적.</li>
+<li><strong>인사이트</strong>: 코드스멜은 <strong>즉각적 오류가 아닌 </strong><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>잠재적 품질 위험 신호</strong></u></span>로, 주석 과다는 역설적으로 코드 자체가 불명확하다는 스멜이며, 이름이 좋은 코드는 주석이 불필요.</li>
 </ul>
 
 </body>

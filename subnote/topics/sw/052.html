@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 2-2. 결합도 (Coupling)</title>
+  <title>[하위] 2-1. 응집도 (Cohesion)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,22 +15,23 @@
   </style>
 </head>
 <body>
-<h4>[하위] 2-2. 결합도 (Coupling)</h4>
+<h4>[하위] 2-1. 응집도 (Cohesion)</h4>
 <ul>
-<li><strong>정의</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>모듈 간 상호 의존</strong></u></span>하는 정도를 나타내는 척도로, 낮을수록 모듈 독립성이 높음</li>
-<li><strong>키워드</strong>: 6단계, 내용 결합도, 자료 결합도, 낮을수록 좋음</li>
+<li><strong>정의</strong>: 모듈 내부 구성 요소들이 얼마나 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>밀접하게 관련</strong></u></span>되어 하나의 목적을 수행하는지를 나타내는 척도</li>
+<li><strong>키워드</strong>: 7단계, 기능적 응집도, 우연적 응집도, 높을수록 좋음</li>
 <li><strong>분류</strong>: 설계 원리/패턴</li>
-<li><strong>결합도 6단계 (낮음 → 높음)</strong>:   <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;자료구조제어는외부공통내용이다&gt;</strong></span><div class="table-scroll"><table>
+<li><strong>응집도 7단계 (높음 → 낮음)</strong>:  <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;기순교절시논우&gt;</strong></span><div class="table-scroll"><table>
 <tr><th>수준</th><th>유형</th><th>설명</th></tr>
-<tr><td>최저</td><td>자료 (Data)</td><td>단순 값(파라미터)만 전달 (최이상적)</td></tr>
-<tr><td>↑</td><td>스탬프 (Stamp)</td><td>자료 구조(레코드) 전달</td></tr>
-<tr><td>↑</td><td>제어 (Control)</td><td>제어 플래그 전달로 동작 제어</td></tr>
-<tr><td>↑</td><td>외부 (External)</td><td>외부 환경·포맷에 의존</td></tr>
-<tr><td>↑</td><td>공통 (Common)</td><td>전역 변수 공유</td></tr>
-<tr><td>최고</td><td>내용 (Content)</td><td>다른 모듈 내부 직접 참조·수정</td></tr>
+<tr><td>최고</td><td>기능적 (Functional)</td><td>단일 기능만 수행 (최이상적)</td></tr>
+<tr><td>↑</td><td>순차적 (Sequential)</td><td>이전 출력이 다음 입력으로 연결</td></tr>
+<tr><td>↑</td><td>통신적 (Communicational)</td><td>동일 데이터 참조·처리</td></tr>
+<tr><td>↑</td><td>절차적 (Procedural)</td><td>순서 관련 여러 기능 포함</td></tr>
+<tr><td>↑</td><td>시간적 (Temporal)</td><td>같은 시점에 실행되는 기능 묶음</td></tr>
+<tr><td>↑</td><td>논리적 (Logical)</td><td>유사 범주의 기능을 선택적 실행</td></tr>
+<tr><td>최저</td><td>우연적 (Coincidental)</td><td>아무 관계 없는 기능의 임의 집합</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: <strong>자료 결합도(가장 낮음) ↔︎ 내용 결합도(가장 높음)</strong>의 양 극단을 기준점으로 기억하며, 결합도는 <strong>테스트·유지보수 난이도와 비례 관계</strong>임을 강조.</li>
+<li><strong>인사이트</strong>: 시험에서는 7단계를 <strong>순서와 함께 예시로 구분</strong>하는 것이 핵심이며, 기능적 응집도가 <strong>단일 책임 원칙(SRP)</strong>과 동일한 개념임을 연결하면 고득점.</li>
 </ul>
 
 </body>

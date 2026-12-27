@@ -2490,16 +2490,41 @@ TLS 세션키 협상에 사용</td></tr>
 <tr><th>구분</th><th>구성요소</th><th>핵심 기술</th></tr>
 <tr><td><strong>증거 수집</strong></td><td><strong>Write Blocker</strong></td><td>원본 미디어 쓰기 차단으로 증거 무결성 보호</td></tr>
 <tr><td></td><td><strong>라이브 포렌식</strong></td><td>휘발성 메모리·실행 프로세스·네트워크 연결 실시간 수집</td></tr>
+<tr><td></td><td><strong>Chain of Custody</strong></td><td>증거의 이력 추적, 증거의 연속성 확보</td></tr>
+<tr><td><strong>증거 획득</strong></td><td><strong>쓰기 방지</strong></td><td>저장 매체의 SW/HW 기반 쓰기 명령 차단</td></tr>
+<tr><td></td><td><strong>메모리 덤프</strong></td><td>물리 메모리의 데이터/세션/암호화키 정보 추출</td></tr>
 <tr><td><strong>분석 기법</strong></td><td><strong>메모리 포렌식</strong></td><td>RAM 덤프 분석으로 악성코드·암호화 키·실행 흔적 추출</td></tr>
-<tr><td></td><td><strong>파일 복구</strong></td><td>삭제·포맷된 파일 카빙(File Carving)으로 복원</td></tr>
+<tr><td></td><td><strong>파일,데이터 카빙</strong></td><td>삭제·포맷된 파일 카빙(File Carving)으로 복원</td></tr>
+<tr><td></td><td><strong>시그니처 분석</strong></td><td>Magic number, 파일 내부 구조 분석</td></tr>
 <tr><td></td><td><strong>타임라인 분석</strong></td><td>파일 생성·수정·접근 시간 기반 사건 경위 재구성</td></tr>
 <tr><td></td><td><strong>로그 분석</strong></td><td>OS·애플리케이션·네트워크 로그 기반 행위 추적</td></tr>
-<tr><td><strong>안티포렌식 대응</strong></td><td><strong>스테가노그래피 탐지</strong></td><td>이미지·파일 내 은닉 데이터 탐지</td></tr>
+<tr><td></td><td><strong>해시 분석</strong></td><td>증거 해시값 재검증, 무결성, 동일성 확인</td></tr>
+<tr><td><strong>안티 대응</strong></td><td><strong>스테가노그래피 탐지</strong></td><td>이미지·파일 내 은닉 데이터 탐지</td></tr>
 <tr><td></td><td><strong>암호화 분석</strong></td><td>암호화 볼륨·파일의 키 복구·복호화 시도</td></tr>
 <tr><td></td><td><strong>삭제 흔적 복구</strong></td><td>MFT·저널·슬랙 공간에서 삭제 증거 복원</td></tr>
 </table></div>
 </li>
 <li><strong>인사이트:</strong> 디지털 포렌식에서 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>원본 증거 보존이 최우선</strong></u></span>이며 Write Blocker·해시값 검증·Chain of Custody가 법적 증거 능력의 핵심 요건으로, 클라우드·암호화·안티포렌식 기술의 발전으로 증거 수집 범위와 기술적 난이도가 급격히 높아지면서 클라우드 포렌식·메모리 포렌식의 중요성이 빠르게 부상하고 있음</li>
+</ul>
+<h4>[하위] 1-1. 증거능력, 증명력</h4>
+<ul>
+<li>증거능력 vs 증명력 비교<div class="table-scroll"><table>
+<tr><th>비교항목</th><th>증거능력(Admissibility)</th><th>증명력(Probative Value)</th></tr>
+<tr><td>개념</td><td>재판에서 사실인정의 자료로 사용될 수 있는 법률상 자격</td><td>증거가 특정 사실의 존재 여부를 입증할 수 있는 실질적 가치</td></tr>
+<tr><td>핵심 질문</td><td>증거로 사용할 수 있는가?</td><td>얼마나 신뢰할 수 있는가?</td></tr>
+<tr><td>판단 목적</td><td><strong>법률적 사용 자격 판단</strong></td><td><strong>실질적 사실 입증 가치 판단</strong></td></tr>
+<tr><td>판단 대상</td><td>증거의 법률상 사용 가능 여부</td><td>증거가 사실인정에 기여하는 정도</td></tr>
+<tr><td>판단 주체</td><td>법원</td><td>법관</td></tr>
+<tr><td>판단 방식</td><td>법률 및 증거법칙에 따른 판단</td><td>자유심증주의에 따른 판단</td></tr>
+<tr><td>판단 기준</td><td>적법성, 동일성, 무결성, 진정성립</td><td>신뢰성, 객관성, 일관성, 정합성</td></tr>
+<tr><td>판단 시점</td><td>선행 판단</td><td>증거능력 인정 후 판단</td></tr>
+<tr><td>판단 결과</td><td>인정·불인정(이분법적)</td><td>높음·낮음(상대적)</td></tr>
+<tr><td>미충족 시</td><td>사실인정 자료로 사용 불가</td><td>사실인정에 대한 기여도 저하</td></tr>
+<tr><td>확보 방안</td><td>해시값 검증, 연계보관성(CoC), 적법한 압수수색</td><td>교차검증, 타임라인 분석, 로그 상관분석</td></tr>
+<tr><td>적용 사례</td><td>압수수색 절차의 적법성 및 원본·사본의 동일성 입증</td><td>파일 생성 시각, 사용자 행위 및 로그 간 상관관계 분석</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트:</strong> 디지털 포렌식 수행 시 적법절차와 무결성 확보로 증거능력을 충족하고, 복수의 독립적인 증거 간 교차검증을 통해 증명력을 강화할 필요가 있음.</li>
 </ul>
 <h4>2. 디지털 포렌식 아티팩트 (Artifact)</h4>
 <ul>
@@ -3491,10 +3516,10 @@ TLS 세션키 협상에 사용</td></tr>
 <tr><th>구분</th><th>적용 기술</th><th>주요 역할</th><th>핵심</th></tr>
 <tr><td>AI 분석</td><td>LLM, Agentic AI</td><td>위험 분석·개선안 생성</td><td>자율 의사결정</td></tr>
 <tr><td>위험 평가</td><td>CVSS, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>EPSS, CISA KEV</strong></u></span></td><td>심각도·악용 가능성 평가</td><td>위험 우선순위</td></tr>
-<tr><td>노출 관리</td><td>ASM, EASM, CTEM</td><td>공격표면·취약점 통합 관리</td><td>노출 가시성</td></tr>
-<tr><td>보안 검증</td><td>SAST, DAST, SCA</td><td>코드·애플리케이션 취약점 검증</td><td>취약점 검증</td></tr>
-<tr><td>자동 조치</td><td>SOAR, Ansible, IaC</td><td>패치·설정 변경 자동화</td><td>개선 실행</td></tr>
-<tr><td>개발 연계</td><td>CI/CD, DevSecOps</td><td>수정 코드 테스트·배포</td><td>개발 파이프라인</td></tr>
+<tr><td>노출 관리</td><td>ASM, EASM, CTEM, VEX, BAS</td><td>공격표면·취약점 통합 관리</td><td>노출 가시성</td></tr>
+<tr><td>보안 검증</td><td>SAST, DAST, SCA, SBOM</td><td>코드·애플리케이션 취약점 검증</td><td>취약점 검증</td></tr>
+<tr><td>자동 조치</td><td>SOAR, Ansible, IaC, 회귀 테스트</td><td>패치·설정 변경 자동화</td><td>개선 실행</td></tr>
+<tr><td>개발 연계</td><td>CI/CD, DevSecOps, 카나리 배포</td><td>수정 코드 테스트·배포</td><td>개발 파이프라인</td></tr>
 <tr><td>안전 통제</td><td>HITL, Policy as Code</td><td>승인·권한·정책 기반 실행 제어</td><td>자율성 통제</td></tr>
 </table></div>
 </li>

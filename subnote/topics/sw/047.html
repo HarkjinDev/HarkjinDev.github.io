@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>6. 성능 요구사항 (Performance Requirements)</title>
+  <title>[하위] 5-1. 사용성 평가 (Usability Evaluation)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,37 +15,25 @@
   </style>
 </head>
 <body>
-<h4>6. 성능 요구사항 (Performance Requirements)</h4>
+<h4>[하위] 5-1. 사용성 평가 (Usability Evaluation)</h4>
 <ul>
-<li><strong>정의</strong>: 시스템이 특정 조건 하에서 달성해야 할 응답시간·처리량·자원 사용률 등의 정량적 품질 수준을 정의한 비기능 요구사항</li>
-<li><strong>키워드</strong>: 응답시간(Response Time), 처리량(Throughput), 가용성(Availability), TPS, SLA</li>
+<li><strong>정의</strong>: 특정 사용자가 특정 맥락에서 목표를 효과적·효율적·만족스럽게 달성할 수 있는 정도를 측정·평가하는 활동</li>
+<li><strong>키워드</strong>: 닐슨 10대 원칙, 사용성 테스트, 휴리스틱 평가, 전문가 리뷰, 사용자 테스트</li>
 <li><strong>분류</strong>: 요구공학</li>
-<li><strong>성능 요구사항 유형</strong>: <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;응처동가/자확안&gt;</strong></span><div class="table-scroll"><table>
-<tr><th>유형</th><th>설명</th><th>예시</th></tr>
-<tr><td><strong>응답시간</strong></td><td>요청~응답까지 소요 시간</td><td>페이지 로딩 3초 이내</td></tr>
-<tr><td><strong>처리량</strong></td><td>단위 시간당 처리 건수</td><td>1,000 TPS</td></tr>
-<tr><td><strong>동시성</strong></td><td>동시에 처리 가능한 사용자·요청 수</td><td>동시 사용자 수</td></tr>
-<tr><td><strong>가용성</strong></td><td>서비스 정상 운영 비율</td><td>99.9% (연 8.7시간 다운 허용)</td></tr>
-<tr><td><strong>자원 사용률</strong></td><td>CPU·메모리·네트워크 점유율</td><td>CPU 80% 이하 유지</td></tr>
-<tr><td><strong>확장성</strong></td><td>부하 증가 시 성능 유지 능력</td><td>사용자 2배 증가 시 응답시간 동일</td></tr>
-<tr><td><strong>성능 안정성</strong></td><td>지속적인 부하에서도 성능 저하를 최소화</td><td>처리시간 편차, 성능저하율</td></tr>
+<li><strong>사용성 평가 방법 비교</strong>:<div class="table-scroll"><table>
+<tr><th>방법</th><th>설명</th><th>참여자</th></tr>
+<tr><td>휴리스틱 평가 (Heuristic Evaluation)</td><td>닐슨 10대 원칙 기반 전문가 점검</td><td>전문가 3~5인</td></tr>
+<tr><td>사용성 테스트 (Usability Test)</td><td>실제 사용자가 태스크 수행 관찰</td><td>실사용자</td></tr>
+<tr><td>인지적 워크스루 (Cognitive Walkthrough)</td><td>학습 용이성 중심 시나리오 평가</td><td>전문가</td></tr>
+<tr><td>설문/인터뷰</td><td>주관적 만족도 측정</td><td>사용자</td></tr>
 </table></div>
 </li>
-<li><strong>성능요구사항 예시: </strong><div class="table-scroll"><table>
-<tr><th><strong>항목</strong></th><th><strong>내용</strong></th></tr>
-<tr><td><strong>요구사항 분류</strong></td><td>성능 요구사항</td></tr>
-<tr><td><strong>요구사항 고유번호</strong></td><td>PER-004</td></tr>
-<tr><td><strong>요구사항 유형</strong></td><td>처리속도 및 시간_응답시간(RES)</td></tr>
-<tr><td><strong>요구사항 정의</strong></td><td>페이지 디스플레이 시간</td></tr>
-<tr><td><strong>세부 내용</strong></td><td>웹 페이지 출력 시간 정의, 4초 이내 디스플레이 목표 및 이미지/영상 등 예외 조건 명시</td></tr>
-<tr><td><strong>산출 정보</strong></td><td>성능시험 결과서</td></tr>
-<tr><td><strong>관련 요구사항</strong></td><td>TER-001 장비성능테스트</td></tr>
-<tr><td><strong>요구사항 출처</strong></td><td>사업수행계획서</td></tr>
-</table></div>
-</li>
-<li><strong>인사이트</strong>: 성능 요구사항은 <strong>“빠른 응답”처럼 모호하게 작성하면 검증 불가</strong>하므로 반드시 정량화가 필요하며, SLA(서비스 수준 협약)와 연계하여 계약상 의무로 관리.</li>
+<li><strong>닐슨의 10대 사용성 원칙 (핵심)</strong>:<ul>
+<li>시스템 상태 가시성 / 현실 세계 매칭 / 사용자 통제·자유 / 일관성·표준 / 오류 방지 / 인식 vs 기억 / 유연성·효율성 / 미학적·최소 디자인 / 오류 인식·진단·복구 지원 / 도움말·문서화</li>
 </ul>
-<hr/>
+</li>
+<li><strong>인사이트</strong>: 전문가 5인의 휴리스틱 평가로 <strong>전체 사용성 문제의 약 75%를 발견</strong>할 수 있어 비용 대비 효과가 높으며, 사용자 테스트와 병행 시 보완 효과 극대화.</li>
+</ul>
 
 </body>
 </html>

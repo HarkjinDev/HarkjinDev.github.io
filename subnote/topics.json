@@ -1276,315 +1276,319 @@
       },
       {
         "id": "100",
-        "name": "2. 디지털 포렌식 아티팩트 (Artifact)"
+        "name": "[하위] 1-1. 증거능력, 증명력"
       },
       {
         "id": "101",
-        "name": "3. 파일 슬랙 (File Slack)"
+        "name": "2. 디지털 포렌식 아티팩트 (Artifact)"
       },
       {
         "id": "102",
-        "name": "4. 파일 카빙 (File Carving)"
+        "name": "3. 파일 슬랙 (File Slack)"
       },
       {
         "id": "103",
-        "name": "5. 안티포렌식 (Anti-Forensics)"
+        "name": "4. 파일 카빙 (File Carving)"
       },
       {
         "id": "104",
-        "name": "6. 클라우드 포렌식 (Cloud Forensic)"
+        "name": "5. 안티포렌식 (Anti-Forensics)"
       },
       {
         "id": "105",
-        "name": "7. 스마트폰 포렌식 (Smartphone Forensic)"
+        "name": "6. 클라우드 포렌식 (Cloud Forensic)"
       },
       {
         "id": "106",
+        "name": "7. 스마트폰 포렌식 (Smartphone Forensic)"
+      },
+      {
+        "id": "107",
         "name": "[Part 8] 특수 보안",
         "random": false
       },
       {
-        "id": "107",
+        "id": "108",
         "name": "1. 블록체인 보안"
       },
       {
-        "id": "108",
+        "id": "109",
         "name": "2. 블록체인 합의 알고리즘 (Consensus Algorithm)"
       },
       {
-        "id": "109",
+        "id": "110",
         "name": "3. 블록체인 스마트 컨트랙트 보안"
       },
       {
-        "id": "110",
+        "id": "111",
         "name": "4. NFT 보안"
       },
       {
-        "id": "111",
+        "id": "112",
         "name": "5. IoT 보안 (IoT Security)"
       },
       {
-        "id": "112",
+        "id": "113",
         "name": "6. 메타버스 보안"
       },
       {
-        "id": "113",
+        "id": "114",
         "name": "7. 드론 보안 (Drone Security)"
       },
       {
-        "id": "114",
+        "id": "115",
         "name": "8. 퍼듀 모델 (Purdue Model)"
       },
       {
-        "id": "115",
+        "id": "116",
         "name": "9. 클라우드 보안 (Cloud Security)"
       },
       {
-        "id": "116",
+        "id": "117",
         "name": "10. IEC 61508 (기능안전 표준)"
       },
       {
-        "id": "117",
+        "id": "118",
         "name": "11. CC (Common Criteria)"
       },
       {
-        "id": "118",
+        "id": "119",
         "name": "12. FIPS 140-2 (Federal Information Processing Standard)"
       },
       {
-        "id": "119",
+        "id": "120",
         "name": "13. 기밀 컴퓨팅 (Confidential Computing)"
       },
       {
-        "id": "120",
+        "id": "121",
         "name": "[하위] 13-1.신뢰 실행 환경 (Trusted Execution Environment, TEE)"
       },
       {
-        "id": "121",
+        "id": "122",
         "name": "14.우주 사이버보안 (Space Cybersecurity)"
       },
       {
-        "id": "122",
+        "id": "123",
         "name": "[Part 9] 양자 보안",
         "random": false
       },
       {
-        "id": "123",
+        "id": "124",
         "name": "0. 큐비트 (Qubit) & 양자 컴퓨팅"
       },
       {
-        "id": "124",
+        "id": "125",
         "name": "1. 양자암호통신 (Quantum Cryptography Communication)"
       },
       {
-        "id": "125",
+        "id": "126",
         "name": "2. 양자내성 암호 (Post-Quantum Cryptography, PQC)"
       },
       {
-        "id": "126",
+        "id": "127",
         "name": "[하위] 2-1.PQC 전환 가속화"
       },
       {
-        "id": "127",
+        "id": "128",
         "name": "[하위] 2-2.격자 기반 암호 (Lattice-Based Cryptography)"
       },
       {
-        "id": "128",
+        "id": "129",
         "name": "[Part 10] AI 보안",
         "random": false
       },
       {
-        "id": "129",
+        "id": "130",
         "name": "1. 적대적 공격 (Adversarial Attack)"
       },
       {
-        "id": "130",
+        "id": "131",
         "name": "2. 모델 전도 공격 (Model Inversion Attack)"
       },
       {
-        "id": "131",
+        "id": "132",
         "name": "3. 프롬프트 인젝션 (Prompt Injection)"
       },
       {
-        "id": "132",
+        "id": "133",
         "name": "4. Model DoS (모델 서비스 거부 공격)"
       },
       {
-        "id": "133",
+        "id": "134",
         "name": "5. Jailbreak (탈옥 공격)"
       },
       {
-        "id": "134",
+        "id": "135",
         "name": "7. MCP 보안 (Model Context Protocol Security)"
       },
       {
-        "id": "135",
+        "id": "136",
         "name": "8. OWASP LLM Top 10(2026)"
       },
       {
-        "id": "136",
+        "id": "137",
         "name": "9. OWASPAgentic Applications Top 10(2026)"
       },
       {
-        "id": "137",
+        "id": "138",
         "name": "10. ML 편향 문제 (Machine Learning Bias)"
       },
       {
-        "id": "138",
+        "id": "139",
         "name": "11. 다크패턴 (Dark Pattern)"
       },
       {
-        "id": "139",
+        "id": "140",
         "name": "12. AI 기반 사이버위협 (AI-based Cyber Threat)"
       },
       {
-        "id": "140",
+        "id": "141",
         "name": "[하위] 12-1.AI 기반 자율 침투테스트 (Autonomous Penetration Testing)"
       },
       {
-        "id": "141",
+        "id": "142",
         "name": "13. 자율형 노출 개선 (Autonomous Exposure Remediation, AER)"
       },
       {
-        "id": "142",
+        "id": "143",
         "name": "14. AI 에이전트 신원 (AI Agent Identity)"
       },
       {
-        "id": "143",
+        "id": "144",
         "name": "15. 에이전트 재킹 (Agent Jacking / AI Agent Hijacking)"
       },
       {
-        "id": "144",
+        "id": "145",
         "name": "16. 멤버십 추론 공격 (Membership Inference Attack, MIA)"
       },
       {
-        "id": "145",
+        "id": "146",
         "name": "[Part 11] 보안관리체계",
         "random": false
       },
       {
-        "id": "146",
+        "id": "147",
         "name": "1. 정보보호 거버넌스 (Information Security Governance)"
       },
       {
-        "id": "147",
+        "id": "148",
         "name": "2. ISMS-P (개인정보보호 관리체계 인증)"
       },
       {
-        "id": "148",
+        "id": "149",
         "name": "[하위] 2-1. ISMS-P 실효성 강화방안(26.4.)"
       },
       {
-        "id": "149",
+        "id": "150",
         "name": "3. 정보보호책임자(CISO, Chief Information Security Officer)"
       },
       {
-        "id": "150",
+        "id": "151",
         "name": "[하위] 3-1. 개인정보보호책임자(CPO, Chief Privacy Officer)"
       },
       {
-        "id": "151",
+        "id": "152",
         "name": "4. 사이버 복원력(Cyber Resilience)"
       },
       {
-        "id": "152",
+        "id": "153",
         "name": "5. 정보보호 컴플라이언스 (Information Security Compliance)"
       },
       {
-        "id": "153",
+        "id": "154",
         "name": "[Part 12] 개인정보보호",
         "random": false
       },
       {
-        "id": "154",
+        "id": "155",
         "name": "1. 개인정보보호법 개정"
       },
       {
-        "id": "155",
+        "id": "156",
         "name": "2. 데이터 3법"
       },
       {
-        "id": "156",
+        "id": "157",
         "name": "3. 개인정보 비식별조치 (De-identification)"
       },
       {
-        "id": "157",
+        "id": "158",
         "name": "4. 익명처리 (Anonymization)"
       },
       {
-        "id": "158",
+        "id": "159",
         "name": "5. 가명처리 (Pseudonymization)"
       },
       {
-        "id": "159",
+        "id": "160",
         "name": "6.프라이버시 보호 모델"
       },
       {
-        "id": "160",
+        "id": "161",
         "name": "7. PET (Privacy Enhancing Technology)"
       },
       {
-        "id": "161",
+        "id": "162",
         "name": "8. PbD (Privacy by Design)"
       },
       {
-        "id": "162",
+        "id": "163",
         "name": "9. 개인정보 안전성 확보조치"
       },
       {
-        "id": "163",
+        "id": "164",
         "name": "[하위] 9-1. 내부관리계획"
       },
       {
-        "id": "164",
+        "id": "165",
         "name": "10. APEC 프라이버시 9원칙"
       },
       {
-        "id": "165",
+        "id": "166",
         "name": "[하위] 10-1. CBPR (Cross Border Privacy Rules)"
       },
       {
-        "id": "166",
+        "id": "167",
         "name": "[하위] 10-2. OECD 프라이버시 8원칙"
       },
       {
-        "id": "167",
+        "id": "168",
         "name": "11. 개인정보 전송요구권 (Right to Data Portability)"
       },
       {
-        "id": "168",
+        "id": "169",
         "name": "[하위] 11-1. 공공 마이데이터"
       },
       {
-        "id": "169",
+        "id": "170",
         "name": "12. 자동화 의사결정 대응권"
       },
       {
-        "id": "170",
+        "id": "171",
         "name": "13. AI 개인정보보호 자율점검표"
       },
       {
-        "id": "171",
+        "id": "172",
         "name": "14. CCTV 개인영상정보 보호"
       },
       {
-        "id": "172",
+        "id": "173",
         "name": "15. 개인정보 보호 법률 체계"
       },
       {
-        "id": "173",
+        "id": "174",
         "name": "16. 잊힐 권리 (Right to be Forgotten)"
       },
       {
-        "id": "174",
+        "id": "175",
         "name": "17. 개인정보 이노베이션 존"
       },
       {
-        "id": "175",
+        "id": "176",
         "name": "18. 개인정보 사전적정성 제도"
       },
       {
-        "id": "176",
+        "id": "177",
         "name": "19. 인공지능기술 개발을 위한 개인정보 처리의 특례(안)(26.5.)"
       }
     ]
@@ -1951,543 +1955,551 @@
       },
       {
         "id": "009",
-        "name": "6. Lehman의 SW 변화원리"
+        "name": "[하위] 5-1. AI 시대 3중 부채 모델"
       },
       {
         "id": "010",
-        "name": "7. 소프트웨어 유지보수 (Software Maintenance)"
+        "name": "6. Lehman의 SW 변화원리"
       },
       {
         "id": "011",
+        "name": "7. 소프트웨어 유지보수 (Software Maintenance)"
+      },
+      {
+        "id": "012",
         "name": "[Part 2]. 프로그래밍",
         "random": false
       },
       {
-        "id": "012",
+        "id": "013",
         "name": "1. 절차지향 프로그래밍 (Procedure Oriented Programming)"
       },
       {
-        "id": "013",
+        "id": "014",
         "name": "2. 객체지향 프로그래밍 (OOP, Object Oriented Programming)"
       },
       {
-        "id": "014",
+        "id": "015",
         "name": "[하위] 2-1. 캡슐화 (Encapsulation)"
       },
       {
-        "id": "015",
+        "id": "016",
         "name": "[하위] 2-3. 오버라이딩/오버로딩 (Overriding/Overloading)"
       },
       {
-        "id": "016",
+        "id": "017",
         "name": "[하위] 2-4. 추상클래스/인터페이스 (Abstract Class/Interface)"
       },
       {
-        "id": "017",
+        "id": "018",
         "name": "3. 객체지향 설계 5대 원칙 (SOLID)"
       },
       {
-        "id": "018",
+        "id": "019",
         "name": "[하위] 3-1. 의존성 주입 (DI, Dependency Injection)"
       },
       {
-        "id": "019",
+        "id": "020",
         "name": "4. AOP (Aspect Oriented Programming)"
       },
       {
-        "id": "020",
+        "id": "021",
         "name": "[Part 3]. 개발 방법론",
         "random": false
       },
       {
-        "id": "021",
+        "id": "022",
         "name": "0. 개발 방법론(SW Development Methodology)"
       },
       {
-        "id": "022",
+        "id": "023",
         "name": "1. 구조적 방법론 (Structured Methodology)"
       },
       {
-        "id": "023",
+        "id": "024",
         "name": "2. 정보공학 방법론 (Information Engineering Methodology)"
       },
       {
-        "id": "024",
+        "id": "025",
         "name": "3. CBD 방법론 (Component Based Development)"
       },
       {
-        "id": "025",
+        "id": "026",
         "name": "4. 폭포수 모델 (Waterfall Model)"
       },
       {
-        "id": "026",
+        "id": "027",
         "name": "5. 애자일 (Agile)"
       },
       {
-        "id": "027",
+        "id": "028",
         "name": "[하위] 5-1. 스크럼 (SCRUM)"
       },
       {
-        "id": "028",
+        "id": "029",
         "name": "[하위] 5-2. 칸반 (Kanban)"
       },
       {
-        "id": "029",
+        "id": "030",
         "name": "[하위] 5-3. XP(eXtreme Programming)"
       },
       {
-        "id": "030",
+        "id": "031",
         "name": "[하위] 5-4. 린(Lean) 개발 방법론"
       },
       {
-        "id": "031",
+        "id": "032",
         "name": "[하위] 5-5. 린 스타트업 (Lean Startup)"
       },
       {
-        "id": "032",
+        "id": "033",
         "name": "[하위] 5-6. SAFe (Scaled Agile Framework, 확장형 애자일 프레임워크)"
       },
       {
-        "id": "033",
+        "id": "034",
         "name": "6. 개발방법론 테일러링 (Tailoring)"
       },
       {
-        "id": "034",
+        "id": "035",
         "name": "7. 제품계열 방법론 (Product Line Engineering, PLE)"
       },
       {
-        "id": "035",
+        "id": "036",
         "name": "[하위] 7-1. SSPL (System/Software Product Line, 소프트웨어 제품계열)"
       },
       {
-        "id": "036",
+        "id": "037",
         "name": "8. 테스트 주도 개발 (Test Driven Development, TDD)"
       },
       {
-        "id": "037",
+        "id": "038",
         "name": "9. 도메인 주도 설계 (Domain Driven Design, DDD)"
       },
       {
-        "id": "038",
+        "id": "039",
         "name": "10. 로우코드 (Low-Code)"
       },
       {
-        "id": "039",
+        "id": "040",
         "name": "[하위] 10-1. 노코드 (No-Code)"
       },
       {
-        "id": "040",
+        "id": "041",
         "name": "[Part 4]. 요구공학",
         "random": false
       },
       {
-        "id": "041",
+        "id": "042",
         "name": "1. 요구공학 (Requirements Engineering)"
       },
       {
-        "id": "042",
+        "id": "043",
         "name": "2. 요구사항 도출 (Requirements Elicitation)"
       },
       {
-        "id": "043",
+        "id": "044",
         "name": "3. 요구사항명세서 (SRS, Software Requirements Specification)"
       },
       {
-        "id": "044",
+        "id": "045",
         "name": "4. 요구사항 추적표 (RTM, Requirements Traceability Matrix)"
       },
       {
-        "id": "045",
+        "id": "046",
         "name": "5. 사용자 경험 (UX, User Experience)"
       },
       {
-        "id": "046",
+        "id": "047",
         "name": "[하위] 5-1. 사용성 평가 (Usability Evaluation)"
       },
       {
-        "id": "047",
+        "id": "048",
         "name": "6. 성능 요구사항 (Performance Requirements)"
       },
       {
-        "id": "048",
+        "id": "049",
         "name": "[Part 5]. 설계 원리/패턴",
         "random": false
       },
       {
-        "id": "049",
+        "id": "050",
         "name": "1. 소프트웨어 설계 원리"
       },
       {
-        "id": "050",
+        "id": "051",
         "name": "2. 소프트웨어 모듈 (Software Module)"
       },
       {
-        "id": "051",
+        "id": "052",
         "name": "[하위] 2-1. 응집도 (Cohesion)"
       },
       {
-        "id": "052",
+        "id": "053",
         "name": "[하위] 2-2. 결합도 (Coupling)"
       },
       {
-        "id": "053",
+        "id": "054",
         "name": "[하위] 2-3. fan-in / fan-out"
       },
       {
-        "id": "054",
+        "id": "055",
         "name": "3. 디자인 패턴 (Design Pattern)"
       },
       {
-        "id": "055",
+        "id": "056",
         "name": "4. 리팩토링 (Refactoring)"
       },
       {
-        "id": "056",
+        "id": "057",
         "name": "[하위] 4-1. 코드스멜 (Code Smell)"
       },
       {
-        "id": "057",
+        "id": "058",
         "name": "5. 소프트웨어 3R (Reverse/Re-engineering/Reuse)"
       },
       {
-        "id": "058",
+        "id": "059",
         "name": "[하위] 5-1. 역공학 (Reverse Engineering)"
       },
       {
-        "id": "059",
+        "id": "060",
         "name": "[하위] 5-2. 재공학 (Re-engineering)"
       },
       {
-        "id": "060",
+        "id": "061",
         "name": "6. MVC 패턴 (Model View Controller)"
       },
       {
-        "id": "061",
+        "id": "062",
         "name": "[Part 6]. 소프트웨어 아키텍처",
         "random": false
       },
       {
-        "id": "062",
+        "id": "063",
         "name": "1. 소프트웨어 아키텍처"
       },
       {
-        "id": "063",
+        "id": "064",
         "name": "[하위] 1-1. 소프트웨어 아키텍처 모델"
       },
       {
-        "id": "064",
+        "id": "065",
         "name": "[하위] 1-2. 소프트웨어 아키텍처 드라이버"
       },
       {
-        "id": "065",
+        "id": "066",
         "name": "[하위] 1-3. 소프트웨어 아키텍처 분석"
       },
       {
-        "id": "066",
+        "id": "067",
         "name": "[하위] 1-4. 소프트웨어 아키텍처 정방향/역방향 분석"
       },
       {
-        "id": "067",
+        "id": "068",
         "name": "[하위] 1-5. ATAM (Architecture Trade-off Analysis Method)"
       },
       {
-        "id": "068",
+        "id": "069",
         "name": "[하위] 1-6. CBAM (Cost Benefit Analysis Method)"
       },
       {
-        "id": "069",
+        "id": "070",
         "name": "[하위] 1-7. 아키텍처 스타일 (Architecture Style)"
       },
       {
-        "id": "070",
+        "id": "071",
         "name": "2. 모놀리스 아키텍처 (Monolith Architecture)"
       },
       {
-        "id": "071",
+        "id": "072",
         "name": "3. 마이크로 서비스 아키텍처 (MSA, Micro service Architecture)"
       },
       {
-        "id": "072",
+        "id": "073",
         "name": "[하위] 3-1. 서비스 메쉬 (Service Mesh)"
       },
       {
-        "id": "073",
+        "id": "074",
         "name": "[하위] 3-2. SAGA 패턴 (SAGA Pattern)"
       },
       {
-        "id": "074",
+        "id": "075",
         "name": "[하위] 3-3. CQRS 패턴"
       },
       {
-        "id": "075",
+        "id": "076",
         "name": "[하위] 3-4. CDC(Change Data Capture)와 이벤트 소싱(Event Sourcing)"
       },
       {
-        "id": "076",
+        "id": "077",
         "name": "[하위] 3-5. 클린 아키텍처 (Clean Architecture)"
       },
       {
-        "id": "077",
+        "id": "078",
         "name": "4. TA (Technical Architect)"
       },
       {
-        "id": "078",
+        "id": "079",
         "name": "[하위] 4-1. AA (Application Architect)"
       },
       {
-        "id": "079",
+        "id": "080",
         "name": "[하위] 4-2. TA vs AA 비교"
       },
       {
-        "id": "080",
+        "id": "081",
         "name": "[Part 7]. 테스트(Test)",
         "random": false
       },
       {
-        "id": "081",
+        "id": "082",
         "name": "1. 소프트웨어 테스트 원리"
       },
       {
-        "id": "082",
+        "id": "083",
         "name": "[하위] 1-1. V-Model"
       },
       {
-        "id": "083",
+        "id": "084",
         "name": "2. 동적 테스트 (Dynamic Test)"
       },
       {
-        "id": "084",
+        "id": "085",
         "name": "[하위] 2-1. 블랙박스 테스트 (Black Box Test) - 명세 기반"
       },
       {
-        "id": "085",
+        "id": "086",
         "name": "[하위] 2-2. 화이트박스 테스트 (White Box Test) - 구조 기반"
       },
       {
-        "id": "086",
+        "id": "087",
         "name": "[하위] 2-3. 경험기반 테스트"
       },
       {
-        "id": "087",
+        "id": "088",
         "name": "5. 통합테스트 (Integration Test)"
       },
       {
-        "id": "088",
+        "id": "089",
         "name": "[하위] 5-1. 테스트 스텁 (Test Stub)"
       },
       {
-        "id": "089",
+        "id": "090",
         "name": "[하위] 5-2. 테스트 드라이버 (Test Driver)"
       },
       {
-        "id": "090",
+        "id": "091",
         "name": "6. 테스트 커버리지 (Test Coverage)"
       },
       {
-        "id": "091",
+        "id": "092",
         "name": "[하위] 6-1. 코드 커버리지 (Code Coverage)"
       },
       {
-        "id": "092",
+        "id": "093",
         "name": "7. 테스트 오라클(Test Oracle)"
       },
       {
-        "id": "093",
+        "id": "094",
         "name": "8. 인스펙션 (Inspection)"
       },
       {
-        "id": "094",
+        "id": "095",
         "name": "9. 회귀 테스트 (Regression Test)"
       },
       {
-        "id": "095",
+        "id": "096",
         "name": "10. 뮤테이션 테스트 (Mutation Test)"
       },
       {
-        "id": "096",
+        "id": "097",
         "name": "11. 몽키 테스트 (Monkey Test)"
       },
       {
-        "id": "097",
+        "id": "098",
         "name": "12. 카오스 테스트 (Chaos Test)"
       },
       {
-        "id": "098",
+        "id": "099",
         "name": "13. 신뢰성 테스트 (Reliability Test)"
       },
       {
-        "id": "099",
+        "id": "100",
         "name": "[하위] 13-1. 소프트웨어 신뢰성 성장 모델 (SRGM, Software Reliability Growth Model)"
       },
       {
-        "id": "100",
+        "id": "101",
         "name": "14. 이식성 테스트 (Portability Test)"
       },
       {
-        "id": "101",
+        "id": "102",
         "name": "15. 사용성 테스트(UT, Usability Testing)"
       },
       {
-        "id": "102",
+        "id": "103",
         "name": "16. 소프트웨어 성능테스트(Performance Test)"
       },
       {
-        "id": "103",
+        "id": "104",
         "name": "17. 사용자 테스트(User & Acceptance Test)"
       },
       {
-        "id": "104",
+        "id": "105",
         "name": "18. 소프트웨어 품질성능 평가시험(BMT, Benchmark Test)"
       },
       {
-        "id": "105",
+        "id": "106",
         "name": "[하위] 18-1. PoC(Proof of Concept)"
       },
       {
-        "id": "106",
+        "id": "107",
         "name": "[하위] 18-2. Pilot Test(PT)"
       },
       {
-        "id": "107",
+        "id": "108",
         "name": "19. 소프트웨어 테스트 자동화(Test Automation)"
       },
       {
-        "id": "108",
+        "id": "109",
         "name": "20. 임베디드 소프트웨어 테스트 (Embedded SW Test)"
       },
       {
-        "id": "109",
+        "id": "110",
         "name": "21. 적대적 테스트(Adversarial Testing)"
       },
       {
-        "id": "110",
+        "id": "111",
         "name": "22. 정적 테스트(Static Test)"
       },
       {
-        "id": "111",
+        "id": "112",
         "name": "23. 위험기반 테스트 (Risk-Based Testing)"
       },
       {
-        "id": "112",
+        "id": "113",
         "name": "[Part 8]. 형상관리/배포",
         "random": false
       },
       {
-        "id": "113",
+        "id": "114",
         "name": "1. 형상관리 (Configuration Management)"
       },
       {
-        "id": "114",
+        "id": "115",
         "name": "[하위] 1-1. 기준선 (Baseline)"
       },
       {
-        "id": "115",
+        "id": "116",
         "name": "[하위] 1-2. ALM (Application Lifecycle Management)"
       },
       {
-        "id": "116",
+        "id": "117",
         "name": "2. DevOps (Development and Operations)"
       },
       {
-        "id": "117",
+        "id": "118",
         "name": "[하위] 2-1. CI/CD (Continuous Integration / Continuous Deployment)"
       },
       {
-        "id": "118",
+        "id": "119",
         "name": "[하위] 2-2. DevSecOps (Development, Security and Operations)"
       },
       {
-        "id": "119",
+        "id": "120",
         "name": "[하위] 2-3. 데이터옵스 (DataOps)"
       },
       {
-        "id": "120",
+        "id": "121",
         "name": "[하위] 2-4. SRE (Site Reliability Engineering, 사이트 신뢰성 엔지니어링)"
       },
       {
-        "id": "121",
+        "id": "122",
         "name": "[하위] 2-5. 플랫폼 엔지니어링 (Platform Engineering)"
       },
       {
-        "id": "122",
+        "id": "123",
         "name": "3. 배포 전략 (Deployment Strategy)"
       },
       {
-        "id": "123",
+        "id": "124",
         "name": "[하위] 3-1. 무중단 배포 (Zero Downtime Deployment)"
       },
       {
-        "id": "124",
-        "name": "4. 리버스 프록시 (Reverse Proxy)"
-      },
-      {
         "id": "125",
-        "name": "5. 로드밸런싱 (Load Balancing)"
+        "name": "[하위] 3-2. 릴리즈(Release)"
       },
       {
         "id": "126",
-        "name": "6. 워크플로우 관리 (Workflow Management)"
+        "name": "4. 리버스 프록시 (Reverse Proxy)"
       },
       {
         "id": "127",
-        "name": "7. 백필 (Backfill)"
+        "name": "5. 로드밸런싱 (Load Balancing)"
       },
       {
         "id": "128",
+        "name": "6. 워크플로우 관리 (Workflow Management)"
+      },
+      {
+        "id": "129",
+        "name": "7. 백필 (Backfill)"
+      },
+      {
+        "id": "130",
         "name": "[Part 9]. 안전성 분석",
         "random": false
       },
       {
-        "id": "129",
+        "id": "131",
         "name": "1. 소프트웨어 안전"
       },
       {
-        "id": "130",
+        "id": "132",
         "name": "[하위] 1-1. 결함트리분석(FTA, Fault Tree Analysis)"
       },
       {
-        "id": "131",
+        "id": "133",
         "name": "[하위] 1-2. 고장모드 영향분석(FMEA, Failure Mode and Effects Analysis)"
       },
       {
-        "id": "132",
+        "id": "134",
         "name": "[하위] 1-3. HAZOP (Hazard and Operability Analysis)"
       },
       {
-        "id": "133",
+        "id": "135",
         "name": "[하위] 1-4. ETA (Event Tree Analysis)"
       },
       {
-        "id": "134",
+        "id": "136",
         "name": "[하위] 1-5. STPA (System Theoretic Process Analysis)"
       },
       {
-        "id": "135",
+        "id": "137",
         "name": "[하위] 1-6.CAST(Causal Analysis based on System Theory)"
       },
       {
-        "id": "136",
+        "id": "138",
         "name": "[Part 10]. 오픈소스",
         "random": false
       },
       {
-        "id": "137",
+        "id": "139",
         "name": "1. 오픈소스 (Open Source)"
       },
       {
-        "id": "138",
+        "id": "140",
         "name": "2. 오픈소스 라이선스 (Open Source License)"
       },
       {
-        "id": "139",
+        "id": "141",
         "name": "[하위] 2-1. 오픈소스 라이선스 변화"
       },
       {
-        "id": "140",
+        "id": "142",
         "name": "3. 오픈소스 프로젝트관리 소프트웨어"
       },
       {
-        "id": "141",
+        "id": "143",
         "name": "4. 오픈소스 컴플라이언스"
       }
     ]
@@ -3103,267 +3115,275 @@
       },
       {
         "id": "021",
-        "name": "2. 스레드 (Thread)"
+        "name": "[하위] 1-4. 프로세스 생성 및 종료 동작 과정"
       },
       {
         "id": "022",
-        "name": "3. 상호배제(Mutual Exclusion)"
+        "name": "[하위] 1-5. 좀비 프로세스/고아 프로세스"
       },
       {
         "id": "023",
-        "name": "4. 교착 상태 (Deadlock)"
+        "name": "2. 스레드 (Thread)"
       },
       {
         "id": "024",
-        "name": "[하위] 4-1. 은행가 알고리즘 (Banker’s Algorithm)"
+        "name": "3. 상호배제(Mutual Exclusion)"
       },
       {
         "id": "025",
-        "name": "[하위] 4-2. Wait-Die, Wound-Wait"
+        "name": "4. 교착 상태 (Deadlock)"
       },
       {
         "id": "026",
-        "name": "[하위] 6-3. 자원할당 그래프(Resource allocation graph)"
+        "name": "[하위] 4-1. 은행가 알고리즘 (Banker’s Algorithm)"
       },
       {
         "id": "027",
-        "name": "5. 프로세스 동기화 (Process Synchronization)"
+        "name": "[하위] 4-2. Wait-Die, Wound-Wait"
       },
       {
         "id": "028",
-        "name": "[하위] 5-1. 세마포어 (Semaphore)"
+        "name": "[하위] 6-3. 자원할당 그래프(Resource allocation graph)"
       },
       {
         "id": "029",
-        "name": "[하위] 5-2. 뮤텍스(Mutex)"
+        "name": "5. 프로세스 동기화 (Process Synchronization)"
       },
       {
         "id": "030",
-        "name": "[하위] 5-3. 모니터 (Monitor)"
+        "name": "[하위] 5-1. 세마포어 (Semaphore)"
       },
       {
         "id": "031",
-        "name": "[하위] 5-4. 스핀 락 (Spin Lock)"
+        "name": "[하위] 5-2. 뮤텍스(Mutex)"
       },
       {
         "id": "032",
-        "name": "[하위] 5-5. Race Condition (경쟁 상태)"
+        "name": "[하위] 5-3. 모니터 (Monitor)"
       },
       {
         "id": "033",
-        "name": "6. 인터럽트 (Interrupt)"
+        "name": "[하위] 5-4. 스핀 락 (Spin Lock)"
       },
       {
         "id": "034",
-        "name": "7. IPC (Inter-Process Communication)"
+        "name": "[하위] 5-5. Race Condition (경쟁 상태)"
       },
       {
         "id": "035",
+        "name": "6. 인터럽트 (Interrupt)"
+      },
+      {
+        "id": "036",
+        "name": "7. IPC (Inter-Process Communication)"
+      },
+      {
+        "id": "037",
         "name": "[Part 3] 스케줄링",
         "random": false
       },
       {
-        "id": "036",
+        "id": "038",
         "name": "1. CPU 스케줄링 (CPU Scheduling)"
       },
       {
-        "id": "037",
+        "id": "039",
         "name": "[하위] 1-1.  호위현상(Convey Effect) / 기아현상(Starvation Effect)"
       },
       {
-        "id": "038",
+        "id": "040",
         "name": "[하위] 1-2. 멀티프로세서 스케줄링"
       },
       {
-        "id": "039",
+        "id": "041",
         "name": "[하위] 1-3. 실시간 스케줄링(Real-Time Scheduling)"
       },
       {
-        "id": "040",
+        "id": "042",
         "name": "2. 우선순위 역전(Priority Inversion)"
       },
       {
-        "id": "041",
+        "id": "043",
         "name": "3. 디스크 스케줄링 (Disk Scheduling)"
       },
       {
-        "id": "042",
+        "id": "044",
         "name": "[Part 4] 메모리 관리",
         "random": false
       },
       {
-        "id": "043",
+        "id": "045",
         "name": "1. 가상 메모리 (Virtual Memory)"
       },
       {
-        "id": "044",
+        "id": "046",
         "name": "[하위] 1-1. 페이징 (Paging)"
       },
       {
-        "id": "045",
+        "id": "047",
         "name": "[하위] 1-2. 세그멘테이션 (Segmentation)"
       },
       {
-        "id": "046",
+        "id": "048",
         "name": "2. 페이지 교체 알고리즘 (Page Replacement Algorithm)"
       },
       {
-        "id": "047",
+        "id": "049",
         "name": "3. 스레싱 (Thrashing)"
       },
       {
-        "id": "048",
+        "id": "050",
         "name": "4. 메모리 누수 (Memory Leak)"
       },
       {
-        "id": "049",
+        "id": "051",
         "name": "5. 세그멘테이션 오류 (Segmentation Fault)"
       },
       {
-        "id": "050",
+        "id": "052",
         "name": "6. UNIX 파일 시스템 (UNIX File System)"
       },
       {
-        "id": "051",
+        "id": "053",
         "name": "[하위] 6-1. UNIX i-node"
       },
       {
-        "id": "052",
+        "id": "054",
         "name": "7. 메모리 벽(Memeory Wall)"
       },
       {
-        "id": "053",
+        "id": "055",
         "name": "[Part 5] 스토리지",
         "random": false
       },
       {
-        "id": "054",
+        "id": "056",
         "name": "1. 스토리지 연결 아키텍처 (DAS / NAS / SAN)"
       },
       {
-        "id": "055",
+        "id": "057",
         "name": "2. 스토리지 계층 (블록 / 파일 / 오브젝트 스토리지)"
       },
       {
-        "id": "056",
+        "id": "058",
         "name": "[하위] 2-1. 오브젝트 스토리지(Object Storage)"
       },
       {
-        "id": "057",
+        "id": "059",
         "name": "3. RAID (Redundant Array of Independent Disks)"
       },
       {
-        "id": "058",
+        "id": "060",
         "name": "4. 스토리지 가상화 (Storage Virtualization)"
       },
       {
-        "id": "059",
+        "id": "061",
         "name": "[Part 6] AI 연산 하드웨어 (신기술)",
         "random": false
       },
       {
-        "id": "060",
+        "id": "062",
         "name": "1. TPU (Tensor Processing Unit)"
       },
       {
-        "id": "061",
+        "id": "063",
         "name": "2. NPU (Neural Processing Unit)"
       },
       {
-        "id": "062",
+        "id": "064",
         "name": "3. 뉴로모픽 칩 (Neuromorphic Chip)"
       },
       {
-        "id": "063",
+        "id": "065",
         "name": "4. CXL (Compute Express Link)"
       },
       {
-        "id": "064",
+        "id": "066",
         "name": "5. HBM (High Bandwidth Memory)"
       },
       {
-        "id": "065",
+        "id": "067",
         "name": "6. HBF (High Bandwidth Flush)"
       },
       {
-        "id": "066",
+        "id": "068",
         "name": "7. PNM (Processing Near Memory)"
       },
       {
-        "id": "067",
+        "id": "069",
         "name": "8. PIM (Processing In Memory)"
       },
       {
-        "id": "068",
+        "id": "070",
         "name": "9. FPGA (Field Programmable Gate Array)"
       },
       {
-        "id": "069",
+        "id": "071",
         "name": "10. ASIC (Application Specific Integrated Circuit)"
       },
       {
-        "id": "070",
+        "id": "072",
         "name": "11. 온디바이스 AI (On-Device AI)"
       },
       {
-        "id": "071",
+        "id": "073",
         "name": "12. 터보퀀트(TurboQuant)"
       },
       {
-        "id": "072",
+        "id": "074",
         "name": "[Part 7] 고가용성 인프라",
         "random": false
       },
       {
-        "id": "073",
+        "id": "075",
         "name": "1. 고가용성 (HA, High Availability)"
       },
       {
-        "id": "074",
+        "id": "076",
         "name": "[하위] 1-1. FTS (Fault Tolerant System)"
       },
       {
-        "id": "075",
+        "id": "077",
         "name": "[하위] 1-2. Watchdog Timer (WDT)"
       },
       {
-        "id": "076",
+        "id": "078",
         "name": "[하위] 1-3. 후향 복구(Backward Recovery), 전향 복구(Forward Recovery)"
       },
       {
-        "id": "077",
+        "id": "079",
         "name": "2. 상호연결망 (Interconnection Network)"
       },
       {
-        "id": "078",
+        "id": "080",
         "name": "[하위] 2-1. 토러스 (Torus)"
       },
       {
-        "id": "079",
+        "id": "081",
         "name": "3.AIDC (AI Data Center, 인공지능 데이터센터)"
       },
       {
-        "id": "080",
+        "id": "082",
         "name": "[하위] 3-1. DCI (Data Center Interconnect)"
       },
       {
-        "id": "081",
+        "id": "083",
         "name": "[하위] 3-2. 침지냉각(Immersion Cooling)"
       },
       {
-        "id": "082",
+        "id": "084",
         "name": "[하위] 3-3. AI 슈퍼컴퓨팅 플랫폼 (AI Supercomputing Platform)"
       },
       {
-        "id": "083",
+        "id": "085",
         "name": "[하위] 3-4. AI Factory (AI 팩토리)"
       },
       {
-        "id": "084",
+        "id": "086",
         "name": "4. 엣지 컴퓨팅 (Edge Computing)"
       },
       {
-        "id": "085",
+        "id": "087",
         "name": "5. 인터미턴트 컴퓨팅 (Intermittent Computing)"
       }
     ]
@@ -4182,7 +4202,7 @@
       },
       {
         "id": "068",
-        "name": "7. 스테이블코인 (Stablecoin)"
+        "name": "7. 스테이블코인/디지털지급토큰 (Stablecoin)"
       },
       {
         "id": "069",
@@ -4517,23 +4537,27 @@
       },
       {
         "id": "034",
+        "name": "7. ISO/IEC 27090:2026 (AI 시스템 보안 위협 및 침해 대응)"
+      },
+      {
+        "id": "035",
         "name": "[Part 4] 지침",
         "random": false
       },
       {
-        "id": "035",
+        "id": "036",
         "name": "1. TTA 정보시스템 백업 지침(TTAS.KO-10.0253)"
       },
       {
-        "id": "036",
+        "id": "037",
         "name": "2. 하드웨어 규모산정 지침(TTAK.KO-10.0292/R3, 23.12.)"
       },
       {
-        "id": "037",
+        "id": "038",
         "name": "3. 행정안전부, 「행정기관 및 공공기관 정보시스템 안정성 고시」 (26.4.13.)"
       },
       {
-        "id": "038",
+        "id": "039",
         "name": "4. OT 환경의 제로트러스트 적용 안내서(25.12.)"
       }
     ]

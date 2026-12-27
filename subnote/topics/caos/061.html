@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2. NPU (Neural Processing Unit)</title>
+  <title>[Part 6] AI 연산 하드웨어 (신기술)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,40 +15,7 @@
   </style>
 </head>
 <body>
-<h4>2. NPU (Neural Processing Unit)</h4>
-<ul>
-<li><strong>정의</strong>: 인공신경망 연산을 하드웨어 수준에서 고속·저전력으로 처리하는 전용프로세서</li>
-<li><strong>키워드</strong>: MAC 어레이, 시스토릭 어레이, 온칩 메모리(SRAM), 데이터 재사용, 양자화, 희소성 가속, 에지 AI, on-device AI</li>
-<li><strong>분류</strong>: AI 컴퓨팅 하드웨어</li>
-<li><strong>핵심 구성요소</strong>:<div class="table-scroll"><table>
-<tr><th>구성요소</th><th>설명</th></tr>
-<tr><td><strong>MAC 어레이 (Multiply-Accumulate)</strong></td><td>곱셈-누산 연산을 병렬로 수행하는 핵심 연산 유닛</td></tr>
-<tr><td><strong>시스토릭 어레이 (Systolic Array)</strong></td><td>PE(Processing Element) 간 데이터를 파이프라인 방식으로 흘려 행렬 연산 효율 극대화</td></tr>
-<tr><td><strong>온칩 SRAM 버퍼</strong></td><td>가중치·활성화값을 칩 내부에 캐싱해 DRAM 접근 최소화</td></tr>
-<tr><td><strong>활성화 함수 유닛</strong></td><td>ReLU, Sigmoid, Softmax 등을 하드웨어 회로로 직접 구현</td></tr>
-<tr><td><strong>DMA 컨트롤러</strong></td><td>외부 메모리와 온칩 버퍼 간 대용량 데이터 전송 자동화</td></tr>
-</table></div>
-</li>
-<li><strong>주요 최적화 기법</strong>:<div class="table-scroll"><table>
-<tr><th>기법</th><th>설명</th></tr>
-<tr><td><strong>양자화 (Quantization)</strong></td><td>FP32 → INT8/INT4로 비트폭 축소하여 연산량·메모리 절감</td></tr>
-<tr><td><strong>가지치기 (Pruning)</strong></td><td>가중치 0에 가까운 뉴런 제거로 희소 행렬 연산 가속</td></tr>
-<tr><td><strong>데이터 재사용 (Data Reuse)</strong></td><td>가중치·입력 데이터를 온칩 버퍼에서 반복 활용해 메모리 대역폭 절감</td></tr>
-<tr><td><strong>희소성 가속 (Sparsity)</strong></td><td>0값 가중치 연산을 건너뛰어 실질 연산량 감소</td></tr>
-<tr><td><strong>연산자 융합 (Op Fusion)</strong></td><td>Conv+BN+ReLU 등 연속 연산을 하나의 하드웨어 패스로 통합</td></tr>
-</table></div>
-</li>
-<li><strong>주요 제품 및 적용 분야</strong>:<div class="table-scroll"><table>
-<tr><th>제품</th><th>제조사</th><th>탑재 환경</th></tr>
-<tr><td>Apple Neural Engine</td><td>Apple</td><td>iPhone·Mac (on-device AI)</td></tr>
-<tr><td>Hexagon NPU</td><td>Qualcomm</td><td>스냅드래곤 SoC, 스마트폰</td></tr>
-<tr><td>Ethos NPU</td><td>Arm</td><td>IoT·임베디드 SoC</td></tr>
-<tr><td>Myriad X VPU</td><td>Intel</td><td>에지 추론 (드론, 산업용 카메라)</td></tr>
-<tr><td>Google Edge TPU</td><td>Google</td><td>Coral 에지 보드</td></tr>
-</table></div>
-</li>
-<li><strong>인사이트</strong>: NPU는 <strong>AI 연산에 특화된 ASIC의 일종</strong>으로, 시스토릭 어레이 구조와 온칩 데이터 재사용 전략이 전력 효율의 핵심임을 답안에서 강조할 것. 에지 AI 맥락에서는 GPU와의 전력 대비 성능(TOPS/W) 비교, 클라우드 AI 맥락에서는 TPU·GPU와의 역할 분담 관점으로 서술하면 차별화 가능.</li>
-</ul>
+<h3>[Part 6] AI 연산 하드웨어 (신기술)</h3>
 
 </body>
 </html>

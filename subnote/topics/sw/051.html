@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 2-1. 응집도 (Cohesion)</title>
+  <title>2. 소프트웨어 모듈 (Software Module)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,23 +15,20 @@
   </style>
 </head>
 <body>
-<h4>[하위] 2-1. 응집도 (Cohesion)</h4>
+<h4>2. 소프트웨어 모듈 (Software Module)</h4>
 <ul>
-<li><strong>정의</strong>: 모듈 내부 구성 요소들이 얼마나 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>밀접하게 관련</strong></u></span>되어 하나의 목적을 수행하는지를 나타내는 척도</li>
-<li><strong>키워드</strong>: 7단계, 기능적 응집도, 우연적 응집도, 높을수록 좋음</li>
+<li><strong>정의</strong>: 독립적으로 컴파일·배포가 가능하고 명확한 인터페이스를 통해 다른 모듈과 통신하는 소프트웨어의 기본 구성 단위</li>
+<li><strong>키워드</strong>: 모듈화, 응집도, 결합도, 독립성, 재사용성, 블랙박스</li>
 <li><strong>분류</strong>: 설계 원리/패턴</li>
-<li><strong>응집도 7단계 (높음 → 낮음)</strong>:  <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;기순교절시논우&gt;</strong></span><div class="table-scroll"><table>
-<tr><th>수준</th><th>유형</th><th>설명</th></tr>
-<tr><td>최고</td><td>기능적 (Functional)</td><td>단일 기능만 수행 (최이상적)</td></tr>
-<tr><td>↑</td><td>순차적 (Sequential)</td><td>이전 출력이 다음 입력으로 연결</td></tr>
-<tr><td>↑</td><td>통신적 (Communicational)</td><td>동일 데이터 참조·처리</td></tr>
-<tr><td>↑</td><td>절차적 (Procedural)</td><td>순서 관련 여러 기능 포함</td></tr>
-<tr><td>↑</td><td>시간적 (Temporal)</td><td>같은 시점에 실행되는 기능 묶음</td></tr>
-<tr><td>↑</td><td>논리적 (Logical)</td><td>유사 범주의 기능을 선택적 실행</td></tr>
-<tr><td>최저</td><td>우연적 (Coincidental)</td><td>아무 관계 없는 기능의 임의 집합</td></tr>
+<li><strong>좋은 모듈의 조건</strong>:  <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;응하결로&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>조건</th><th>설명</th></tr>
+<tr><td>높은 응집도</td><td>모듈 내부 요소들이 하나의 목적으로 긴밀히 연관</td></tr>
+<tr><td>낮은 결합도</td><td>다른 모듈에 대한 의존성 최소화</td></tr>
+<tr><td>명확한 인터페이스</td><td>내부 구현 감추고 API만 공개</td></tr>
+<tr><td>적정 크기</td><td>이해·테스트가 가능한 수준</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 시험에서는 7단계를 <strong>순서와 함께 예시로 구분</strong>하는 것이 핵심이며, 기능적 응집도가 <strong>단일 책임 원칙(SRP)</strong>과 동일한 개념임을 연결하면 고득점.</li>
+<li><strong>인사이트</strong>: 모듈 독립성은 <strong>응집도 최대화 + 결합도 최소화</strong>로 달성되며, fan-in/fan-out 분석을 통해 모듈 구조의 복잡도와 재사용성을 정량적으로 평가 가능.</li>
 </ul>
 
 </body>

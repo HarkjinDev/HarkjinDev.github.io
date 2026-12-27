@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 1-7. 아키텍처 스타일 (Architecture Style)</title>
+  <title>[하위] 1-6. CBAM (Cost Benefit Analysis Method)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,23 +15,33 @@
   </style>
 </head>
 <body>
-<h4>[하위] 1-7. 아키텍처 스타일 (Architecture Style)</h4>
+<h4>[하위] 1-6. CBAM (Cost Benefit Analysis Method)</h4>
 <ul>
-<li><strong>정의</strong>: 소프트웨어 시스템을 구성하는 컴포넌트·커넥터·제약의 재사용 가능한 조직화 패턴</li>
-<li><strong>키워드</strong>: Pipe-and-Filter, Layered, Client-Server, Event-Driven, Microservices, Repository</li>
+<li><strong>정의</strong>: 아키텍처 전략이<span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong> 품질 속성에 미치는 효용(Utility)</strong></u></span>을 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>비용 대비 편익(ROI)으로 정량화</strong></u></span>하여 우선순위를 결정하는 아키텍처 평가 방법</li>
+<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>ROI, 효용 함수(Utility Function)</strong></u></span>, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>효용-반응값 곡선</strong></u></span>, 아키텍처 전략, 비용-편익, ATAM 후속 분석</li>
 <li><strong>분류</strong>: 소프트웨어 아키텍처</li>
-<li><strong>주요 아키텍처 스타일:</strong><div class="table-scroll"><table>
-<tr><th>스타일</th><th>특징</th><th>적합 시스템</th></tr>
-<tr><td><strong>Layered (계층형)</strong></td><td>상위→하위 단방향 의존</td><td>웹 애플리케이션, ERP</td></tr>
-<tr><td><strong>Pipe-and-Filter</strong></td><td>데이터 변환 필터 직렬 연결</td><td>컴파일러, ETL, 신호처리</td></tr>
-<tr><td><strong>Client-Server</strong></td><td>클라이언트 요청·서버 응답</td><td>웹서비스, DB 시스템</td></tr>
-<tr><td><strong>Event-Driven</strong></td><td>이벤트 생산자·소비자 비동기</td><td>IoT, 금융 거래, EDA</td></tr>
-<tr><td><strong>Microservices</strong></td><td>독립 배포 가능한 소형 서비스</td><td>대규모 웹 플랫폼</td></tr>
-<tr><td><strong>Repository</strong></td><td>공유 데이터 저장소 중심</td><td>IDE, CASE 도구</td></tr>
-<tr><td><strong>Blackboard</strong></td><td>전문가 지식 협업 문제 해결</td><td>AI·음성인식 시스템</td></tr>
+<li><strong>수행 절차</strong>: <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;시효이선&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>절차</th><th>단계 (Phase 1)</th><th>상세 내용 (Phase 2)</th></tr>
+<tr><td><strong>1. 시나리오 결정</strong></td><td>시나리오 수집</td><td>기존·신규 시나리오 수집·상위 1/3 선별</td></tr>
+<tr><td></td><td>시나리오 정제</td><td>최선·최악·현재·기대 반응값 집합 생성</td></tr>
+<tr><td></td><td>시나리오 우선순위</td><td>기대 반응값 기준 상위 1/2·가중치 부여</td></tr>
+<tr><td><strong>2. 효용-반응값 곡선 작성</strong></td><td>유틸리티 할당</td><td>반응값 기반 효용-반응값 곡선 추정</td></tr>
+<tr><td><strong>3. 아키텍처 접근법 전체 이익 계산</strong></td><td>예상 반응값 결정</td><td>접근법별 시나리오 연결·예상 반응값 결정</td></tr>
+<tr><td></td><td>예상 효율 계산</td><td>곡선 이용 예상 반응값 효용 계산</td></tr>
+<tr><td></td><td>전체 이익 계산</td><td>가중치 반영 전체 시나리오 이익 산출</td></tr>
+<tr><td><strong>4. 아키텍처 접근법 선정과 검증</strong></td><td>ROI 계산 및 순위 결정</td><td>ROI 기준 접근법 순위 결정</td></tr>
+<tr><td></td><td>접근법 선정 및 검증</td><td>비용·일정 고려 최종 선정·검증</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 아키텍처 스타일은 <strong>시스템 품질 속성(성능·유지보수성·확장성)에 따라 선택</strong>하며, 단일 스타일보다 혼합(Hybrid) 적용이 실제 시스템에서 일반적.</li>
+<li><strong>CBAM vs ATAM 비교</strong>:<div class="table-scroll"><table>
+<tr><th>구분</th><th>ATAM</th><th>CBAM</th></tr>
+<tr><td>초점</td><td>품질 속성 트레이드오프 식별</td><td>비용-편익 기반 전략 우선순위</td></tr>
+<tr><td>정량화</td><td>없음 (정성적)</td><td>있음 (ROI, 효용 함수)</td></tr>
+<tr><td>적용 시점</td><td>아키텍처 설계 초기</td><td>ATAM 이후 상세 분석</td></tr>
+<tr><td>결과물</td><td>위험·민감점·트레이드오프</td><td>전략별 ROI 순위</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트</strong>: CBAM은 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>ATAM으로 식별된 아키텍처 전략들을 경제적 관점에서 선별하는 보완 기법</strong></u></span>으로, 제한된 예산 내 최대 품질 효용을 얻기 위한 의사결정 도구.</li>
 </ul>
 
 </body>

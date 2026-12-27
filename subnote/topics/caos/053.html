@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[Part 5] 스토리지</title>
+  <title>[하위] 6-1. UNIX i-node</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,7 +15,22 @@
   </style>
 </head>
 <body>
-<h3>[Part 5] 스토리지</h3>
+<h4>[하위] 6-1. UNIX i-node</h4>
+<ul>
+<li><strong>정의</strong>: UNIX 파일 시스템에서 파일의 메타데이터(속성 및 블록 포인터)를 관리하는 자료구조</li>
+<li><strong>키워드</strong>: 파일 속성, 직접 블록, 간접 블록, 이중 간접, 삼중 간접, 링크 카운트</li>
+<li><strong>분류</strong>: 메모리 관리</li>
+<li><strong>i-node 구성 정보</strong>: 파일 타입, 권한, 링크 수, 소유자 UID/GID, 파일 크기, 타임스탬프, 블록 포인터</li>
+<li><strong>크기: </strong><div class="table-scroll"><table>
+<tr><th>포인터 유형</th><th>접근 가능 크기 (블록=4KB)</th></tr>
+<tr><td>직접 블록 (12개)</td><td>12 × 4KB = 48KB</td></tr>
+<tr><td>단일 간접 (1개)</td><td>1024 × 4KB = 4MB</td></tr>
+<tr><td>이중 간접 (1개)</td><td>1024² × 4KB = 4GB</td></tr>
+<tr><td>삼중 간접 (1개)</td><td>1024³ × 4KB = 4TB</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트</strong>: i-node는 파일명을 포함하지 않으며(파일명은 디렉토리 엔트리에 저장), 하드 링크는 같은 i-node를 가리키는 여러 디렉토리 엔트리를 생성함</li>
+</ul>
 
 </body>
 </html>

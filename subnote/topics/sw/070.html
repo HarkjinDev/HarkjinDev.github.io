@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2. 모놀리스 아키텍처 (Monolith Architecture)</title>
+  <title>[하위] 1-7. 아키텍처 스타일 (Architecture Style)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,34 +15,23 @@
   </style>
 </head>
 <body>
-<h4>2. 모놀리스 아키텍처 (Monolith Architecture)</h4>
+<h4>[하위] 1-7. 아키텍처 스타일 (Architecture Style)</h4>
 <ul>
-<li><strong>정의</strong>: 애플리케이션의 모든 기능(UI·비즈니스 로직·데이터 접근)이 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>단일 배포 단위로 통합된</strong></u></span> 전통적 소프트웨어 아키텍처</li>
-<li><strong>키워드</strong>: 단일 배포, 단단한 결합, 단순성, 스케일링 한계, 기술 스택 고정, 빅볼오브머드</li>
+<li><strong>정의</strong>: 소프트웨어 시스템을 구성하는 컴포넌트·커넥터·제약의 재사용 가능한 조직화 패턴</li>
+<li><strong>키워드</strong>: Pipe-and-Filter, Layered, Client-Server, Event-Driven, Microservices, Repository</li>
 <li><strong>분류</strong>: 소프트웨어 아키텍처</li>
-<li><strong>모놀리스 유형</strong>:<div class="table-scroll"><table>
-<tr><th>유형</th><th>설명</th></tr>
-<tr><td><strong>모듈러 모놀리스 (Modular Monolith)</strong></td><td>내부 모듈화된 단일 배포, MSA 전환 중간 단계</td></tr>
-<tr><td><strong>빅볼오브머드 (Big Ball of Mud)</strong></td><td>구조 없이 뒤얽힌 코드베이스</td></tr>
+<li><strong>주요 아키텍처 스타일:</strong><div class="table-scroll"><table>
+<tr><th>스타일</th><th>특징</th><th>적합 시스템</th></tr>
+<tr><td><strong>Layered (계층형)</strong></td><td>상위→하위 단방향 의존</td><td>웹 애플리케이션, ERP</td></tr>
+<tr><td><strong>Pipe-and-Filter</strong></td><td>데이터 변환 필터 직렬 연결</td><td>컴파일러, ETL, 신호처리</td></tr>
+<tr><td><strong>Client-Server</strong></td><td>클라이언트 요청·서버 응답</td><td>웹서비스, DB 시스템</td></tr>
+<tr><td><strong>Event-Driven</strong></td><td>이벤트 생산자·소비자 비동기</td><td>IoT, 금융 거래, EDA</td></tr>
+<tr><td><strong>Microservices</strong></td><td>독립 배포 가능한 소형 서비스</td><td>대규모 웹 플랫폼</td></tr>
+<tr><td><strong>Repository</strong></td><td>공유 데이터 저장소 중심</td><td>IDE, CASE 도구</td></tr>
+<tr><td><strong>Blackboard</strong></td><td>전문가 지식 협업 문제 해결</td><td>AI·음성인식 시스템</td></tr>
 </table></div>
 </li>
-<li><strong>모놀리스 vs SOA vs MSA 비교</strong>:<div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>모놀리식 (Monolith)</strong></th><th><strong>SOA (Service Oriented)</strong></th><th><strong>MSA (Microservice)</strong></th></tr>
-<tr><td>개념</td><td>모든 기능이 하나의 패키지로 구성된 일체형 구조</td><td>서비스 단위로 구축하고 ESB로 통합하는 전사적 구조</td><td>독립적인 작은 서비스들의 집합체로 구성된 분산 구조</td></tr>
-<tr><td>통신</td><td>Method Call (내부 호출)</td><td><strong>ESB (Enterprise Service Bus)</strong>, SOAP/WSDL</td><td><strong>Rest API / gRPC</strong>, Lightweight Messaging</td></tr>
-<tr><td>DB</td><td>통합 DB </td><td>공유 DB (주로 통합 관리)</td><td><strong>서비스별 개별 DB</strong></td></tr>
-<tr><td>재사용성</td><td>코드 수준의 재사용</td><td><strong>서비스/비즈니스</strong> 수준의 재사용</td><td><strong>컴포넌트</strong> 수준의 재사용</td></tr>
-<tr><td>배포/
-확장성</td><td>전체 재배포 필요 / 
-수직 확장(Scale-up)</td><td>서비스 단위 배포 가능 / 
-중앙 집중형 확장</td><td><strong>개별 서비스 독립 배포</strong> / 
-수평 확장(Scale-out)</td></tr>
-<tr><td>보안 관점</td><td>단일 접점 보안 (방화벽 위주)</td><td>ESB 중심의 보안 정책 통합 관리</td><td><strong>서비스별 보안(Zero Trust)</strong>, API Gateway 보안</td></tr>
-<tr><td>장점</td><td>개발/배포 단순, 로컬 성능 우수</td><td>표준 기반 통합, 비즈니스 유연성</td><td>높은 유연성, 기술 스택 자유도, 장애 격리</td></tr>
-<tr><td>단점</td><td>부분 장애가 전체 확산, 수정 시 전체 배포</td><td>중앙 ESB 병목 및 복잡도 증가</td><td>분산 트랜잭션 관리 어려움, 인프라 복잡성</td></tr>
-</table></div>
-</li>
-<li><strong>인사이트</strong>: 모놀리스가 항상 나쁜 아키텍처는 아니며, <strong>“모듈러 모놀리스”는 MSA의 복잡성 없이 모듈화 이점</strong>을 누리는 현실적 대안으로, 스타트업 초기에는 모놀리스로 시작 후 필요 시 MSA 전환이 권장 전략.</li>
+<li><strong>인사이트</strong>: 아키텍처 스타일은 <strong>시스템 품질 속성(성능·유지보수성·확장성)에 따라 선택</strong>하며, 단일 스타일보다 혼합(Hybrid) 적용이 실제 시스템에서 일반적.</li>
 </ul>
 
 </body>

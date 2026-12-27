@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>4. AOP (Aspect Oriented Programming)</title>
+  <title>[하위] 3-1. 의존성 주입 (DI, Dependency Injection)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,24 +15,22 @@
   </style>
 </head>
 <body>
-<h4>4. AOP (Aspect Oriented Programming)</h4>
+<h4>[하위] 3-1. 의존성 주입 (DI, Dependency Injection)</h4>
 <ul>
-<li><strong>정의</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>횡단 관심사를 핵심 비즈니스 로직과 분리</strong></u></span>하여 모듈화하는 프로그래밍 패러다임</li>
-<li><strong>키워드</strong>: 횡단 관심사(Cross-cutting Concern), Aspect, Advice, Pointcut, JoinPoint, Weaving, Spring AOP</li>
+<li><strong>정의</strong>: 객체가 직접 의존 객체를 생성하지 않고 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>외부에서 주입받도록 설계</strong></u></span>하는 패턴</li>
+<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>IoC(Inversion of Control)</strong></u></span>, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>Spring Framework</strong></u></span>, 생성자 주입, 세터 주입, 필드 주입, 메서드 주입, 인터페이스 주입, 결합도 감소</li>
 <li><strong>분류</strong>: 프로그래밍</li>
-<li><strong>AOP 핵심 개념</strong><div class="table-scroll"><table>
-<tr><th><strong>용어</strong></th><th><strong>설명</strong></th></tr>
-<tr><td><strong>Aspect</strong></td><td>횡단 관심사를 모듈화한 단위</td></tr>
-<tr><td><strong>Advice</strong></td><td>Aspect가 실행하는 동작 (Before/After/Around 등)</td></tr>
-<tr><td><strong>JoinPoint</strong></td><td>Advice가 적용될 수 있는 실행 지점</td></tr>
-<tr><td><strong>Pointcut</strong></td><td>JoinPoint 중 실제 Advice를 적용할 지점 선택 표현식</td></tr>
-<tr><td><strong>Weaving</strong></td><td>Aspect를 핵심 코드에 적용하는 과정 (컴파일/런타임/로드타임)</td></tr>
+<li><strong>DI 주입 방식:</strong><div class="table-scroll"><table>
+<tr><th>항목</th><th>설명</th><th>핵심</th></tr>
+<tr><td><strong>생성자 주입</strong></td><td>객체 생성 시 생성자를 통해 의존성 전달</td><td>불변성·필수의존 보장</td></tr>
+<tr><td><strong>세터 주입</strong></td><td>세터(Setter) 메서드로 의존성을 주입</td><td>선택적 의존성</td></tr>
+<tr><td><strong>필드 주입</strong></td><td>필드에 어노테이션으로 직접 주입</td><td>코드 간결성</td></tr>
+<tr><td><strong>메서드 주입</strong></td><td>일반 메서드의 파라미터로 의존성 전달</td><td>특정메서드 한정주입</td></tr>
+<tr><td><strong>인터페이스 주입</strong></td><td>주입용 인터페이스를 구현해 프레임워크가 주입</td><td>명시적 계약기반</td></tr>
 </table></div>
 </li>
-<li><strong>횡단 관심사 예시: </strong>로깅 (Logging), 보안 (Security), 트랜잭션 관리, 성능 모니터링, 예외 처리</li>
-<li><strong>인사이트</strong>: AOP는 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>OOP의 한계(횡단 관심사 코드 중복)를 보완</strong></u></span>하는 패러다임으로, Spring AOP는 런타임 위빙 방식을 사용하며 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>코드 응집도 향상과 중복 제거</strong></u></span>가 핵심 이점.</li>
+<li><strong>인사이트</strong>: DI는 <strong>IoC의 구현 기법</strong> 중 하나로, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>테스트 용이성(Mock 객체 주입)과 결합도 감소가 핵심 이점</strong></u></span>이며 Spring Framework의 핵심 메커니즘.</li>
 </ul>
-<hr/>
 
 </body>
 </html>

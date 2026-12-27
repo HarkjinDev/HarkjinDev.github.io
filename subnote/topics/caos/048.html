@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>4. 메모리 누수 (Memory Leak)</title>
+  <title>2. 페이지 교체 알고리즘 (Page Replacement Algorithm)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,20 +15,25 @@
   </style>
 </head>
 <body>
-<h4>4. 메모리 누수 (Memory Leak)</h4>
+<h4>2. 페이지 교체 알고리즘 (Page Replacement Algorithm)</h4>
 <ul>
-<li><strong>정의</strong>: 프로그램이 할당한 메모리를 더 이상 사용하지 않음에도 해제하지 않아 가용 메모리가 점진적으로 감소하는 현상</li>
-<li><strong>키워드</strong>: 참조 카운팅, 가비지 컬렉터, 순환 참조, 힙 메모리 고갈</li>
+<li><strong>정의</strong>: 메모리 부족 시 교체할 페이지를 선택하여 스왑 공간으로 내보내는 알고리즘</li>
+<li><strong>키워드</strong>: FIFO, LRU, LFU, 최적(Optimal), 클럭(Clock), 페이지 폴트, 벨라디 이상</li>
 <li><strong>분류</strong>: 메모리 관리</li>
-<li><strong>언어별 메모리 관리: </strong><div class="table-scroll"><table>
-<tr><th>언어</th><th>메모리 관리 방식</th><th>메모리 누수 대응</th></tr>
-<tr><td>C/C++</td><td>수동 관리 (malloc/free, new/delete)</td><td>스마트 포인터(unique_ptr, shared_ptr), RAII 패턴</td></tr>
-<tr><td>Java</td><td>가비지 컬렉터(GC) 자동 관리</td><td>정적 컬렉션의 순환 참조 주의, WeakReference 활용</td></tr>
-<tr><td>Python</td><td>참조 카운팅 + GC</td><td>순환 참조는 GC가 처리, gc.collect() 명시 호출</td></tr>
-<tr><td>Rust</td><td>소유권(Ownership) 시스템</td><td>컴파일 타임에 메모리 누수 방지 (GC 불필요)</td></tr>
+<li><strong>페이지 교체 알고리즘: </strong><div class="table-scroll"><table>
+<tr><th>알고리즘</th><th>기준</th><th>특징</th><th>비고</th></tr>
+<tr><td><strong>FIFO</strong></td><td>가장 먼저 들어온 페이지</td><td>구현 간단</td><td>벨라디 이상(Belady’s Anomaly) 발생 가능</td></tr>
+<tr><td><strong>LRU</strong></td><td>가장 오래 전에 사용된 페이지</td><td>시간적 지역성 활용, 
+성능 우수</td><td>구현 비용 높음 
+(타임스탬프 필요)</td></tr>
+<tr><td><strong>LFU</strong></td><td>사용 빈도가 가장 낮은 페이지</td><td>빈도 기반</td><td>초기 페이지에 불리, 
+최근 패턴 반영 어려움</td></tr>
+<tr><td><strong>최적 (OPT)</strong></td><td>앞으로 가장 오래 사용되지 않을 페이지</td><td>이론적 최적</td><td>미래 예측 불가 → 성능 비교 기준(Benchmark)으로만 활용</td></tr>
+<tr><td><strong>클럭 (Clock/NRU)</strong></td><td>참조 비트 기반 LRU 근사</td><td>LRU 근사, 구현 효율적</td><td>실제 OS에서 가장 많이 채택</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 가비지 컬렉터가 있는 언어도 순환 참조나 정적 캐시 미관리로 논리적 메모리 누수가 발생할 수 있음. 장기 실행 서버에서 메모리 사용량 모니터링과 힙 덤프 분석은 필수 운영 역량임</li>
+<li><strong>벨라디 이상(Belady’s Anomaly)</strong>: FIFO에서 프레임 수를 늘려도 페이지 폴트가 증가하는 현상</li>
+<li><strong>인사이트</strong>: Linux의 페이지 교체는 Active/Inactive 리스트 기반의 2-pass LRU 변형을 채택함</li>
 </ul>
 
 </body>
