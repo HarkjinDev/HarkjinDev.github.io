@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2. 소프트웨어 모듈 (Software Module)</title>
+  <title>[하위] 2-3. fan-in / fan-out</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,20 +15,29 @@
   </style>
 </head>
 <body>
-<h4>2. 소프트웨어 모듈 (Software Module)</h4>
+<h4>[하위] 2-3. fan-in / fan-out</h4>
 <ul>
-<li><strong>정의</strong>: 독립적으로 컴파일·배포가 가능하고 명확한 인터페이스를 통해 다른 모듈과 통신하는 소프트웨어의 기본 구성 단위</li>
-<li><strong>키워드</strong>: 모듈화, 응집도, 결합도, 독립성, 재사용성, 블랙박스</li>
+<li><strong>정의</strong>: fan-in은 특정 모듈을 호출하는 상위 모듈의 수, fan-out은 특정 모듈이 호출하는 하위 모듈의 수</li>
+<li><strong>키워드</strong>: 구조도(Structure Chart), 모듈 복잡도, 재사용성, 제어 범위</li>
 <li><strong>분류</strong>: 설계 원리/패턴</li>
-<li><strong>좋은 모듈의 조건</strong>:  <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;응하결로&gt;</strong></span><div class="table-scroll"><table>
-<tr><th>조건</th><th>설명</th></tr>
-<tr><td>높은 응집도</td><td>모듈 내부 요소들이 하나의 목적으로 긴밀히 연관</td></tr>
-<tr><td>낮은 결합도</td><td>다른 모듈에 대한 의존성 최소화</td></tr>
-<tr><td>명확한 인터페이스</td><td>내부 구현 감추고 API만 공개</td></tr>
-<tr><td>적정 크기</td><td>이해·테스트가 가능한 수준</td></tr>
+<li><strong>fan-in / fan-out 특성</strong>:  <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;인상고/아하저&gt;</strong></span><div class="table-scroll"><table>
+<tr><th><strong>구분</strong></th><th><strong>fan-in</strong></th><th><strong>fan-out</strong></th></tr>
+<tr><td>정의</td><td>해당 모듈을 호출하는 모듈 수
+(나를 호출하는 모듈 수)</td><td>해당 모듈이 호출하는 모듈 수
+(내가 호출하는 모듈 수)</td></tr>
+<tr><td>호출 방향</td><td>외부 → 해당 모듈</td><td>해당 모듈 → 외부</td></tr>
+<tr><td>주요 지표</td><td>모듈 재사용성</td><td>모듈 의존성·복잡도</td></tr>
+<tr><td>높을 때</td><td>재사용성 높음</td><td>복잡도 높음, 오류 전파 위험</td></tr>
+<tr><td>낮을 때</td><td>재사용 미흡</td><td>단순하고 독립적</td></tr>
+<tr><td>이상적 설계</td><td>높음 (공유 모듈 활용)</td><td>낮음 (7 이하 권장)</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 모듈 독립성은 <strong>응집도 최대화 + 결합도 최소화</strong>로 달성되며, fan-in/fan-out 분석을 통해 모듈 구조의 복잡도와 재사용성을 정량적으로 평가 가능.</li>
+<li><strong>설계 지침</strong>:<ul>
+<li>fan-in 높은 모듈: 공통 유틸리티로 품질 관리 집중</li>
+<li>fan-out 높은 모듈: 하위 모듈 수 축소 또는 중간 모듈 삽입</li>
+</ul>
+</li>
+<li><strong>인사이트</strong>: fan-in이 높으면 <strong>재사용성은 높지만 해당 모듈의 오류가 전체에 영향</strong>을 미치므로 철저한 테스트가 필수이며, fan-out이 과다하면 모듈 분리 설계 재검토 필요.</li>
 </ul>
 
 </body>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>3. 요구사항명세서 (SRS, Software Requirements Specification)</title>
+  <title>5. 사용성 평가 (Usability Evaluation)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,38 +15,24 @@
   </style>
 </head>
 <body>
-<h4>3. 요구사항명세서 (SRS, Software Requirements Specification)</h4>
+<h4>5. 사용성 평가 (Usability Evaluation)</h4>
 <ul>
-<li><strong>정의</strong>: 소프트웨어 시스템의 기능·비기능 요구사항을 이해관계자 간 합의된 형태로 공식 기술한 문서</li>
-<li><strong>키워드</strong>: IEEE 830/29148, 완전성, 일관성, 검증가능성, 추적가능성, 기준선(Baseline), IEE 1012</li>
+<li><strong>정의</strong>: 특정 사용자가 특정 맥락에서 목표를 효과적·효율적·만족스럽게 달성할 수 있는 정도를 측정·평가하는 활동</li>
+<li><strong>키워드</strong>: 닐슨 10대 원칙, 사용성 테스트, 휴리스틱 평가, 전문가 리뷰, 사용자 테스트</li>
 <li><strong>분류</strong>: 요구공학</li>
-<li><strong>SRS 품질 속성(IEEE 830/29148)</strong>:   <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;완일명검/추수이&gt;</strong></span><div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>속성</strong></th><th>설명</th></tr>
-<tr><td><strong>내용 품질</strong></td><td><strong>완전성 (Completeness)</strong></td><td>모든 요구사항이 빠짐없이 기술</td></tr>
-<tr><td></td><td><strong>일관성 (Consistency)</strong></td><td>요구사항 간 상호 충돌 없음</td></tr>
-<tr><td></td><td><strong>명확성 (Unambiguity)</strong></td><td>단 하나의 해석만 가능</td></tr>
-<tr><td><strong>검증·추적</strong></td><td><strong>검증가능성 (Verifiability)</strong></td><td>충족 여부를 테스트로 확인 가능</td></tr>
-<tr><td></td><td><strong>추적가능성 (Traceability)</strong></td><td>요구사항의 출처와 구현 추적 가능</td></tr>
-<tr><td><strong>유지보수</strong></td><td><strong>수정가능성 (Modifiability)</strong></td><td>변경 시 다른 요구사항 영향 최소화</td></tr>
-<tr><td></td><td><strong>개발 후 이용성(Usability)</strong></td><td>운영 및 유지보수에 효과적인 이용 가능</td></tr>
+<li><strong>사용성 평가 방법 비교</strong>:<div class="table-scroll"><table>
+<tr><th>방법</th><th>설명</th><th>참여자</th></tr>
+<tr><td>휴리스틱 평가 (Heuristic Evaluation)</td><td>닐슨 10대 원칙 기반 전문가 점검</td><td>전문가 3~5인</td></tr>
+<tr><td>사용성 테스트 (Usability Test)</td><td>실제 사용자가 태스크 수행 관찰</td><td>실사용자</td></tr>
+<tr><td>인지적 워크스루 (Cognitive Walkthrough)</td><td>학습 용이성 중심 시나리오 평가</td><td>전문가</td></tr>
+<tr><td>설문/인터뷰</td><td>주관적 만족도 측정</td><td>사용자</td></tr>
 </table></div>
 </li>
-<li><strong>요구명세 목차: </strong><div class="table-scroll"><table>
-<tr><th><strong>원리</strong></th><th><strong>세부 사항</strong></th><th><strong>상세 설명</strong></th></tr>
-<tr><td><strong>개요</strong></td><td>범위</td><td>시스템 요구사항의 범위 기술</td></tr>
-<tr><td></td><td>목적</td><td>명세서 작성 목적 기술</td></tr>
-<tr><td></td><td>시스템 개요</td><td>시스템 전반의 요약 내용 기술</td></tr>
-<tr><td></td><td>일반 제약사항</td><td>표준 및 하드웨어 제약사항 기술</td></tr>
-<tr><td><strong>요구사항 명세서</strong>
-<strong>(세부적 명세서)</strong></td><td>외부 인터페이스 요구사항</td><td>입출력 인터페이스 상세 기술</td></tr>
-<tr><td></td><td>기능요구사항</td><td>소프트웨어의 기본 동작 및 처리 과정 기술</td></tr>
-<tr><td></td><td>성능요구사항</td><td>정적·동적인 수치적 요구사항 기술</td></tr>
-<tr><td></td><td>논리적 데이터 베이스 요구사항</td><td>DB 사용 정보에 대한 논리적 요구 기술</td></tr>
-<tr><td></td><td>설계제약 사항</td><td>설계 시 적용되는 기술적 제약사항 기술</td></tr>
-<tr><td></td><td>소프트웨어 시스템 속성</td><td>신뢰성, 보안성, 유지보수성 등 품질 기술</td></tr>
-</table></div>
+<li><strong>닐슨의 10대 사용성 원칙 (핵심)</strong>:<ul>
+<li>시스템 상태 가시성 / 현실 세계 매칭 / 사용자 통제·자유 / 일관성·표준 / 오류 방지 / 인식 vs 기억 / 유연성·효율성 / 미학적·최소 디자인 / 오류 인식·진단·복구 지원 / 도움말·문서화</li>
+</ul>
 </li>
-<li><strong>인사이트</strong>: SRS는 <strong>개발·테스트·계약의 기준선(Baseline)</strong>으로 기능하며, 검증가능성이 없는 요구사항(“빠른 응답”→“3초 이내”)은 측정 가능하도록 정량화 필수. IEEE 830에서 제시하는 SRS의 특성을 바탕으로 작성하되, IEEE 1012 프로세스를 통해 무결성을 검증</li>
+<li><strong>인사이트</strong>: 전문가 5인의 휴리스틱 평가로 <strong>전체 사용성 문제의 약 75%를 발견</strong>할 수 있어 비용 대비 효과가 높으며, 사용자 테스트와 병행 시 보완 효과 극대화.</li>
 </ul>
 
 </body>

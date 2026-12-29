@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 3-1. 서비스 메쉬 (Service Mesh)</title>
+  <title>[하위] 3-4. CDC(Change Data Capture)와 이벤트 소싱(Event Sourcing)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,28 +15,44 @@
   </style>
 </head>
 <body>
-<h4>[하위] 3-1. 서비스 메쉬 (Service Mesh)</h4>
+<h4><strong>[하위] 3-4. CDC(Change Data Capture)와 이벤트 소싱(Event Sourcing)</strong></h4>
 <ul>
-<li><strong>정의</strong>: MSA에서 서비스 간 통신을 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>애플리케이션 코드 수정 없이 통신 기능을 추가하여 </strong></u></span>인프라 계층에서 제어·관찰·보안하는 전용 인프라 계층</li>
-<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>사이드카 프록시, 서비스 디스커버리, 서킷 브레이커</strong></u></span>, 비지니스 로직, Envoy, Istio, Linkerd, 트래픽 관리, 상호 TLS(mTLS), 분산 추적, 관찰가능성</li>
-<li><strong>분류</strong>: 소프트웨어 아키텍처</li>
-<li><strong>구성요소</strong>: <div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>구성요소</strong></th><th><strong>상세 내용</strong></th></tr>
-<tr><td><strong>Control Plane</strong></td><td><strong>컨트롤러 역할</strong></td><td>프록시들에 설정 값을 전달하고 통합 관리하는 제어부</td></tr>
-<tr><td><strong>Data Plane</strong></td><td><strong>트래픽 컨트롤</strong></td><td>프록시들로 이루어져 실제 트래픽을 설정 값에 따라 제어하는 영역</td></tr>
-<tr><td></td><td><strong>Sidecar Proxy</strong></td><td>애플리케이션 컨테이너와 별도로 배포되어 통신을 대리하는 컨테이너</td></tr>
-<tr><td></td><td><strong>Service Discovery</strong></td><td>트래픽 규칙과 구성을 식별하여 프록시에 배포 및 경로 탐색</td></tr>
-<tr><td></td><td><strong>Circuit Breaker</strong></td><td>Destination Rule을 정의하여 서비스 연결 상태 확인 및 이상 감지 시 차단</td></tr>
-<tr><td></td><td><strong>Business Logic</strong></td><td>MSA에서 수행되는 실제 비즈니스 기능 및 데이터 입출력 처리</td></tr>
+<li><strong>정의:</strong> 데이터 변경사항의 추적과 이벤트 기록을 통한 상태 관리 방식 비교</li>
+<li><strong>키워드:</strong> 변경 데이터 캡처, 이벤트 저장소, 변경 로그, 상태 재구성, 트랜잭션 로그, 이벤트 기반 아키텍처</li>
+<li><strong>분류:</strong> 소프트웨어 아키텍처</li>
+<li><strong>CDC와 이벤트 소싱 비교:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>CDC (Change Data Capture)</th><th>이벤트 소싱 (Event Sourcing)</th></tr>
+<tr><td><strong>개념</strong></td><td>DB의 데이터 변경사항 추출·전파</td><td>상태 변경 이벤트를 원본으로 저장</td></tr>
+<tr><td><strong>목적</strong></td><td>데이터 변경 감지·동기화</td><td>이벤트 기반 상태 관리·이력 보존</td></tr>
+<tr><td><strong>데이터 원천</strong></td><td>기존 데이터베이스</td><td>이벤트 저장소 (Event Store)</td></tr>
+<tr><td><strong>저장 단위</strong></td><td>INSERT·UPDATE·DELETE 변경 내역</td><td>업무 이벤트 (주문생성·결제완료 등)</td></tr>
+<tr><td><strong>처리 시점</strong></td><td>DB 변경 발생 후 캡처</td><td>업무 처리 시 이벤트 기록</td></tr>
+<tr><td><strong>구현 방식</strong></td><td>트랜잭션 로그·트리거·폴링</td><td>이벤트 기록·재생·프로젝션</td></tr>
+<tr><td><strong>데이터 구조</strong></td><td>변경 전후 데이터·메타데이터</td><td>이벤트 유형·내용·발생시각</td></tr>
+<tr><td><strong>상태 관리</strong></td><td>DB의 현재 상태 중심</td><td>이벤트 누적으로 현재 상태 재구성</td></tr>
+<tr><td><strong>이력 관리</strong></td><td>캡처·보존 범위 내 변경 이력</td><td>이벤트의 장기·불변 이력 관리</td></tr>
+<tr><td><strong>주요 기술</strong></td><td>Debezium, Kafka Connect, Oracle GoldenGate</td><td>EventStoreDB, Axon Framework</td></tr>
+<tr><td><strong>적용 분야</strong></td><td>DB 동기화·ETL·실시간 복제</td><td>금융거래·주문관리·감사 추적</td></tr>
+<tr><td><strong>주요 한계</strong></td><td>업무 의미 파악 어려움·로그 의존성</td><td>이벤트 스키마 진화·재생 복잡성</td></tr>
+<tr><td><strong>핵심</strong></td><td>데이터 변경 전파</td><td>이벤트 기반 상태 재구성</td></tr>
 </table></div>
 </li>
-<li><strong>제공 기능</strong>:<ul>
-<li>트래픽 관리: 카나리아·A/B 배포, 재시도·타임아웃</li>
-<li>보안: 서비스 간 mTLS 자동화, 정책 기반 접근 제어</li>
-<li>관찰가능성: 분산 추적, 메트릭 수집, 로그 집계</li>
-</ul>
+<li><strong>CDC 주요 구현 방식:</strong><div class="table-scroll"><table>
+<tr><th>구현 방식</th><th>주요 원리</th><th>장점</th><th>한계</th></tr>
+<tr><td><strong>로그 기반</strong></td><td>DB 트랜잭션 로그 분석</td><td>낮은 DB 부하·변경 순서 추적</td><td>DB 로그 접근 필요</td></tr>
+<tr><td><strong>트리거 기반</strong></td><td>변경 시 트리거 실행</td><td>변경 즉시 수집</td><td>DB 쓰기 부하 증가</td></tr>
+<tr><td><strong>폴링 기반</strong></td><td>변경 시각·버전 주기적 조회</td><td>구현 간단</td><td>삭제 감지·변경 누락 가능</td></tr>
+</table></div>
 </li>
-<li><strong>인사이트</strong>: 서비스 메쉬는 <strong>사이드카 프록시가 애플리케이션과 함께 배포</strong>되어 코드 변경 없이 통신 기능을 추가하는 구조로, Istio의 높은 복잡도로 인해 소규모 MSA에는 과도한 도입이 될 수 있음.</li>
+<li><strong>이벤트 소싱 핵심 구성요소:</strong><div class="table-scroll"><table>
+<tr><th>구성요소</th><th>주요 기능</th><th>핵심</th></tr>
+<tr><td><strong>명령 (Command)</strong></td><td>업무 변경 요청·검증</td><td>변경 요청</td></tr>
+<tr><td><strong>이벤트 저장소 (Event Store)</strong></td><td>발생 이벤트 순차·불변 저장</td><td>이력 보존</td></tr>
+<tr><td><strong>재생 (Replay)</strong></td><td>이벤트 재적용으로 상태 복원</td><td>상태 재구성</td></tr>
+<tr><td><strong>투영 (Projection)</strong></td><td>이벤트를 조회용 데이터 모델로 변환</td><td>읽기 모델</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트:</strong> 기존 DB 기반 시스템의 실시간 데이터 연계에는 CDC를, 변경 이력과 상태 재구성이 중요한 업무에는 이벤트 소싱을 적용해야 함. 두 기술을 Outbox 패턴·Kafka와 연계할 경우 이벤트 전달의 정합성과 시스템 확장성을 함께 확보할 수 있음.</li>
 </ul>
 
 </body>

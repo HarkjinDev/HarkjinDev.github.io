@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>4. 요구사항 추적표 (RTM, Requirements Traceability Matrix)</title>
+  <title>6. 성능 요구사항 (Performance Requirements)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,43 +15,37 @@
   </style>
 </head>
 <body>
-<h4>4. 요구사항 추적표 (RTM, Requirements Traceability Matrix)</h4>
+<h4>6. 성능 요구사항 (Performance Requirements)</h4>
 <ul>
-<li><strong>정의</strong>: 요구사항과 설계·구현·테스트 산출물 간의 연결 관계를 매핑하여 전 주기 추적성을 확보하는 표</li>
-<li><strong>키워드</strong>: 영향도 분석, 추적성, 순방향/역방향 추적, 수평적 추적(의존관계 추적), 변경 관리, 커버리지</li>
+<li><strong>정의</strong>: 시스템이 특정 조건 하에서 달성해야 할 정량적 품질 수준을 정의한 비기능 요구사항</li>
+<li><strong>키워드</strong>: 응답시간(Response Time), 처리량(Throughput), 가용성(Availability), TPS, SLA</li>
 <li><strong>분류</strong>: 요구공학</li>
-<li><strong>RTM 추적 방향</strong>:<div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>순방향 추적 (Forward)</strong></th><th><strong>역방향 추적 (Backward)</strong></th></tr>
-<tr><td>정의</td><td>요구사항에서 최종 산출물까지의 흐름을 추적</td><td>최종 산출물에서 요구사항 근거를 역으로 추적</td></tr>
-<tr><td>추적 흐름</td><td>요구사항 → 설계 → 코드 → 테스트 케이스</td><td>테스트 케이스 → 코드 → 설계 → 요구사항</td></tr>
-<tr><td>핵심 목적</td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>누락 방지</strong></u></span>: 모든 요구사항이 반영되었는가?</td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>근거 확인</strong></u></span>: 구현된 기능의 원천이 무엇인가?</td></tr>
-<tr><td>주요 활용</td><td>요구사항 변경 시 영향도 분석, 진행사항 모니터링</td><td><strong>불필요한 기능(Gold Plating) </strong>및 중복/불필요 코드 제거, 테스트 실패 시 역 검증</td></tr>
-<tr><td>기대 효과</td><td>요구사항 충족 및 범위 관리</td><td>소프트웨어 정제 및 유지보수 효율성 향상</td></tr>
-<tr><td>관리 도구</td><td>RTM (Requirement Traceability Matrix)</td><td>RTM, 형상관리 도구, 소스코드 정적 분석</td></tr>
+<li><strong>성능 요구사항 유형</strong>: <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;응처동가/자확안&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>유형</th><th>설명</th><th>예시</th></tr>
+<tr><td><strong>응답시간</strong></td><td>요청~응답까지 소요 시간</td><td>페이지 로딩 3초 이내</td></tr>
+<tr><td><strong>처리량</strong></td><td>단위 시간당 처리 건수</td><td>1,000 TPS</td></tr>
+<tr><td><strong>동시성</strong></td><td>동시에 처리 가능한 사용자·요청 수</td><td>동시 사용자 수</td></tr>
+<tr><td><strong>가용성</strong></td><td>서비스 정상 운영 비율</td><td>99.9% (연 8.7시간 다운 허용)</td></tr>
+<tr><td><strong>자원 사용률</strong></td><td>CPU·메모리·네트워크 점유율</td><td>CPU 80% 이하 유지</td></tr>
+<tr><td><strong>확장성</strong></td><td>부하 증가 시 성능 유지 능력</td><td>사용자 2배 증가 시 응답시간 동일</td></tr>
+<tr><td><strong>성능 안정성</strong></td><td>지속적인 부하에서도 성능 저하를 최소화</td><td>처리시간 편차, 성능저하율</td></tr>
 </table></div>
 </li>
-<li><strong>주요 항목: </strong><div class="table-scroll"><table>
-<tr><th><strong>항목</strong></th><th><strong>설명</strong></th><th><strong>예시</strong></th></tr>
-<tr><td><strong>요구사항 ID</strong></td><td>각 요구사항을 식별할 수 있는 고유 ID</td><td>RQ-001, RQ-002</td></tr>
-<tr><td><strong>요구사항 설명</strong></td><td>해당 요구사항의 기능적 또는 비기능적 설명</td><td>사용자는 아이디와 비밀번호를 입력하여 로그인할 수 있어야 함</td></tr>
-<tr><td><strong>요구사항 유형</strong></td><td>기능적 요구사항(FR) 또는 비기능적 요구사항(NFR)</td><td>기능적 요구사항 (FR)</td></tr>
-<tr><td><strong>우선 순위</strong></td><td>요구사항 중요도 및 긴급도(High/Medium/Low)</td><td>High</td></tr>
-<tr><td><strong>연관 시스템/모듈</strong></td><td>요구사항이 적용될 시스템 또는 모듈</td><td>사용자 인증 모듈 (AuthModule)</td></tr>
-<tr><td><strong>설계 문서 참조</strong></td><td>해당 요구사항이 반영된 설계 문서 링크 또는 참조 ID</td><td>설계 문서 ID: DS-001</td></tr>
-<tr><td><strong>코드 참조</strong></td><td>구현된 코드의 파일명 또는 클래스, 함수</td><td>AuthModule.java</td></tr>
-<tr><td><strong>테스트 케이스 ID</strong></td><td>요구사항 검증을 위한 테스트 케이스 ID</td><td>TC-001</td></tr>
-<tr><td><strong>테스트 결과</strong></td><td>요구사항 검증 결과 (Pass/Fail)</td><td>Pass</td></tr>
-<tr><td><strong>변경 이력</strong></td><td>요구사항 변경 내역 및 수정 일자</td><td>2024-01-15: 비밀번호 최소 길이 변경 (8→10)</td></tr>
-<tr><td><strong>검토자</strong></td><td>요구사항을 검토 및 승인한 담당자</td><td>홍길동(PM)</td></tr>
+<li><strong>성능요구사항 예시: </strong><div class="table-scroll"><table>
+<tr><th><strong>항목</strong></th><th><strong>내용</strong></th></tr>
+<tr><td><strong>요구사항 분류</strong></td><td>성능 요구사항</td></tr>
+<tr><td><strong>요구사항 고유번호</strong></td><td>PER-004</td></tr>
+<tr><td><strong>요구사항 유형</strong></td><td>처리속도 및 시간_응답시간(RES)</td></tr>
+<tr><td><strong>요구사항 정의</strong></td><td>페이지 디스플레이 시간</td></tr>
+<tr><td><strong>세부 내용</strong></td><td>웹 페이지 출력 시간 정의, 4초 이내 디스플레이 목표 및 이미지/영상 등 예외 조건 명시</td></tr>
+<tr><td><strong>산출 정보</strong></td><td>성능시험 결과서</td></tr>
+<tr><td><strong>관련 요구사항</strong></td><td>TER-001 장비성능테스트</td></tr>
+<tr><td><strong>요구사항 출처</strong></td><td>사업수행계획서</td></tr>
 </table></div>
 </li>
-<li><strong>RTM 구성 예시</strong>:<div class="table-scroll"><table>
-<tr><th>요구사항 ID</th><th>요구사항 설명</th><th>설계 산출물</th><th>소스 모듈</th><th>테스트 케이스 ID</th></tr>
-<tr><td>REQ-001</td><td>회원 로그인 기능</td><td>로그인 시퀀스 다이어그램</td><td>AuthService.java</td><td>TC-001</td></tr>
-</table></div>
-</li>
-<li><strong>인사이트</strong>: RTM은 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>변경 요청 발생 시 영향 범위를 즉시 파악하는 도구</strong></u></span>로, 요구사항 누락 없이 전 테스트 케이스가 커버되는지 확인하는 품질보증 수단.</li>
+<li><strong>인사이트</strong>: 성능 요구사항은 <strong>“빠른 응답”처럼 모호하게 작성하면 검증 불가</strong>하므로 반드시 정량화가 필요하며, SLA(서비스 수준 협약)와 연계하여 계약상 의무로 관리.</li>
 </ul>
+<hr/>
 
 </body>
 </html>

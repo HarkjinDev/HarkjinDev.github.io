@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 1-7. 아키텍처 스타일 (Architecture Style)</title>
+  <title>[하위] 3-1. 서비스 메쉬 (Service Mesh)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,23 +15,28 @@
   </style>
 </head>
 <body>
-<h4>[하위] 1-7. 아키텍처 스타일 (Architecture Style)</h4>
+<h4>[하위] 3-1. 서비스 메쉬 (Service Mesh)</h4>
 <ul>
-<li><strong>정의</strong>: 소프트웨어 시스템을 구성하는 컴포넌트·커넥터·제약의 재사용 가능한 조직화 패턴</li>
-<li><strong>키워드</strong>: Pipe-and-Filter, Layered, Client-Server, Event-Driven, Microservices, Repository</li>
+<li><strong>정의</strong>: MSA에서 서비스 간 통신을 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>애플리케이션 코드 수정 없이 통신 기능을 추가하여 </strong></u></span>인프라 계층에서 제어·관찰·보안하는 전용 인프라 계층</li>
+<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>사이드카 프록시, 서비스 디스커버리, 서킷 브레이커</strong></u></span>, 비지니스 로직, Envoy, Istio, Linkerd, 트래픽 관리, 상호 TLS(mTLS), 분산 추적, 관찰가능성</li>
 <li><strong>분류</strong>: 소프트웨어 아키텍처</li>
-<li><strong>주요 아키텍처 스타일:</strong><div class="table-scroll"><table>
-<tr><th>스타일</th><th>특징</th><th>적합 시스템</th></tr>
-<tr><td><strong>Layered (계층형)</strong></td><td>상위→하위 단방향 의존</td><td>웹 애플리케이션, ERP</td></tr>
-<tr><td><strong>Pipe-and-Filter</strong></td><td>데이터 변환 필터 직렬 연결</td><td>컴파일러, ETL, 신호처리</td></tr>
-<tr><td><strong>Client-Server</strong></td><td>클라이언트 요청·서버 응답</td><td>웹서비스, DB 시스템</td></tr>
-<tr><td><strong>Event-Driven</strong></td><td>이벤트 생산자·소비자 비동기</td><td>IoT, 금융 거래, EDA</td></tr>
-<tr><td><strong>Microservices</strong></td><td>독립 배포 가능한 소형 서비스</td><td>대규모 웹 플랫폼</td></tr>
-<tr><td><strong>Repository</strong></td><td>공유 데이터 저장소 중심</td><td>IDE, CASE 도구</td></tr>
-<tr><td><strong>Blackboard</strong></td><td>전문가 지식 협업 문제 해결</td><td>AI·음성인식 시스템</td></tr>
+<li><strong>구성요소</strong>: <div class="table-scroll"><table>
+<tr><th><strong>구분</strong></th><th><strong>구성요소</strong></th><th><strong>상세 내용</strong></th></tr>
+<tr><td><strong>Control Plane</strong></td><td><strong>컨트롤러 역할</strong></td><td>프록시들에 설정 값을 전달하고 통합 관리하는 제어부</td></tr>
+<tr><td><strong>Data Plane</strong></td><td><strong>트래픽 컨트롤</strong></td><td>프록시들로 이루어져 실제 트래픽을 설정 값에 따라 제어하는 영역</td></tr>
+<tr><td></td><td><strong>Sidecar Proxy</strong></td><td>애플리케이션 컨테이너와 별도로 배포되어 통신을 대리하는 컨테이너</td></tr>
+<tr><td></td><td><strong>Service Discovery</strong></td><td>트래픽 규칙과 구성을 식별하여 프록시에 배포 및 경로 탐색</td></tr>
+<tr><td></td><td><strong>Circuit Breaker</strong></td><td>Destination Rule을 정의하여 서비스 연결 상태 확인 및 이상 감지 시 차단</td></tr>
+<tr><td></td><td><strong>Business Logic</strong></td><td>MSA에서 수행되는 실제 비즈니스 기능 및 데이터 입출력 처리</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 아키텍처 스타일은 <strong>시스템 품질 속성(성능·유지보수성·확장성)에 따라 선택</strong>하며, 단일 스타일보다 혼합(Hybrid) 적용이 실제 시스템에서 일반적.</li>
+<li><strong>제공 기능</strong>:<ul>
+<li>트래픽 관리: 카나리아·A/B 배포, 재시도·타임아웃</li>
+<li>보안: 서비스 간 mTLS 자동화, 정책 기반 접근 제어</li>
+<li>관찰가능성: 분산 추적, 메트릭 수집, 로그 집계</li>
+</ul>
+</li>
+<li><strong>인사이트</strong>: 서비스 메쉬는 <strong>사이드카 프록시가 애플리케이션과 함께 배포</strong>되어 코드 변경 없이 통신 기능을 추가하는 구조로, Istio의 높은 복잡도로 인해 소규모 MSA에는 과도한 도입이 될 수 있음.</li>
 </ul>
 
 </body>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 1-4. 소프트웨어 아키텍처 정방향/역방향 분석</title>
+  <title>[하위] 1-7. 아키텍처 스타일 (Architecture Style)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,21 +15,23 @@
   </style>
 </head>
 <body>
-<h4>[하위] 1-4. 소프트웨어 아키텍처 정방향/역방향 분석</h4>
+<h4>[하위] 1-7. 아키텍처 스타일 (Architecture Style)</h4>
 <ul>
-<li><strong>정의</strong>: 정방향 분석은 아키텍처 설계에서 구현 방향으로, 역방향 분석은 구현된 시스템에서 아키텍처를 추출하는 방향으로 수행하는 분석</li>
-<li><strong>키워드</strong>: 정방향(Forward) 분석, 역방향(Reverse) 분석, 아키텍처 복구(Recovery), <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>아키텍처 드리프트</strong></u></span></li>
+<li><strong>정의</strong>: 소프트웨어 컴포넌트의 구성과 상호작용을 규정하는 재사용 가능한 설계 양식</li>
+<li><strong>키워드</strong>: Pipe-and-Filter, Layered, Client-Server, Event-Driven, Microservices, Repository</li>
 <li><strong>분류</strong>: 소프트웨어 아키텍처</li>
-<li><strong>정방향 vs 역방향 분석 비교</strong>:<div class="table-scroll"><table>
-<tr><th>구분</th><th>정방향 분석</th><th>역방향 분석</th></tr>
-<tr><td>방향</td><td>아키텍처 → 코드/구현</td><td>코드/구현 → 아키텍처</td></tr>
-<tr><td>목적</td><td>설계 의도 구현 검증</td><td>현 시스템 구조 파악</td></tr>
-<tr><td>적용 시점</td><td>개발 단계</td><td>유지보수·레거시 분석</td></tr>
-<tr><td>주요 기법</td><td>ATAM, CBAM, ADR, 프로토타이핑</td><td>아키텍처 복구, 클러스터링, 지표분석, 관계분석</td></tr>
-<tr><td>결과물</td><td>구현 가이드라인</td><td>As-built 아키텍처 문서</td></tr>
+<li><strong>주요 아키텍처 스타일:</strong><div class="table-scroll"><table>
+<tr><th>스타일</th><th>특징</th><th>적합 시스템</th></tr>
+<tr><td><strong>Layered (계층형)</strong></td><td>상위→하위 단방향 의존</td><td>웹 애플리케이션, ERP</td></tr>
+<tr><td><strong>Pipe-and-Filter</strong></td><td>데이터 변환 필터 직렬 연결</td><td>컴파일러, ETL, 신호처리</td></tr>
+<tr><td><strong>Client-Server</strong></td><td>클라이언트 요청·서버 응답</td><td>웹서비스, DB 시스템</td></tr>
+<tr><td><strong>Event-Driven</strong></td><td>이벤트 생산자·소비자 비동기</td><td>IoT, 금융 거래, EDA</td></tr>
+<tr><td><strong>Microservices</strong></td><td>독립 배포 가능한 소형 서비스</td><td>대규모 웹 플랫폼</td></tr>
+<tr><td><strong>Repository</strong></td><td>공유 데이터 저장소 중심</td><td>IDE, CASE 도구</td></tr>
+<tr><td><strong>Blackboard</strong></td><td>전문가 지식 협업 문제 해결</td><td>AI·음성인식 시스템</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: <strong>아키텍처 드리프트(Drift)</strong>는 시간이 지남에 따라 구현이 설계 아키텍처에서 벗어나는 현상으로, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>역방향 분석으로 드리프트를 감지하고 정방향 분석으로 재정렬하는 것이 핵심</strong></u></span>.</li>
+<li><strong>인사이트</strong>: 아키텍처 스타일은 <strong>시스템 품질 속성(성능·유지보수성·확장성)에 따라 선택</strong>하며, 단일 스타일보다 혼합(Hybrid) 적용이 실제 시스템에서 일반적.</li>
 </ul>
 
 </body>

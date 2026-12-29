@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 3-4. CDC(Change Data Capture)와 이벤트 소싱(Event Sourcing)</title>
+  <title>[하위] 4-1. AA (Application Architect)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,44 +15,20 @@
   </style>
 </head>
 <body>
-<h4><strong>[하위] 3-4. CDC(Change Data Capture)와 이벤트 소싱(Event Sourcing)</strong></h4>
+<h4>[하위] 4-1. AA (Application Architect)</h4>
 <ul>
-<li><strong>정의:</strong> 데이터 변경사항의 추적과 이벤트 기록을 통한 상태 관리 방식 비교</li>
-<li><strong>키워드:</strong> 변경 데이터 캡처, 이벤트 저장소, 변경 로그, 상태 재구성, 트랜잭션 로그, 이벤트 기반 아키텍처</li>
-<li><strong>분류:</strong> 소프트웨어 아키텍처</li>
-<li><strong>CDC와 이벤트 소싱 비교:</strong><div class="table-scroll"><table>
-<tr><th>구분</th><th>CDC (Change Data Capture)</th><th>이벤트 소싱 (Event Sourcing)</th></tr>
-<tr><td><strong>개념</strong></td><td>DB의 데이터 변경사항 추출·전파</td><td>상태 변경 이벤트를 원본으로 저장</td></tr>
-<tr><td><strong>목적</strong></td><td>데이터 변경 감지·동기화</td><td>이벤트 기반 상태 관리·이력 보존</td></tr>
-<tr><td><strong>데이터 원천</strong></td><td>기존 데이터베이스</td><td>이벤트 저장소 (Event Store)</td></tr>
-<tr><td><strong>저장 단위</strong></td><td>INSERT·UPDATE·DELETE 변경 내역</td><td>업무 이벤트 (주문생성·결제완료 등)</td></tr>
-<tr><td><strong>처리 시점</strong></td><td>DB 변경 발생 후 캡처</td><td>업무 처리 시 이벤트 기록</td></tr>
-<tr><td><strong>구현 방식</strong></td><td>트랜잭션 로그·트리거·폴링</td><td>이벤트 기록·재생·프로젝션</td></tr>
-<tr><td><strong>데이터 구조</strong></td><td>변경 전후 데이터·메타데이터</td><td>이벤트 유형·내용·발생시각</td></tr>
-<tr><td><strong>상태 관리</strong></td><td>DB의 현재 상태 중심</td><td>이벤트 누적으로 현재 상태 재구성</td></tr>
-<tr><td><strong>이력 관리</strong></td><td>캡처·보존 범위 내 변경 이력</td><td>이벤트의 장기·불변 이력 관리</td></tr>
-<tr><td><strong>주요 기술</strong></td><td>Debezium, Kafka Connect, Oracle GoldenGate</td><td>EventStoreDB, Axon Framework</td></tr>
-<tr><td><strong>적용 분야</strong></td><td>DB 동기화·ETL·실시간 복제</td><td>금융거래·주문관리·감사 추적</td></tr>
-<tr><td><strong>주요 한계</strong></td><td>업무 의미 파악 어려움·로그 의존성</td><td>이벤트 스키마 진화·재생 복잡성</td></tr>
-<tr><td><strong>핵심</strong></td><td>데이터 변경 전파</td><td>이벤트 기반 상태 재구성</td></tr>
+<li><strong>정의</strong>: 특정 애플리케이션의 내부 구조·컴포넌트·인터페이스·기술 패턴을 설계하고 개발팀의 기술 방향을 이끄는 역할</li>
+<li><strong>키워드</strong>: 컴포넌트 설계, 레이어 아키텍처, 프레임워크 선정, 코드 품질, 설계 패턴 적용</li>
+<li><strong>분류</strong>: 소프트웨어 아키텍처</li>
+<li><strong>AA 주요 산출물</strong>:<div class="table-scroll"><table>
+<tr><th>산출물</th><th>설명</th></tr>
+<tr><td>애플리케이션 아키텍처 문서</td><td>레이어 구조·컴포넌트·인터페이스 명세</td></tr>
+<tr><td>기술 스택 명세</td><td>프레임워크·라이브러리·도구 선정 근거</td></tr>
+<tr><td>코딩 표준·가이드</td><td>팀 내 일관된 개발 규약</td></tr>
+<tr><td>컴포넌트 다이어그램</td><td>모듈 간 의존 관계 시각화</td></tr>
 </table></div>
 </li>
-<li><strong>CDC 주요 구현 방식:</strong><div class="table-scroll"><table>
-<tr><th>구현 방식</th><th>주요 원리</th><th>장점</th><th>한계</th></tr>
-<tr><td><strong>로그 기반</strong></td><td>DB 트랜잭션 로그 분석</td><td>낮은 DB 부하·변경 순서 추적</td><td>DB 로그 접근 필요</td></tr>
-<tr><td><strong>트리거 기반</strong></td><td>변경 시 트리거 실행</td><td>변경 즉시 수집</td><td>DB 쓰기 부하 증가</td></tr>
-<tr><td><strong>폴링 기반</strong></td><td>변경 시각·버전 주기적 조회</td><td>구현 간단</td><td>삭제 감지·변경 누락 가능</td></tr>
-</table></div>
-</li>
-<li><strong>이벤트 소싱 핵심 구성요소:</strong><div class="table-scroll"><table>
-<tr><th>구성요소</th><th>주요 기능</th><th>핵심</th></tr>
-<tr><td><strong>명령 (Command)</strong></td><td>업무 변경 요청·검증</td><td>변경 요청</td></tr>
-<tr><td><strong>이벤트 저장소 (Event Store)</strong></td><td>발생 이벤트 순차·불변 저장</td><td>이력 보존</td></tr>
-<tr><td><strong>재생 (Replay)</strong></td><td>이벤트 재적용으로 상태 복원</td><td>상태 재구성</td></tr>
-<tr><td><strong>투영 (Projection)</strong></td><td>이벤트를 조회용 데이터 모델로 변환</td><td>읽기 모델</td></tr>
-</table></div>
-</li>
-<li><strong>인사이트:</strong> 기존 DB 기반 시스템의 실시간 데이터 연계에는 CDC를, 변경 이력과 상태 재구성이 중요한 업무에는 이벤트 소싱을 적용해야 함. 두 기술을 Outbox 패턴·Kafka와 연계할 경우 이벤트 전달의 정합성과 시스템 확장성을 함께 확보할 수 있음.</li>
+<li><strong>인사이트</strong>: AA는 TA 방향성 안에서 <strong>애플리케이션 레벨의 설계 일관성을 확보</strong>하는 역할로, 코드 리뷰·페어프로그래밍으로 아키텍처 원칙이 실제 코드에 반영되도록 지속 지원.</li>
 </ul>
 
 </body>

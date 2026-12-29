@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>1. 소프트웨어 설계 원리</title>
+  <title>[하위] 2-2. 결합도 (Coupling)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,22 +15,22 @@
   </style>
 </head>
 <body>
-<h4>1. 소프트웨어 설계 원리</h4>
+<h4>[하위] 2-2. 결합도 (Coupling)</h4>
 <ul>
-<li><strong>정의</strong>: 고품질 소프트웨어를 체계적으로 설계하기 위해 따라야 할 기본 원칙들의 집합</li>
-<li><strong>키워드</strong>: 추상화, 모듈화, 정보은닉, 관심사 분리, 단계적 분해, 결합도·응집도</li>
+<li><strong>정의</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>모듈 간 상호 의존</strong></u></span>하는 정도를 나타내는 척도로, 낮을수록 모듈 독립성이 높음</li>
+<li><strong>키워드</strong>: 6단계, 내용 결합도, 자료 결합도, 낮을수록 좋음</li>
 <li><strong>분류</strong>: 설계 원리/패턴</li>
-<li><strong>핵심 설계 원리</strong>:<div class="table-scroll"><table>
-<tr><th>원리</th><th>설명</th></tr>
-<tr><td><strong>추상화 (Abstraction)</strong></td><td>복잡성을 감추고 핵심만 표현 (기능·데이터·제어 추상화)</td></tr>
-<tr><td><strong>모듈화 (Modularity)</strong></td><td>시스템을 독립적 모듈로 분할</td></tr>
-<tr><td><strong>정보은닉 (Information Hiding)</strong></td><td>모듈 내부 구현 비공개</td></tr>
-<tr><td><strong>관심사 분리 (SoC)</strong></td><td>서로 다른 기능은 다른 모듈로 분리</td></tr>
-<tr><td><strong>단계적 분해 (Stepwise Refinement)</strong></td><td>추상화 수준을 점차 낮춰 구체화</td></tr>
-<tr><td><strong>계층화 (Layering)</strong></td><td>상위 계층은 하위 계층에만 의존</td></tr>
+<li><strong>결합도 6단계 (낮음 → 높음)</strong>:   <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;자료구조제어는외부공통내용이다&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>수준</th><th>유형</th><th>설명</th></tr>
+<tr><td>최저</td><td>자료 (Data)</td><td>단순 값(파라미터)만 전달 (최이상적)</td></tr>
+<tr><td>↑</td><td>스탬프 (Stamp)</td><td>자료 구조(레코드) 전달</td></tr>
+<tr><td>↑</td><td>제어 (Control)</td><td>제어 플래그 전달로 동작 제어</td></tr>
+<tr><td>↑</td><td>외부 (External)</td><td>외부 환경·포맷에 의존</td></tr>
+<tr><td>↑</td><td>공통 (Common)</td><td>전역 변수 공유</td></tr>
+<tr><td>최고</td><td>내용 (Content)</td><td>다른 모듈 내부 직접 참조·수정</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 설계 원리는 <strong>결합도를 낮추고 응집도를 높이는</strong> 공통 목표를 지향하며, SOLID 원칙과 디자인 패턴의 이론적 기반으로 서술하면 고득점 답안.</li>
+<li><strong>인사이트</strong>: <strong>자료 결합도(가장 낮음) ↔︎ 내용 결합도(가장 높음)</strong>의 양 극단을 기준점으로 기억하며, 결합도는 <strong>테스트·유지보수 난이도와 비례 관계</strong>임을 강조.</li>
 </ul>
 
 </body>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 3-3. CQRS 패턴</title>
+  <title>4. TA (Technical Architect)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,38 +15,27 @@
   </style>
 </head>
 <body>
-<h4>[하위] 3-3. CQRS 패턴</h4>
+<h4>4. TA (Technical Architect)</h4>
 <ul>
-<li><strong>정의: </strong><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>데이터 변경(Command)과 데이터 조회(Query) 책임을 분리</strong></u></span>하여 각각 독립적인 모델과 저장소를 사용하는 디자인 패턴</li>
-<li><strong>키워드: </strong>책임 분리, 성능 최적화, Command Model, Write DB + Read DB, Query Model, CDC</li>
-<li><strong>분류:</strong> 소프트웨어 아키텍처</li>
-<li><strong>CQRS 패턴 기술요소</strong><div class="table-scroll"><table>
-<tr><th>구분</th><th>기술요소</th><th>설명</th><th>핵심</th></tr>
-<tr><td><strong>Command</strong></td><td>Command Model</td><td>데이터를 등록·수정·삭제하는 변경작업</td><td>데이터 변경작업</td></tr>
-<tr><td></td><td>Write DB</td><td>DB에서 데이터변경(insert·update·delete)</td><td>쓰기 전용DB</td></tr>
-<tr><td></td><td>DDD</td><td>복잡한 쓰기모델의 비즈니스로직 </td><td>도메인 설계</td></tr>
-<tr><td></td><td>Event Sourcing</td><td>상태변경 이벤트를 순차적으로 저장</td><td>이벤트 저장</td></tr>
-<tr><td><strong>Query</strong></td><td>Query Model</td><td>데이터를 조회하는 읽기작업</td><td>데이터 조회작업</td></tr>
-<tr><td></td><td>Read DB</td><td>DB에서 데이터를 가져오는 select</td><td>읽기 전용DB</td></tr>
-<tr><td></td><td>Redis</td><td>인메모리 캐시로 응답속도 극대화</td><td>캐시 가속</td></tr>
-<tr><td></td><td>Elasticsearch</td><td>복잡한 조건검색 쿼리를 고속처리</td><td>검색엔진 활용</td></tr>
-<tr><td><strong>데이터 동기화</strong></td><td>Event Bus</td><td>데이터변경 이벤트를 비동기 전달</td><td>비동기 이벤트전달</td></tr>
-<tr><td></td><td>Kafka, RabbitMQ</td><td>Write DB 변경사항을 Read DB로 전달</td><td>메시지큐 동기화</td></tr>
-<tr><td></td><td>CDC</td><td>두 저장소간 데이터 균형을 맞추는 변경감지</td><td>변경데이터 캡처</td></tr>
+<li><strong>정의</strong>: 소프트웨어 시스템의 기술 전략·아키텍처 결정·기술 표준을 총괄하는 기술 리더십 역할</li>
+<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>아키텍처 결정(ADR)</strong></u></span>, 기술 로드맵, 비기능 요구사항, 기술 표준, AA(Application Architect), EA(Enterprise Architect)</li>
+<li><strong>분류</strong>: 소프트웨어 아키텍처</li>
+<li><strong>아키텍트 역할 비교</strong>:<div class="table-scroll"><table>
+<tr><th>역할</th><th>범위</th><th>주요 책임</th></tr>
+<tr><td><strong>EA (Enterprise Architect)</strong></td><td>기업 전체</td><td>IT 전략·비즈니스 정렬, 기업 아키텍처</td></tr>
+<tr><td><strong>TA (Technical Architect)</strong></td><td>시스템·솔루션</td><td>기술 스택 선정, 아키텍처 설계, 기술 표준</td></tr>
+<tr><td><strong>AA (Application Architect)</strong></td><td>애플리케이션</td><td>애플리케이션 구조·컴포넌트 설계</td></tr>
+<tr><td><strong>DA (Data Architect)</strong></td><td>데이터</td><td>데이터 모델·흐름·거버넌스</td></tr>
+<tr><td><strong>SA (Security Architect)</strong></td><td>보안</td><td>보안 아키텍처·정책</td></tr>
 </table></div>
 </li>
-<li><strong>CRUD와 CQRS의 비교</strong><div class="table-scroll"><table>
-<tr><th>비교 항목</th><th>CRUD</th><th>CQRS</th></tr>
-<tr><td><strong>모델</strong></td><td>단일 모델</td><td>읽기 모델 / 쓰기 모델</td></tr>
-<tr><td><strong>데이터베이스</strong></td><td>단일 DB</td><td>Write DB + Read DB</td></tr>
-<tr><td><strong>성능</strong></td><td>읽기/쓰기 경쟁</td><td>변경/조회 각각 최적화</td></tr>
-<tr><td><strong>확장성</strong></td><td>제한적</td><td>독립적 Scale-out</td></tr>
-<tr><td><strong>데이터 일관성</strong></td><td>Strong Consistency</td><td>Eventual Consistency</td></tr>
-<tr><td><strong>적용 환경</strong></td><td>일반 업무 시스템</td><td>MSA, EDA, 대용량 서비스</td></tr>
-</table></div>
+<li><strong>TA의 핵심 역할</strong>:<ul>
+<li>아키텍처 결정 기록(ADR, Architecture Decision Record) 작성·관리</li>
+<li>비기능 요구사항 기반 기술 트레이드오프 결정</li>
+<li>개발팀 기술 표준 가이드라인 수립</li>
+</ul>
 </li>
-<li><strong>인사이트: </strong>MSA, EDA, Event Sourcing 기반 시스템에서 <strong>대규모 트래픽 처리와 데이터 정합성 확보</strong>를 위한
-핵심 설계 기법으로 활용</li>
+<li><strong>인사이트</strong>: TA는 <strong>기술 깊이(Depth)와 비즈니스 이해(Breadth)를 모두 갖춘 T자형 역할</strong>로, ADR을 통해 “왜 이 결정을 했는가”를 기록하여 조직 기술 지식이 특정 개인에 종속되지 않도록 관리.</li>
 </ul>
 
 </body>

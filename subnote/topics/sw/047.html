@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 5-1. 사용성 평가 (Usability Evaluation)</title>
+  <title>1. 소프트웨어 설계 원리</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,24 +15,22 @@
   </style>
 </head>
 <body>
-<h4>[하위] 5-1. 사용성 평가 (Usability Evaluation)</h4>
+<h4>1. 소프트웨어 설계 원리</h4>
 <ul>
-<li><strong>정의</strong>: 특정 사용자가 특정 맥락에서 목표를 효과적·효율적·만족스럽게 달성할 수 있는 정도를 측정·평가하는 활동</li>
-<li><strong>키워드</strong>: 닐슨 10대 원칙, 사용성 테스트, 휴리스틱 평가, 전문가 리뷰, 사용자 테스트</li>
-<li><strong>분류</strong>: 요구공학</li>
-<li><strong>사용성 평가 방법 비교</strong>:<div class="table-scroll"><table>
-<tr><th>방법</th><th>설명</th><th>참여자</th></tr>
-<tr><td>휴리스틱 평가 (Heuristic Evaluation)</td><td>닐슨 10대 원칙 기반 전문가 점검</td><td>전문가 3~5인</td></tr>
-<tr><td>사용성 테스트 (Usability Test)</td><td>실제 사용자가 태스크 수행 관찰</td><td>실사용자</td></tr>
-<tr><td>인지적 워크스루 (Cognitive Walkthrough)</td><td>학습 용이성 중심 시나리오 평가</td><td>전문가</td></tr>
-<tr><td>설문/인터뷰</td><td>주관적 만족도 측정</td><td>사용자</td></tr>
+<li><strong>정의</strong>: 고품질 소프트웨어를 체계적으로 설계하기 위해 따라야 할 기본 원칙들의 집합</li>
+<li><strong>키워드</strong>: 추상화, 모듈화, 정보은닉, 관심사 분리, 단계적 분해, 결합도·응집도</li>
+<li><strong>분류</strong>: 설계 원리/패턴</li>
+<li><strong>핵심 설계 원리</strong>:<div class="table-scroll"><table>
+<tr><th>원리</th><th>설명</th></tr>
+<tr><td><strong>추상화 (Abstraction)</strong></td><td>복잡성을 감추고 핵심만 표현 (기능·데이터·제어 추상화)</td></tr>
+<tr><td><strong>모듈화 (Modularity)</strong></td><td>시스템을 독립적 모듈로 분할</td></tr>
+<tr><td><strong>정보은닉 (Information Hiding)</strong></td><td>모듈 내부 구현 비공개</td></tr>
+<tr><td><strong>관심사 분리 (SoC)</strong></td><td>서로 다른 기능은 다른 모듈로 분리</td></tr>
+<tr><td><strong>단계적 분해 (Stepwise Refinement)</strong></td><td>추상화 수준을 점차 낮춰 구체화</td></tr>
+<tr><td><strong>계층화 (Layering)</strong></td><td>상위 계층은 하위 계층에만 의존</td></tr>
 </table></div>
 </li>
-<li><strong>닐슨의 10대 사용성 원칙 (핵심)</strong>:<ul>
-<li>시스템 상태 가시성 / 현실 세계 매칭 / 사용자 통제·자유 / 일관성·표준 / 오류 방지 / 인식 vs 기억 / 유연성·효율성 / 미학적·최소 디자인 / 오류 인식·진단·복구 지원 / 도움말·문서화</li>
-</ul>
-</li>
-<li><strong>인사이트</strong>: 전문가 5인의 휴리스틱 평가로 <strong>전체 사용성 문제의 약 75%를 발견</strong>할 수 있어 비용 대비 효과가 높으며, 사용자 테스트와 병행 시 보완 효과 극대화.</li>
+<li><strong>인사이트</strong>: 설계 원리는 <strong>결합도를 낮추고 응집도를 높이는</strong> 공통 목표를 지향하며, SOLID 원칙과 디자인 패턴의 이론적 기반으로 서술하면 고득점 답안.</li>
 </ul>
 
 </body>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>12. 카오스 테스트 (Chaos Test)</title>
+  <title>15. 사용성 테스트(UT, Usability Testing)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,44 +15,45 @@
   </style>
 </head>
 <body>
-<h4>12. 카오스 테스트 (Chaos Test)</h4>
+<h4>15. 사용성 테스트(UT, Usability Testing)</h4>
 <ul>
-<li><strong>정의</strong>: 시스템에 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>의도적 장애를 주입</strong></u></span>해 복원력과 장애 대응 능력을 검증하는 기법</li>
-<li><strong>키워드</strong>: 카오스 엔지니어링, 장애 주입, 복원력, 정상 상태, 가설 검증, 장애 반경, 자동 복구</li>
-<li><strong>분류</strong>: 테스트</li>
-<li><strong>카오스 테스트 주요 유형:</strong><div class="table-scroll"><table>
-<tr><th>구분</th><th>테스트 유형</th><th>주요 내용</th><th>핵심</th></tr>
-<tr><td><strong>인프라</strong></td><td>서버·노드 장애</td><td>VM·컨테이너·노드 강제 종료</td><td>장애 전환</td></tr>
-<tr><td></td><td>자원 고갈</td><td>CPU·메모리·디스크 부하 증가</td><td>자원 대응</td></tr>
-<tr><td><strong>네트워크</strong></td><td>지연 (Latency)</td><td>네트워크 응답 지연 발생</td><td>지연 내성</td></tr>
-<tr><td></td><td>패킷 손실 (Packet Loss)</td><td>패킷 유실·연결 단절</td><td>통신 복원력</td></tr>
-<tr><td><strong>애플리케이션</strong></td><td>서비스 장애</td><td>API 오류·프로세스 중단</td><td>서비스 복구</td></tr>
-<tr><td></td><td>의존성 장애</td><td>DB·외부 API 응답 실패</td><td>장애 전파 차단</td></tr>
-<tr><td><strong>데이터</strong></td><td>DB 장애</td><td>DB 연결 실패·복제 지연</td><td>데이터 가용성</td></tr>
-<tr><td><strong>클라우드</strong></td><td>가용영역 장애</td><td>AZ·리전 장애 시뮬레이션</td><td>DR 검증</td></tr>
+<li><strong>정의: </strong>사용자가 제품을 직접 사용해 보면서 직관성, 학습 용이성, 효율성 등을 측정하고, 사용 과정의 문제점을 파악하여 UX 품질을 개선하는 테스트 기법</li>
+<li><strong>키워드: </strong>UI/UX, 페이퍼 목업, 카드 소팅, 생각소리내기(Thinking Aloud), 스크린 목업</li>
+<li><strong>분류: </strong>테스트</li>
+<li><strong>프로세스:</strong><div class="table-scroll"><table>
+<tr><th><strong>단계</strong></th><th><strong>주요 활동 내용</strong></th><th><strong>산출물</strong></th></tr>
+<tr><td><strong>Planning</strong></td><td>평가 목적 분석, 사용자 집단 정의, 태스크 분석</td><td>사용성 테스트 계획서</td></tr>
+<tr><td><strong>Design</strong></td><td>테스트 디자인, 참가자 선정, 과업 선정, 질문지 작성</td><td>사용성 테스트 설계서</td></tr>
+<tr><td><strong>Execution</strong></td><td>진행 스크립트 작성, 사전 테스트, 본 테스트 진행</td><td>질적/양적 Raw data</td></tr>
+<tr><td><strong>Report</strong></td><td>결과 분석(3P 분석 등), 보고서 작성, 개선 우선순위 선정</td><td>사용성 테스트 결과 보고서</td></tr>
 </table></div>
 </li>
-<li><strong>카오스 테스트 수행 절차:</strong><div class="table-scroll"><table>
-<tr><th>단계</th><th>수행 절차</th><th>주요 활동</th><th>핵심</th></tr>
-<tr><td>1. 정상 상태 정의</td><td>Steady State</td><td>서비스 SLI·SLO·기준 지표 설정</td><td>정상 기준</td></tr>
-<tr><td>2. 가설 수립</td><td>Hypothesis</td><td>장애 발생 시 예상 시스템 동작 정의</td><td>검증 가설</td></tr>
-<tr><td>3. 실험 설계</td><td>Experiment Design</td><td>장애 유형·범위·중단 조건 설정</td><td>실험 통제</td></tr>
-<tr><td>4. 장애 주입</td><td>Fault Injection</td><td>대상 시스템에 의도적 장애 발생</td><td>장애 실험</td></tr>
-<tr><td>5. 결과 관측</td><td>Observation</td><td>지연·오류·복구시간 측정</td><td>영향 분석</td></tr>
-<tr><td>6. 복구·검증</td><td>Recovery</td><td>장애 제거·서비스 정상화 확인</td><td>복구 검증</td></tr>
-<tr><td>7. 개선</td><td>Improvement</td><td>취약점 보완·실험 자동화</td><td>복원력 강화</td></tr>
+<li><strong>유형:</strong><div class="table-scroll"><table>
+<tr><th><strong>구분</strong></th><th><strong>시기</strong></th><th><strong>목적</strong></th><th><strong>방법</strong></th></tr>
+<tr><td><strong>탐색 테스트</strong></td><td>초반</td><td>디자인 컨셉 유효성 평가</td><td>페이퍼 목업, 화면 디자인</td></tr>
+<tr><td><strong>평가 테스트</strong></td><td>초중반</td><td>컨셉의 효율성 평가</td><td>정량적 자료, 과업 수행</td></tr>
+<tr><td><strong>확인 테스트</strong></td><td>후반부</td><td>사용성 보증, 표준 부합여부</td><td>실행척도(속도, 정확도), 선호도</td></tr>
+<tr><td><strong>비교 테스트</strong></td><td>초,중,후반</td><td>대안 평가</td><td>인터페이스 스타일, 요소 평가</td></tr>
 </table></div>
 </li>
-<li><strong>카오스 엔지니어링 5대 원칙:</strong><div class="table-scroll"><table>
-<tr><th>원칙</th><th>주요 내용</th><th>핵심</th></tr>
-<tr><td>정상 상태 가설 수립</td><td>서비스 지표를 기준으로 정상 동작 정의</td><td>가설 기반 검증</td></tr>
-<tr><td>실제 장애 상황 반영</td><td>운영환경에서 발생 가능한 장애 모사</td><td>현실성 확보</td></tr>
-<tr><td>운영환경 실험</td><td>실제 운영 조건에서 복원력 검증</td><td>실효성 확보</td></tr>
-<tr><td>실험 지속 자동화</td><td>반복 실험 및 CI/CD 연계</td><td>지속적 검증</td></tr>
-<tr><td>장애 영향 최소화</td><td>장애 반경·실험 시간·대상 제한</td><td>안전성 확보</td></tr>
+<li><strong>방법: </strong><div class="table-scroll"><table>
+<tr><th>방법</th><th>설명</th><th>핵심</th></tr>
+<tr><td><strong>카드 소팅 (Card Sorting)</strong></td><td>사용자가 메뉴·콘텐츠를 직접 분류</td><td>정보 구조 설계</td></tr>
+<tr><td><strong>페이퍼 목업 (Paper Mock-up)</strong></td><td>종이 프로토타입으로 초기 구조 검증</td><td>저비용 초기 검증</td></tr>
+<tr><td><strong>스크린 목업 (Screen Mock-up)</strong></td><td>실제 화면 유사 프로토타입으로 테스트</td><td>네비게이션 오류 측정</td></tr>
+<tr><td><strong>사고 발화법 (Think Aloud)</strong></td><td>사용 중 생각을 소리 내어 말하게 유도</td><td>내면 행동 파악</td></tr>
+<tr><td><strong>휴리스틱 평가 (Heuristic Evaluation)</strong></td><td>전문가가 10대 원칙 기준으로 평가</td><td>전문가 원칙 검토</td></tr>
+<tr><td><strong>인지적 워크스루 
+(Cognitive Walkthrough)</strong></td><td>전문가가 사용자 관점으로 태스크 수행</td><td>학습 용이성 평가</td></tr>
+<tr><td><strong>아이 트래킹 (Eye Tracking)</strong></td><td>시선 추적으로 주목 영역·패턴 분석</td><td>시선 흐름 분석</td></tr>
+<tr><td><strong>A/B 테스트</strong></td><td>두 버전 비교로 사용성 우위 측정</td><td>버전 비교 검증</td></tr>
+<tr><td><strong>원격 사용성 테스트</strong></td><td>원격 환경에서 실제 사용자 행동 관찰</td><td>비대면 실사용 관찰</td></tr>
+<tr><td><strong>설문·인터뷰</strong></td><td>사용 후 만족도·불편 사항 수집</td><td>정성적 피드백</td></tr>
+<tr><td><strong>태스크 기반 테스트</strong></td><td>특정 과업 수행 후 완료율·시간 측정</td><td>태스크 완료율 측정</td></tr>
+<tr><td><strong>5초 테스트</strong></td><td>화면 5초 노출 후 첫인상·목적 확인</td><td>직관적 인지 측정</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 카오스 테스트는 <strong>“장애는 반드시 발생한다”는 전제 하에 사전 훈련</strong>으로 복원력을 높이는 SRE 실천이며, MSA·클라우드 환경에서 단일 장애 지점(SPOF) 발견에 효과적.</li>
+<li><strong>인사이트:</strong> <strong>사용자 경험(UX) 중심의 품질 보증 전략</strong>이 필수적이며, 개발 후반부의 수정 비용을 줄이기 위해 초기에 <strong>카드 소팅 및 페이퍼 목업</strong>을 적극 활용하는 <strong>Shift-Left 테스팅</strong> 구현이 핵심 경쟁력</li>
 </ul>
 
 </body>

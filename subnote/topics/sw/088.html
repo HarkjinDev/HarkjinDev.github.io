@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>5. 통합테스트 (Integration Test)</title>
+  <title>6. 테스트 커버리지 (Test Coverage)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,20 +15,22 @@
   </style>
 </head>
 <body>
-<h4>5. 통합테스트 (Integration Test)</h4>
+<h4>6. 테스트 커버리지 (Test Coverage)</h4>
 <ul>
-<li><strong>정의</strong>: 소프트웨어 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>각 모듈간의 인터페이스 관련 오류 및 결함</strong></u></span>을 찾아내기 위한 테스트 방법</li>
-<li><strong>키워드</strong>: 빅뱅 통합, 상향식(Bottom-up), 하향식(Top-down), 샌드위치, 스텁·드라이버</li>
+<li><strong>정의</strong>: 테스트가 소프트웨어의 얼마나 많은 부분을 실행하였는지를 나타내는 정량적 척도</li>
+<li><strong>키워드</strong>: 구문·결정·조건·경로 커버리지, MC/DC, 커버리지 측정 도구, 품질 지표</li>
 <li><strong>분류</strong>: 테스트</li>
-<li><strong>통합테스트 전략 비교</strong>:<div class="table-scroll"><table>
-<tr><th><strong>전략</strong></th><th><strong>방향</strong></th><th><strong>장점</strong></th><th><strong>단점</strong></th></tr>
-<tr><td><strong>빅뱅(비점진적)</strong></td><td>전체 동시 통합</td><td>단순</td><td>오류 원인 파악 어려움</td></tr>
-<tr><td><strong>하향식 (Top-down)</strong></td><td>상위→하위 모듈</td><td>조기 아키텍처 검증</td><td>스텁(Stub) 필요</td></tr>
-<tr><td><strong>상향식 (Bottom-up)</strong></td><td>하위→상위 모듈</td><td>핵심 모듈 조기 검증</td><td>드라이버(Driver) 필요</td></tr>
-<tr><td><strong>샌드위치</strong></td><td>상·하향식 혼합</td><td>병행 작업 가능</td><td>스텁·드라이버 모두 필요</td></tr>
+<li><strong>커버리지 강도 (낮음 → 높음)</strong>:  <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;구결조/결조/변조결/경&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>강도</th><th>유형</th><th>설명</th><th>충족 조건</th></tr>
+<tr><td>낮음</td><td><strong>구문 커버리지 (Statement)</strong></td><td>모든 문장 실행</td><td>모든 라인 1회 이상 실행</td></tr>
+<tr><td>↓</td><td><strong>결정 커버리지 (Decision/Branch)</strong></td><td>모든 분기 T/F</td><td>각 분기 결과 모두 실행</td></tr>
+<tr><td>↓</td><td><strong>조건 커버리지 (Condition)</strong></td><td>개별 조건 T/F</td><td>각 조건 독립적 T/F</td></tr>
+<tr><td>↓</td><td><strong>결정/조건 커버리지</strong></td><td>결정+조건 동시</td><td>결정·조건 모두 충족</td></tr>
+<tr><td>↓</td><td><strong>변경 조건/결정 (MC/DC)</strong></td><td>각 조건이 독립적 결정 영향</td><td>항공·의료 소프트웨어 표준</td></tr>
+<tr><td>높음</td><td><strong>경로 커버리지 (Path)</strong></td><td>모든 경로 실행</td><td>실현 불가능한 경우 많음</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 현대 CI/CD 환경에서는 <strong>지속적 통합 테스트(자동화)</strong>가 표준으로, 개별 커밋마다 통합 테스트를 실행하여 인터페이스 오류를 조기 발견.</li>
+<li><strong>인사이트</strong>: <strong>MC/DC(Modified Condition/Decision Coverage)</strong>는 DO-178B(항공)·IEC 61508(기능안전) 등 고신뢰성 시스템의 인증 기준으로, 일반 커버리지보다 높은 결함 발견력.</li>
 </ul>
 
 </body>

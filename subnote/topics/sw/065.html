@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 1-2. 소프트웨어 아키텍처 드라이버</title>
+  <title>[하위] 1-5. ATAM (Architecture Trade-off Analysis Method)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,24 +15,37 @@
   </style>
 </head>
 <body>
-<h4>[하위] 1-2. 소프트웨어 아키텍처 드라이버</h4>
+<h4>[하위] 1-5. ATAM (Architecture Trade-off Analysis Method)</h4>
 <ul>
-<li><strong>정의</strong>: 최적의 아키텍처 구조를 도출하기 위해 반드시 고려해야 하는 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>비즈니스·기술적 요구사항 및 제약조건의 핵심 기준</strong></u></span></li>
-<li><strong>키워드</strong>: 품질 속성 시나리오(QAS), ASR(Architecturally Significant Requirement), 트레이드오프, 아키텍처 전술(Tactic)</li>
+<li><strong>정의</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>품질 속성 시나리오를 기반</strong></u></span>으로 아키텍처 결정이 여러 품질 속성에 미치는 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>트레이드오프를 분석</strong></u></span>하는 아키텍처 평가 방법</li>
+<li><strong>키워드</strong>: 트레이드오프 포인트, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>민감점(Sensitivity Point), Phase0~3</strong></u></span>, 유틸리티 트리, 위험 결정(Risk), 비위험 결정, 품질 속성 유틸리티 트리</li>
 <li><strong>분류</strong>: 소프트웨어 아키텍처</li>
-<li><strong>아키텍처 드라이버 유형</strong>:<div class="table-scroll"><table>
-<tr><th>유형</th><th>설명</th><th>예시</th></tr>
-<tr><td>기능 요구사항</td><td>시스템이 수행할 기능</td><td>결제 처리, 사용자 인증</td></tr>
-<tr><td>품질 속성 (QA)</td><td>시스템 비기능 품질</td><td>응답시간, 가용성 99.9%</td></tr>
-<tr><td>제약사항</td><td>기술·법규·조직 제한</td><td>Java 사용 강제, 예산 한도</td></tr>
-<tr><td>비즈니스 목표</td><td>조직의 전략·목표</td><td>6개월 내 출시, 비용 절감</td></tr>
+<li><strong>ATATM 프로세스 단계: </strong><span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;협기상후&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>과정</th><th>참여자</th><th>설명</th></tr>
+<tr><td><strong>Phase 0 (</strong><u><strong>협</strong></u><strong>력과 준비)</strong></td><td>평가팀 리더·프로젝트 주요 결정권자</td><td>킥오프·평가 가이드라인·역할 공유</td></tr>
+<tr><td><strong>Phase 1 (</strong><u><strong>기</strong></u><strong>본 평가)</strong></td><td>평가팀·프로젝트 결정권자</td><td>Top-Down 아키텍처 소개·분석</td></tr>
+<tr><td><strong>Phase 2 (</strong><u><strong>상</strong></u><strong>세 평가)</strong></td><td>평가팀·결정권자·이해관계자</td><td>Bottom-Up 분석·결과 검증</td></tr>
+<tr><td><strong>Phase 3 (</strong><u><strong>후</strong></u><strong>속조치)</strong></td><td>평가팀·평가 의뢰인</td><td>최종 보고서·Postmortem 피드백</td></tr>
 </table></div>
 </li>
-<li><strong>품질 속성 시나리오 구성</strong>:<ul>
-<li>자극원(Source) → 자극(Stimulus) → 환경(Environment) → 산출물(Artifact) → 응답(Response) → 응답 측정(Response Measure)</li>
+<li><strong>ATAM 평가 단계</strong>:<div class="table-scroll"><table>
+<tr><th><strong>단계</strong></th><th><strong>세부단계</strong></th><th><strong>활동</strong></th></tr>
+<tr><td><strong>소개</strong></td><td><strong>1. ATAM 소개</strong></td><td>방법·평가팀·목적 설명</td></tr>
+<tr><td></td><td><strong>2. 비즈니스 드라이버 제시</strong></td><td>기능·제약·품질 목표 설명</td></tr>
+<tr><td></td><td><strong>3. 아키텍처 제시</strong></td><td>아키텍처 설명</td></tr>
+<tr><td><strong>조사/분석</strong></td><td><strong>4. 아키텍처 접근법 식별</strong></td><td>사용된 아키텍처 패턴·전술 분석</td></tr>
+<tr><td></td><td><strong>5. 유틸리티 트리 생성</strong></td><td>품질 속성 시나리오 우선순위화</td></tr>
+<tr><td></td><td><strong>6. 아키텍처 접근법 분석</strong></td><td>민감점·트레이드오프 식별</td></tr>
+<tr><td><strong>테스트</strong></td><td><strong>7. 브레인스토밍·우선순위 결정</strong></td><td>시나리오 확장</td></tr>
+<tr><td></td><td><strong>8. 아키텍처 접근법 재분석</strong></td><td>추가 시나리오 반영</td></tr>
+<tr><td><strong>보고</strong></td><td><strong>9. 결과 발표</strong></td><td>위험·비위험·민감점·트레이드오프 보고</td></tr>
+</table></div>
+</li>
+<li><strong>ATAM 산출물</strong>:<ul>
+<li>위험 결정 (Risk) / 비위험 결정 (Non-risk) / 민감점 (Sensitivity Point) / 트레이드오프 포인트</li>
 </ul>
 </li>
-<li><strong>인사이트</strong>: 아키텍처 드라이버 중 <strong>ASR(아키텍처적으로 중요한 요구사항)</strong>을 식별하는 것이 아키텍처 설계의 출발점이며, ATAM에서 드라이버 기반 트레이드오프 분석이 수행됨</li>
+<li><strong>인사이트</strong>: ATAM에서 <strong>민감점은 단일 품질 속성에 영향</strong>, <strong>트레이드오프 포인트는 복수 품질 속성에 동시 영향</strong>을 미치는 아키텍처 결정으로, 이 두 개념의 차이가 핵심 출제 포인트.</li>
 </ul>
 
 </body>

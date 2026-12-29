@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 18-1. PoC(Proof of Concept)</title>
+  <title>21. 적대적 테스트(Adversarial Testing)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,22 +15,21 @@
   </style>
 </head>
 <body>
-<h4>[하위] 18-1. PoC(Proof of Concept)</h4>
+<h4>21. 적대적 테스트(Adversarial Testing)</h4>
 <ul>
-<li><strong>정의: </strong>제품, 기술, 정보 시스템 등이 조직의 특수 문제 해결을 실현할 수 있다는 점을 증명하기 위해 신기술이나 신제품을 사전에 검증하는 과정</li>
-<li><strong>키워드:</strong> <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>신기술 검증, 도입 타당성, 위험 완화, 프로토타이핑</strong></u></span>, 기술적 확신</li>
-<li><strong>분류: </strong>테스트</li>
-<li><strong>주요 특징:</strong><div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>설명</strong></th></tr>
-<tr><td>목적</td><td>신기술/신제품 사전검증, 도입 위험 완화 및 사용자 반응 확인</td></tr>
-<tr><td>효과</td><td>인프라 구조의 사고 방지 및 프로토타이핑을 통한 도입 위험 완화</td></tr>
-<tr><td>대상</td><td>단일제품 및 솔루션 평가</td></tr>
-<tr><td>범위</td><td>출시되지 않은 신제품 단일 제품 및 솔루션, 단일업체 참여</td></tr>
-<tr><td>산출물</td><td>솔루션 및 제품설명서, 분석서, PoC계획서, 결과서, 타당성 분석서</td></tr>
+<li><strong>정의</strong>: 시스템에 의도적으로 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>악의적인 공격</strong></u></span>을 시뮬레이션하여, 예상치 못한 오류나 취약점을 분석하는 테스팅 기법</li>
+<li><strong>키워드</strong>: 보안취약점 발견, 중독공격, 회피공격, 탐색적 공격, 교란, 적대적 예시, 추출공격, 전도공격</li>
+<li><strong>분류</strong>: 테스트</li>
+<li><strong>핵심 기법:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>핵심 기술</th><th>설명</th></tr>
+<tr><td><strong>중독공격 (Poisoning)</strong></td><td><strong>서비스 거부</strong></td><td>잘못된 레이블 데이터 대량 주입</td></tr>
+<tr><td></td><td><strong>백 도어 삽입</strong></td><td>트리거 감지 시 공격자 의도대로 동작</td></tr>
+<tr><td><strong>회피공격 (Evasion)</strong></td><td><strong>교란 (Perturbation)</strong></td><td>육안 불가 미세 노이즈로 예측 변경</td></tr>
+<tr><td></td><td><strong>적대적 예시 (Adversarial Example)</strong></td><td>교란 추가 입력으로 모델 오인식 유발</td></tr>
+<tr><td><strong>탐색적공격 (Exploratory)</strong></td><td><strong>모델 추출공격 (Model Extraction)</strong></td><td>쿼리 결과 분석으로 모델 복제</td></tr>
+<tr><td></td><td><strong>모델 전도 공격 (Model Inversion)</strong></td><td>출력값 분석으로 학습 데이터 역추출</td></tr>
 </table></div>
 </li>
-<li><strong>진행 절차: </strong>일정계획 수립 → PoC요청 및 수행 → 결과 분석 및 평가 → 도입 및 생산 의사결정</li>
-<li><strong>인사이트:</strong> PoC는 <strong>신기술 도입에 따른 불확실성을 제거하고 의사결정의 객관적 근거를 확보하는 핵심 단계</strong>로, 단순 기능 확인을 넘어 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>정량적 지표 기반의 타당성 분석을 통해 프로젝트 실패 리스크를 최소화</strong></u></span>함.</li>
 </ul>
 
 </body>

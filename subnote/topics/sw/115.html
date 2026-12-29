@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 1-1. 기준선 (Baseline)</title>
+  <title>[하위] 2-3. 데이터옵스 (DataOps)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,22 +15,27 @@
   </style>
 </head>
 <body>
-<h4>[하위] 1-1. 기준선 (Baseline)</h4>
+<h4>[하위] 2-3. 데이터옵스 (DataOps)</h4>
 <ul>
-<li><strong>정의</strong>: 공식적으로 검토·승인된 소프트웨어 산출물의 집합으로, 이후 변경은 공식 변경 통제 절차를 통해서만 가능한 기준점</li>
-<li><strong>키워드</strong>: 형상 감사, 변경 통제 위원회(CCB), 동결(Freeze), 기능 기준선·할당 기준선·제품 기준선</li>
+<li><strong>정의</strong>: DevOps 원칙을 데이터 파이프라인에 적용하여 데이터 분석·엔지니어링의 품질·속도·협업을 향상시키는 방법론</li>
+<li><strong>키워드</strong>: 데이터 파이프라인, 데이터 품질, 자동화, 애자일 데이터, 오케스트레이션, Airflow</li>
 <li><strong>분류</strong>: 형상관리/배포</li>
-<li><strong>유형:    </strong><span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;기분설/시제운&gt;</strong></span><div class="table-scroll"><table>
-<tr><th><strong>단계</strong></th><th><strong>기준선</strong></th><th><strong>산출물</strong></th></tr>
-<tr><td><strong>계획</strong></td><td>기능적 기준선 (Functional Baseline)</td><td>개발 계획서, WBS</td></tr>
-<tr><td><strong>요구사항</strong></td><td>분배 기준선 (Allocated Baseline)</td><td>요구사항정의서</td></tr>
-<tr><td><strong>설계</strong></td><td>설계 기준선 (Design Baseline)</td><td>상세 설계서</td></tr>
-<tr><td><strong>구현</strong></td><td>시험 기준선 (Test Baseline)</td><td>시험 결과서</td></tr>
-<tr><td><strong>통합 시험</strong></td><td>제품 기준선 (Product Baseline)</td><td>제품 메뉴얼</td></tr>
-<tr><td><strong>설치/운영</strong></td><td>운용 기준선 (Operational Baseline)</td><td>사용자 메뉴얼</td></tr>
+<li><strong>DevOps vs DataOps 비교</strong>:<div class="table-scroll"><table>
+<tr><th>구분</th><th>DevOps</th><th>DataOps</th></tr>
+<tr><td>대상</td><td>소프트웨어 코드</td><td>데이터 파이프라인</td></tr>
+<tr><td>산출물</td><td>애플리케이션 릴리즈</td><td>데이터 분석 결과·모델</td></tr>
+<tr><td>테스트</td><td>단위·통합 테스트</td><td>데이터 품질 테스트</td></tr>
+<tr><td>핵심 도구</td><td>Jenkins, GitHub Actions</td><td>Airflow, dbt, Great Expectations</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 기준선은 <strong>“이 시점부터 변경 시 공식 절차 필요”</strong>를 의미하는 계약적·관리적 경계선으로, CCB(변경 통제 위원회)의 승인 없이는 기준선 변경 불가.</li>
+<li><strong>DataOps 핵심 원칙</strong>:<ul>
+<li>데이터 파이프라인 버전 관리</li>
+<li>데이터 품질 자동 검증</li>
+<li>지속적 모니터링·알림</li>
+<li>실험 관리 및 반복 가능성</li>
+</ul>
+</li>
+<li><strong>인사이트</strong>: DataOps는 <strong>AI/ML 파이프라인 운영(MLOps)의 기반</strong>으로, 데이터 품질 이슈를 파이프라인 초기에 자동 탐지하는 데이터 계약(Data Contract) 개념이 최근 주목.</li>
 </ul>
 
 </body>

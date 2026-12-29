@@ -2077,429 +2077,405 @@
       },
       {
         "id": "039",
-        "name": "10. 로우코드 (Low-Code)"
-      },
-      {
-        "id": "040",
-        "name": "[하위] 10-1. 노코드 (No-Code)"
-      },
-      {
-        "id": "041",
         "name": "[Part 4]. 요구공학",
         "random": false
       },
       {
-        "id": "042",
+        "id": "040",
         "name": "1. 요구공학 (Requirements Engineering)"
       },
       {
-        "id": "043",
+        "id": "041",
         "name": "2. 요구사항 도출 (Requirements Elicitation)"
       },
       {
-        "id": "044",
+        "id": "042",
         "name": "3. 요구사항명세서 (SRS, Software Requirements Specification)"
       },
       {
-        "id": "045",
+        "id": "043",
         "name": "4. 요구사항 추적표 (RTM, Requirements Traceability Matrix)"
       },
       {
-        "id": "046",
-        "name": "5. 사용자 경험 (UX, User Experience)"
+        "id": "044",
+        "name": "5. 사용성 평가 (Usability Evaluation)"
       },
       {
-        "id": "047",
-        "name": "[하위] 5-1. 사용성 평가 (Usability Evaluation)"
-      },
-      {
-        "id": "048",
+        "id": "045",
         "name": "6. 성능 요구사항 (Performance Requirements)"
       },
       {
-        "id": "049",
+        "id": "046",
         "name": "[Part 5]. 설계 원리/패턴",
         "random": false
       },
       {
-        "id": "050",
+        "id": "047",
         "name": "1. 소프트웨어 설계 원리"
       },
       {
-        "id": "051",
+        "id": "048",
         "name": "2. 소프트웨어 모듈 (Software Module)"
       },
       {
-        "id": "052",
+        "id": "049",
         "name": "[하위] 2-1. 응집도 (Cohesion)"
       },
       {
-        "id": "053",
+        "id": "050",
         "name": "[하위] 2-2. 결합도 (Coupling)"
       },
       {
-        "id": "054",
+        "id": "051",
         "name": "[하위] 2-3. fan-in / fan-out"
       },
       {
-        "id": "055",
+        "id": "052",
         "name": "3. 디자인 패턴 (Design Pattern)"
       },
       {
-        "id": "056",
+        "id": "053",
         "name": "4. 리팩토링 (Refactoring)"
       },
       {
-        "id": "057",
+        "id": "054",
         "name": "[하위] 4-1. 코드스멜 (Code Smell)"
       },
       {
-        "id": "058",
+        "id": "055",
         "name": "5. 소프트웨어 3R (Reverse/Re-engineering/Reuse)"
       },
       {
-        "id": "059",
+        "id": "056",
         "name": "[하위] 5-1. 역공학 (Reverse Engineering)"
       },
       {
-        "id": "060",
+        "id": "057",
         "name": "[하위] 5-2. 재공학 (Re-engineering)"
       },
       {
-        "id": "061",
+        "id": "058",
         "name": "6. MVC 패턴 (Model View Controller)"
       },
       {
-        "id": "062",
+        "id": "059",
         "name": "[Part 6]. 소프트웨어 아키텍처",
         "random": false
       },
       {
-        "id": "063",
+        "id": "060",
         "name": "1. 소프트웨어 아키텍처"
       },
       {
-        "id": "064",
+        "id": "061",
         "name": "[하위] 1-1. 소프트웨어 아키텍처 모델"
       },
       {
-        "id": "065",
+        "id": "062",
         "name": "[하위] 1-2. 소프트웨어 아키텍처 드라이버"
       },
       {
-        "id": "066",
+        "id": "063",
         "name": "[하위] 1-3. 소프트웨어 아키텍처 분석"
       },
       {
-        "id": "067",
+        "id": "064",
         "name": "[하위] 1-4. 소프트웨어 아키텍처 정방향/역방향 분석"
       },
       {
-        "id": "068",
+        "id": "065",
         "name": "[하위] 1-5. ATAM (Architecture Trade-off Analysis Method)"
       },
       {
-        "id": "069",
+        "id": "066",
         "name": "[하위] 1-6. CBAM (Cost Benefit Analysis Method)"
       },
       {
-        "id": "070",
+        "id": "067",
         "name": "[하위] 1-7. 아키텍처 스타일 (Architecture Style)"
       },
       {
-        "id": "071",
+        "id": "068",
         "name": "2. 모놀리스 아키텍처 (Monolith Architecture)"
       },
       {
-        "id": "072",
+        "id": "069",
         "name": "3. 마이크로 서비스 아키텍처 (MSA, Micro service Architecture)"
       },
       {
-        "id": "073",
+        "id": "070",
         "name": "[하위] 3-1. 서비스 메쉬 (Service Mesh)"
       },
       {
-        "id": "074",
+        "id": "071",
         "name": "[하위] 3-2. SAGA 패턴 (SAGA Pattern)"
       },
       {
-        "id": "075",
+        "id": "072",
         "name": "[하위] 3-3. CQRS 패턴"
       },
       {
-        "id": "076",
+        "id": "073",
         "name": "[하위] 3-4. CDC(Change Data Capture)와 이벤트 소싱(Event Sourcing)"
       },
       {
-        "id": "077",
+        "id": "074",
         "name": "[하위] 3-5. 클린 아키텍처 (Clean Architecture)"
       },
       {
-        "id": "078",
+        "id": "075",
         "name": "4. TA (Technical Architect)"
       },
       {
-        "id": "079",
+        "id": "076",
         "name": "[하위] 4-1. AA (Application Architect)"
       },
       {
-        "id": "080",
+        "id": "077",
         "name": "[하위] 4-2. TA vs AA 비교"
       },
       {
-        "id": "081",
+        "id": "078",
         "name": "[Part 7]. 테스트(Test)",
         "random": false
       },
       {
-        "id": "082",
+        "id": "079",
         "name": "1. 소프트웨어 테스트 원리"
       },
       {
-        "id": "083",
+        "id": "080",
         "name": "[하위] 1-1. V-Model"
       },
       {
-        "id": "084",
+        "id": "081",
         "name": "2. 동적 테스트 (Dynamic Test)"
       },
       {
-        "id": "085",
+        "id": "082",
         "name": "[하위] 2-1. 블랙박스 테스트 (Black Box Test) - 명세 기반"
       },
       {
-        "id": "086",
+        "id": "083",
         "name": "[하위] 2-2. 화이트박스 테스트 (White Box Test) - 구조 기반"
       },
       {
-        "id": "087",
+        "id": "084",
         "name": "[하위] 2-3. 경험기반 테스트"
       },
       {
-        "id": "088",
+        "id": "085",
         "name": "5. 통합테스트 (Integration Test)"
       },
       {
-        "id": "089",
+        "id": "086",
         "name": "[하위] 5-1. 테스트 스텁 (Test Stub)"
       },
       {
-        "id": "090",
+        "id": "087",
         "name": "[하위] 5-2. 테스트 드라이버 (Test Driver)"
       },
       {
-        "id": "091",
+        "id": "088",
         "name": "6. 테스트 커버리지 (Test Coverage)"
       },
       {
-        "id": "092",
+        "id": "089",
         "name": "[하위] 6-1. 코드 커버리지 (Code Coverage)"
       },
       {
-        "id": "093",
+        "id": "090",
         "name": "7. 테스트 오라클(Test Oracle)"
       },
       {
-        "id": "094",
+        "id": "091",
         "name": "8. 인스펙션 (Inspection)"
       },
       {
-        "id": "095",
+        "id": "092",
         "name": "9. 회귀 테스트 (Regression Test)"
       },
       {
-        "id": "096",
+        "id": "093",
         "name": "10. 뮤테이션 테스트 (Mutation Test)"
       },
       {
-        "id": "097",
+        "id": "094",
         "name": "11. 몽키 테스트 (Monkey Test)"
       },
       {
-        "id": "098",
+        "id": "095",
         "name": "12. 카오스 테스트 (Chaos Test)"
       },
       {
-        "id": "099",
+        "id": "096",
         "name": "13. 신뢰성 테스트 (Reliability Test)"
       },
       {
-        "id": "100",
-        "name": "[하위] 13-1. 소프트웨어 신뢰성 성장 모델 (SRGM, Software Reliability Growth Model)"
-      },
-      {
-        "id": "101",
+        "id": "097",
         "name": "14. 이식성 테스트 (Portability Test)"
       },
       {
-        "id": "102",
+        "id": "098",
         "name": "15. 사용성 테스트(UT, Usability Testing)"
       },
       {
-        "id": "103",
+        "id": "099",
         "name": "16. 소프트웨어 성능테스트(Performance Test)"
       },
       {
-        "id": "104",
+        "id": "100",
         "name": "17. 사용자 테스트(User & Acceptance Test)"
       },
       {
-        "id": "105",
+        "id": "101",
         "name": "18. 소프트웨어 품질성능 평가시험(BMT, Benchmark Test)"
       },
       {
-        "id": "106",
+        "id": "102",
         "name": "[하위] 18-1. PoC(Proof of Concept)"
       },
       {
-        "id": "107",
+        "id": "103",
         "name": "[하위] 18-2. Pilot Test(PT)"
       },
       {
-        "id": "108",
+        "id": "104",
         "name": "19. 소프트웨어 테스트 자동화(Test Automation)"
       },
       {
-        "id": "109",
+        "id": "105",
         "name": "20. 임베디드 소프트웨어 테스트 (Embedded SW Test)"
       },
       {
-        "id": "110",
+        "id": "106",
         "name": "21. 적대적 테스트(Adversarial Testing)"
       },
       {
-        "id": "111",
+        "id": "107",
         "name": "22. 정적 테스트(Static Test)"
       },
       {
-        "id": "112",
+        "id": "108",
         "name": "23. 위험기반 테스트 (Risk-Based Testing)"
       },
       {
-        "id": "113",
+        "id": "109",
         "name": "[Part 8]. 형상관리/배포",
         "random": false
       },
       {
-        "id": "114",
+        "id": "110",
         "name": "1. 형상관리 (Configuration Management)"
       },
       {
-        "id": "115",
+        "id": "111",
         "name": "[하위] 1-1. 기준선 (Baseline)"
       },
       {
-        "id": "116",
-        "name": "[하위] 1-2. ALM (Application Lifecycle Management)"
-      },
-      {
-        "id": "117",
+        "id": "112",
         "name": "2. DevOps (Development and Operations)"
       },
       {
-        "id": "118",
+        "id": "113",
         "name": "[하위] 2-1. CI/CD (Continuous Integration / Continuous Deployment)"
       },
       {
-        "id": "119",
+        "id": "114",
         "name": "[하위] 2-2. DevSecOps (Development, Security and Operations)"
       },
       {
-        "id": "120",
+        "id": "115",
         "name": "[하위] 2-3. 데이터옵스 (DataOps)"
       },
       {
-        "id": "121",
+        "id": "116",
         "name": "[하위] 2-4. SRE (Site Reliability Engineering, 사이트 신뢰성 엔지니어링)"
       },
       {
-        "id": "122",
+        "id": "117",
         "name": "[하위] 2-5. 플랫폼 엔지니어링 (Platform Engineering)"
       },
       {
-        "id": "123",
+        "id": "118",
         "name": "3. 배포 전략 (Deployment Strategy)"
       },
       {
-        "id": "124",
+        "id": "119",
         "name": "[하위] 3-1. 무중단 배포 (Zero Downtime Deployment)"
       },
       {
-        "id": "125",
+        "id": "120",
         "name": "[하위] 3-2. 릴리즈(Release)"
       },
       {
-        "id": "126",
+        "id": "121",
         "name": "4. 리버스 프록시 (Reverse Proxy)"
       },
       {
-        "id": "127",
+        "id": "122",
         "name": "5. 로드밸런싱 (Load Balancing)"
       },
       {
-        "id": "128",
-        "name": "6. 워크플로우 관리 (Workflow Management)"
+        "id": "123",
+        "name": "6. 백필 (Backfill)"
       },
       {
-        "id": "129",
-        "name": "7. 백필 (Backfill)"
-      },
-      {
-        "id": "130",
+        "id": "124",
         "name": "[Part 9]. 안전성 분석",
         "random": false
       },
       {
-        "id": "131",
+        "id": "125",
         "name": "1. 소프트웨어 안전"
       },
       {
-        "id": "132",
+        "id": "126",
         "name": "[하위] 1-1. 결함트리분석(FTA, Fault Tree Analysis)"
       },
       {
-        "id": "133",
+        "id": "127",
         "name": "[하위] 1-2. 고장모드 영향분석(FMEA, Failure Mode and Effects Analysis)"
       },
       {
-        "id": "134",
+        "id": "128",
         "name": "[하위] 1-3. HAZOP (Hazard and Operability Analysis)"
       },
       {
-        "id": "135",
+        "id": "129",
         "name": "[하위] 1-4. ETA (Event Tree Analysis)"
       },
       {
-        "id": "136",
+        "id": "130",
         "name": "[하위] 1-5. STPA (System Theoretic Process Analysis)"
       },
       {
-        "id": "137",
+        "id": "131",
         "name": "[하위] 1-6.CAST(Causal Analysis based on System Theory)"
       },
       {
-        "id": "138",
+        "id": "132",
         "name": "[Part 10]. 오픈소스",
         "random": false
       },
       {
-        "id": "139",
+        "id": "133",
         "name": "1. 오픈소스 (Open Source)"
       },
       {
-        "id": "140",
+        "id": "134",
         "name": "2. 오픈소스 라이선스 (Open Source License)"
       },
       {
-        "id": "141",
+        "id": "135",
         "name": "[하위] 2-1. 오픈소스 라이선스 변화"
       },
       {
-        "id": "142",
+        "id": "136",
         "name": "3. 오픈소스 프로젝트관리 소프트웨어"
       },
       {
-        "id": "143",
+        "id": "137",
         "name": "4. 오픈소스 컴플라이언스"
       }
     ]

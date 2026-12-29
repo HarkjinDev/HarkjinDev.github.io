@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 2-2. 화이트박스 테스트 (White Box Test) - 구조 기반</title>
+  <title>[하위] 5-1. 테스트 스텁 (Test Stub)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,28 +15,27 @@
   </style>
 </head>
 <body>
-<h4>[하위] 2-2. 화이트박스 테스트 (White Box Test) - 구조 기반</h4>
+<h4>[하위] 5-1. 테스트 스텁 (Test Stub)</h4>
 <ul>
-<li><strong>정의</strong>: 소프트웨어 내부 구조·코드·논리를 분석하여 실행 경로와 제어 흐름을 검증하는 테스트 기법</li>
-<li><strong>키워드</strong>: 구조 기반, 커버리지, 제어 흐름 그래프(CFG), 기본 경로 테스트, 조건 테스트, 루프 테스트</li>
+<li><strong>정의</strong>: 하향식 통합 테스트 시 아직 개발되지 않은 하위 모듈을 대체하여 최소한의 응답을 반환하는 임시 모듈</li>
+<li><strong>키워드</strong>: 하향식 통합, 더미 응답, 하위 모듈 대체, 테스트 더블</li>
 <li><strong>분류</strong>: 테스트</li>
-<li><strong>구조기반 테스트(ISO/IEEE 29119-4):   </strong><span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;구분결/분건합변/정계선사/정사경&gt;</strong></span><div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>기법</strong></th><th><strong>핵심 요약</strong></th><th><strong>특징</strong></th></tr>
-<tr><td><strong>문장·분기</strong></td><td><strong>구문 테스팅</strong></td><td>코드 라인 실행</td><td>프로그램의 모든 문장이 최소 한 번은 실행되는지 확인</td></tr>
-<tr><td></td><td><strong>분기 테스팅</strong></td><td>제어 흐름 분기</td><td>모든 분기점(if, switch 등)의 각 방향이 실행되는지 검증</td></tr>
-<tr><td></td><td><strong>결정 테스팅</strong></td><td>전체 결정문 결과</td><td>결정문 전체의 결과가 참/거짓이 되는 케이스 확보</td></tr>
-<tr><td><strong>조건</strong></td><td><strong>분기조건 테스팅</strong></td><td>개별 조건식 결과</td><td>결정문 내의 개별 조건식들이 최소 한 번은 T/F가 되도록 수행</td></tr>
-<tr><td></td><td><strong>분기조건조합 테스팅</strong></td><td>모든 조건 조합</td><td>한 결정문 안의 모든 개별 조건의 조합을 테스트하여 엄격하게 검증</td></tr>
-<tr><td></td><td><strong>변경 조건 결정(MC/DC)</strong></td><td>독립적 영향력 검증</td><td>각 조건이 결과에 독립적으로 영향을 주는지 확인</td></tr>
-<tr><td><strong>데이터
-흐름</strong></td><td><strong>모든 정의 테스팅</strong></td><td>변수 정의(Def) 커버</td><td>각 변수의 정의 지점이 최소 한 번은 사용 지점으로 도달하는지 검증</td></tr>
-<tr><td></td><td><strong>모든 계산 사용 테스팅</strong></td><td>C-Use(Calculation)</td><td>변수의 정의가 모든 계산적 사용(C-use) 지점에 도달하는지 테스트</td></tr>
-<tr><td></td><td><strong>모든 선언 사용 테스팅</strong></td><td>P-Use(Predicate)</td><td>변수의 정의가 모든 조건/결정 사용(P-use) 지점에 도달하는지 테스트</td></tr>
-<tr><td></td><td><strong>모든 사용 테스팅</strong></td><td>All-Uses</td><td>모든 변수의 정의가 모든 계산 사용 및 조건 사용 지점에 도달하는지 검증</td></tr>
-<tr><td></td><td><strong>모든 정의-사용 경로 테스팅</strong></td><td>All-du-Paths</td><td>변수의 정의에서 사용까지의 모든 유효한 경로를 테스트 (가장 강력함)</td></tr>
+<li><strong>스텁 vs 드라이버 비교</strong>: <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;스하/드상&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>비교</th><th>스텁(Stub)</th><th>드라이버(Driver)</th></tr>
+<tr><td>개념</td><td>미구현 하위 모듈을 대체하는 임시 모듈</td><td>미구현 상위 모듈을 대체하는 임시 모듈</td></tr>
+<tr><td>대체 대상</td><td>하위 모듈(피호출자)</td><td>상위 모듈(호출자)</td></tr>
+<tr><td>사용 방향</td><td>하향식(Top-Down) 통합</td><td>상향식(Bottom-Up) 통합</td></tr>
+<tr><td>주요 역할</td><td>호출에 대한 모의 응답 반환</td><td>테스트 대상 모듈 호출 및 결과 확인</td></tr>
+<tr><td>호출 관계</td><td>테스트 대상이 스텁을 호출</td><td>드라이버가 테스트 대상을 호출</td></tr>
+<tr><td>데이터 처리</td><td>사전 정의된 결과값 반환</td><td>테스트 입력값 전달 및 출력값 수집</td></tr>
+<tr><td>검증 대상</td><td>상위 모듈의 제어·처리 로직</td><td>하위 모듈의 기능·처리 로직</td></tr>
+<tr><td>구현 시점</td><td>하위 모듈 개발 전</td><td>상위 모듈 개발 전</td></tr>
+<tr><td>장점</td><td>상위 제어 구조 조기 검증</td><td>하위 핵심 기능 조기 검증</td></tr>
+<tr><td>단점</td><td>실제 하위 모듈 동작 재현 한계</td><td>실제 상위 모듈 호출 환경 재현 한계</td></tr>
+<tr><td>적용 사례</td><td>미구현 결제 API의 승인 결과 반환</td><td>결제 처리 모듈에 테스트 데이터 입력</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 화이트박스는 <strong>코드 커버리지 확보</strong>가 목적이지만, 100% 커버리지가 결함 부재를 보장하지 않으며 명세 누락 결함은 블랙박스로 보완 필요.</li>
+<li><strong>인사이트</strong>: 스텁은 <strong>Mock·Fake 등 테스트 더블(Test Double)의 일종</strong>으로, 단위 테스트에서도 외부 의존성(DB·API) 격리에 활용되며 Mock은 스텁과 달리 호출 검증 기능 포함.</li>
 </ul>
 
 </body>

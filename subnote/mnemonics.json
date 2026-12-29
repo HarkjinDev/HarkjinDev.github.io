@@ -879,7 +879,7 @@
     "domain": "SW",
     "fname": "sw",
     "topic": "2. 소프트웨어 모듈 (Software Module)",
-    "mnemonic": "<응하결로>"
+    "mnemonic": "<응밀고/결의저>"
   },
   {
     "domain": "SW",
@@ -897,7 +897,7 @@
     "domain": "SW",
     "fname": "sw",
     "topic": "[하위] 2-3. fan-in / fan-out",
-    "mnemonic": "<인상아하>"
+    "mnemonic": "<인상고/아하저>"
   },
   {
     "domain": "SW",
@@ -1010,6 +1010,12 @@
   {
     "domain": "SW",
     "fname": "sw",
+    "topic": "[하위] 5-1. 테스트 스텁 (Test Stub)",
+    "mnemonic": "<스하/드상>"
+  },
+  {
+    "domain": "SW",
+    "fname": "sw",
     "topic": "6. 테스트 커버리지 (Test Coverage)",
     "mnemonic": "<구결조/결조/변조결/경>"
   },
@@ -1036,6 +1042,12 @@
     "fname": "sw",
     "topic": "16. 소프트웨어 성능테스트(Performance Test)",
     "mnemonic": "<단복임/루스티확가>"
+  },
+  {
+    "domain": "SW",
+    "fname": "sw",
+    "topic": "23. 위험기반 테스트 (Risk-Based Testing)",
+    "mnemonic": "<발가비영>"
   },
   {
     "domain": "SW",
