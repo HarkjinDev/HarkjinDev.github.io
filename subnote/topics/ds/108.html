@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2. 관측가능성 (Observability)</title>
+  <title>7. 일회용(폐기형) 애플리케이션 (Disposable Applications)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,42 +15,54 @@
   </style>
 </head>
 <body>
-<h4><strong>2. 관측가능성 (Observability)</strong></h4>
+<h4><strong>7. 일회용(폐기형) 애플리케이션 (Disposable Applications)</strong></h4>
 <ul>
-<li><strong>정의:</strong> 외부 출력값인 메트릭(<strong>Metric</strong>), 추적(<strong>Trace</strong>), 로그(<strong>Log</strong>) 등을 분석하여 시스템의 내부 상태를 이해하고 예측할 수 있는 속성</li>
-<li><strong>키워드:</strong> <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>MELT-메트릭(Metric), 이벤트(Event), 추적(Trace), 로그(Log)</strong></u></span>, <strong>SRE</strong>, <strong>SLO</strong>, 외부 출력값, 내부 상태 파악, <strong>AIOps</strong></li>
+<li><strong>정의:</strong> 특정 목적을 위해 개발하고 임무 완료 후 폐기하는 응용 소프트웨어</li>
+<li><strong>키워드:</strong> 가트너 2027, AI 기반 코딩, 목적 중심 설계, EOL, 어플리케이션 포트폴리오 관리</li>
 <li><strong>분류:</strong> 신기술/동향</li>
-<li><strong>관측가능성과 모니터링의 비교:</strong><div class="table-scroll"><table>
-<tr><th><strong>비교 항목</strong></th><th><strong>관측가능성 (Observability)</strong></th><th><strong>모니터링 (Monitoring)</strong></th></tr>
-<tr><td><strong>사용 목적</strong></td><td>복잡한 오류를 추적</td><td>발생한 오류를 발견</td></tr>
-<tr><td><strong>측정 값 활용</strong></td><td>시스템 오작동 원인을 확인</td><td>시스템 영향도를 식별</td></tr>
-<tr><td><strong>데이터 상관관계</strong></td><td>데이터의 상관관계 파악이 용이</td><td>데이터의 상관관계 파악이 어려움</td></tr>
-<tr><td><strong>분석 대상</strong></td><td>여러 시스템을 연관 분석</td><td>독립형 시스템을 분석</td></tr>
-<tr><td><strong>분석 결과</strong></td><td>원인 및 과정을 도출</td><td>시점 및 종류를 도출</td></tr>
+<li><strong>핵심 구성요소:</strong><div class="table-scroll"><table>
+<tr><th>구성요소</th><th>주요 기능</th><th>핵심</th></tr>
+<tr><td><strong>목적 중심 설계 (Purpose-built)</strong></td><td>특정 업무·목표 기반 기능 설계</td><td>단일 목적</td></tr>
+<tr><td><strong>AI 기반 생성 (AI Development)</strong></td><td>생성형 AI 활용 코드·기능 개발</td><td>신속한 개발</td></tr>
+<tr><td><strong>유연한 운영 (Flexible Operation)</strong></td><td>모듈화·API 기반 배포·교체</td><td>유연성 확보</td></tr>
+<tr><td><strong>생명주기 관리 (Lifecycle)</strong></td><td>사용기간·비용·상태·종료 조건 관리</td><td>수명 관리</td></tr>
+<tr><td><strong>계획적 폐기 (Planned Retirement)</strong></td><td>데이터 이관·권한 회수·자원 정리</td><td>안전한 폐기</td></tr>
 </table></div>
 </li>
-<li><strong>관측가능성 핵심 구성 요소(MLT/MELT):</strong><div class="table-scroll"><table>
-<tr><th><strong>구성 요소</strong></th><th><strong>역할 및 메커니즘 (요약)</strong></th><th><strong>주요 출력 형태</strong></th></tr>
-<tr><td><strong>메트릭 (Metric)</strong></td><td>가용성 신호의 <strong>수치화 및 집계</strong></td><td>CPU/메모리 사용량, 메시지 개수</td></tr>
-<tr><td><strong>이벤트 (Event)</strong></td><td>특정 시점에 발생한 <strong>상태 변화·행위 기록</strong></td><td>배포 이벤트·알람 발생·사용자 클릭</td></tr>
-<tr><td><strong>로그 (Log)</strong></td><td>실행 시 발생하는 <strong>텍스트/JSON 기록</strong></td><td>에러, 경고, 디버깅 정보</td></tr>
-<tr><td><strong>추적 (Tracing)</strong></td><td>트랜잭션의 <strong>이동 경로 및 지연 시간</strong> 분석</td><td>시스템 이동 경로, 처리 대기 시간</td></tr>
+<li><strong>Disposable Applications 생명주기:</strong><div class="table-scroll"><table>
+<tr><th>단계</th><th>주요 활동</th><th>핵심</th></tr>
+<tr><td><strong>1. 목적 정의</strong></td><td>업무 목표·사용기간·폐기 조건 설정</td><td>목적 수립</td></tr>
+<tr><td><strong>2. 애플리케이션 생성</strong></td><td>AI 기반 코드 생성·기능 구현</td><td>신속 개발</td></tr>
+<tr><td><strong>3. 품질 검증</strong></td><td>기능·보안·성능·규제 준수 검증</td><td>품질 확보</td></tr>
+<tr><td><strong>4. 배포</strong></td><td>클라우드·컨테이너 기반 배포</td><td>신속 배포</td></tr>
+<tr><td><strong>5. 운영·평가</strong></td><td>업무 성과·비용·수명 모니터링</td><td>가치 평가</td></tr>
+<tr><td><strong>6. 폐기·교체</strong></td><td>데이터 보존·이관·자원 및 권한 회수</td><td>안전한 종료</td></tr>
 </table></div>
 </li>
-<li><strong>기반 기술 및 세부 구현 기술:</strong><div class="table-scroll"><table>
-<tr><th><strong>기반 기술</strong></th><th><strong>세부 기술</strong></th><th><strong>핵심 메커니즘</strong></th></tr>
-<tr><td><strong>트래픽 관리</strong></td><td><strong>eBPF</strong></td><td>커널 내 샌드박스 실행 및 Hook 활용 모니터링</td></tr>
-<tr><td></td><td><strong>복원성 패턴</strong></td><td>서비스 메시·서킷브레이커 기반 수평 확장 배포</td></tr>
-<tr><td><strong>오토 스케일링</strong></td><td><strong>메트릭 측정</strong></td><td> 요청 수, 요청 기간, 동시 요청 등</td></tr>
-<tr><td></td><td><strong>HPA</strong></td><td>메트릭 선정, 스래싱 방지, 지연 반응</td></tr>
-<tr><td><strong>운영 프로세스</strong></td><td><strong>관측가능성 운영</strong></td><td>메트릭 → 추적 ↔ 로그 순서의 연계 분석</td></tr>
-<tr><td><strong>장애 프로세스</strong></td><td><strong>장애 대응</strong></td><td>장애 발생 → 알람 전송 → 추적 분석 → 로그 분석</td></tr>
-<tr><td><strong>마이크로서비스</strong></td><td><strong>CQRS</strong></td><td>읽기/쓰기 모델 분리를 통한 독립적 최적화</td></tr>
-<tr><td><strong>파티셔닝</strong></td><td><strong>샤딩</strong></td><td>키 기반 데이터 분산 및 특정 샤드 부하 해소</td></tr>
+<li><strong>전통적 애플리케이션과 Disposable Applications 비교:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>전통적 애플리케이션</th><th>Disposable Applications</th></tr>
+<tr><td>개발 목적</td><td>장기적 업무 지원</td><td>특정 목적·기간 중심</td></tr>
+<tr><td>개발 방식</td><td>정형 SDLC·장기 개발</td><td>AI 활용 신속 개발</td></tr>
+<tr><td>운영 기간</td><td>장기 운영 전제</td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>목적 달성 시 종료</strong></u></span></td></tr>
+<tr><td>유지보수</td><td>지속적 수정·기능 확장</td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>필요 시 교체·재생성</strong></u></span></td></tr>
+<tr><td>설계 관점</td><td>확장성·장기 유지보수성</td><td>교체성·폐기 용이성</td></tr>
+<tr><td>폐기 관리</td><td>노후화 후 폐기 검토</td><td>설계 단계부터 폐기 계획</td></tr>
+<tr><td>주요 목표</td><td>안정성·지속성</td><td>민첩성·유연성·비용 최적화</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트: </strong>관측가능성은 외부 출력값을 분석하여 시스템 내부 상태를 파악한다는 점에서 단순 모니터링과 차별화되며, <strong>SRE</strong>를 통해 <strong>SLO</strong>를 정의하고 보호하는 효율적인 운영을 실현함. 향후 IT 운영 문제를 자동 파악하여 해결하는 <strong>AIOps</strong>를 적용함으로써 운영 자동화 체계로 발전할 것으로 예상됨.</li>
+<li><strong>한계 및 대응 방안:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>주요 한계</th><th>대응 방안</th><th>핵심</th></tr>
+<tr><td>품질 관리</td><td>AI 생성 코드 결함·취약점</td><td>SAST·DAST·자동 테스트</td><td>품질 검증</td></tr>
+<tr><td>보안 관리</td><td>미관리 애플리케이션 증가</td><td>자산 등록·접근통제</td><td>Shadow IT 방지</td></tr>
+<tr><td>데이터 관리</td><td>폐기 시 데이터 유실·잔존</td><td>데이터 분리·이관·삭제 정책</td><td>데이터 보호</td></tr>
+<tr><td>기술 부채</td><td>임시 앱의 장기 운영 전환</td><td>EOL 지정·정기 평가</td><td>부채 최소화</td></tr>
+<tr><td>거버넌스</td><td>소유자·책임·규제 준수 불명확</td><td>책임자 지정·승인 절차</td><td>통제 체계</td></tr>
+<tr><td>운영 연속성</td><td>서비스 교체 시 연계 장애</td><td>API 표준화·의존성 관리</td><td>교체 안정성</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트:</strong> 애플리케이션 증가에 따른 Shadow IT·보안 취약점·데이터 잔존 위험을 방지하기 위해 <strong>설계 단계부터 수명·폐기 정책을 내재화하는 거버넌스</strong>가 중요함.</li>
 </ul>
-
+</body>
+</html>
 </body>
 </html>

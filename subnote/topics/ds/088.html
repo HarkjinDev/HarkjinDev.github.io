@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2. 앰비언트 컴퓨팅 (Ambient Computing)</title>
+  <title>5. 3D 프린팅 (3D Printing)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,14 +15,42 @@
   </style>
 </head>
 <body>
-<h4>2. 앰비언트 컴퓨팅 (Ambient Computing)</h4>
+<h4>5. 3D 프린팅 (3D Printing)</h4>
 <ul>
-<li><strong>정의</strong>: 기기를 의식하지 않아도 주변환경이 상황인식해 서비스를 제공하는 편재형컴퓨팅</li>
-<li><strong>키워드</strong>: 편재 컴퓨팅, 상황 인식, IoT, 음성 인터페이스, 자연스러운 UX, Mark Weiser</li>
+<li><strong>정의</strong>: 3차원 디지털 설계 파일을 기반으로 재료를 층층이 적층하여 실물 객체를 제조하는 적층 제조 기술</li>
+<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>FDM, SLA, SLS</strong></u></span>, 적층 제조, 프로토타이핑, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>대량 맞춤 생산(Mass Customization)</strong></u></span></li>
 <li><strong>분류</strong>: 앱/서비스 트렌드</li>
-<li><strong>핵심 기술</strong>: 센서 융합, 엣지 AI, 자연어 처리, 상황 인식 엔진, 저전력 통신</li>
-<li><strong>구현 사례</strong>: 스마트 홈(자동 조명·온도 제어), AI 스피커, 스마트워치 건강 모니터링</li>
-<li><strong>인사이트</strong>: 앰비언트 컴퓨팅은 <strong>Mark Weiser의 유비쿼터스 컴퓨팅 비전의 실현</strong>으로, 사용자 경험이 기기 중심에서 환경 중심으로 전환되며 프라이버시 설계(Privacy by Design)가 핵심 과제임.</li>
+<li><strong>리드문:</strong> 절삭 제조에서 디지털 기반 적층 제조로의 전환, 3D 프린팅의 개념</li>
+<li><strong>주요 방식</strong>:<div class="table-scroll"><table>
+<tr><th>방식</th><th>원리</th><th>소재</th><th>특징</th></tr>
+<tr><td><strong>FDM</strong></td><td><strong>열가소성 필라멘트 적층</strong></td><td>고체 필라멘트</td><td>저비용, 간편한 운용, 낮은 정밀도</td></tr>
+<tr><td><strong>SLA</strong></td><td><strong>광경화 수지 레이저 경화</strong></td><td>액상 수지</td><td>고정밀, 세밀한 형상, 세척·후경화 필요</td></tr>
+<tr><td><strong>SLS</strong></td><td><strong>분말 소결</strong></td><td>분말</td><td>복잡한 구조, 우수한 내구성, 고비용, 분말 관리</td></tr>
+</table></div>
+</li>
+<li><strong>3D 프린팅 제조 절차: </strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th></tr>
+<tr><td><strong>설계</strong></td><td><strong>① 모델링(Modeling)</strong></td><td>CAD 또는 3D 스캐너를 활용한 3차원 형상 생성</td></tr>
+<tr><td></td><td><strong>② 파일 변환</strong></td><td>3D 모델을 STL, OBJ, 3MF 등의 파일로 변환</td></tr>
+<tr><td><strong>전처리</strong></td><td><strong>③ 슬라이싱(Slicing)</strong></td><td>3D 모델을 수평 단면으로 분할하고 출력 경로 생성</td></tr>
+<tr><td><strong>제조</strong></td><td><strong>④ 출력(Printing)</strong></td><td>설계된 경로에 따라 소재를 순차적으로 적층·결합</td></tr>
+<tr><td><strong>후처리</strong></td><td><strong>⑤ 후가공</strong></td><td>지지대 제거, 세척, 경화, 연마 등 수행</td></tr>
+<tr><td></td><td><strong>⑥ 품질검사</strong></td><td>치수 정밀도, 강도, 내부 결함 등 검사</td></tr>
+</table></div>
+</li>
+<li><strong>3D 프린팅 7대 제조 방식(ISO/ASTM 52900): </strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>항목</th><th>주요 내용</th></tr>
+<tr><td><strong>압출·경화</strong></td><td><strong>재료 압출(MEX)</strong></td><td>가열한 소재를 노즐로 압출하여 적층(FDM, FFF)</td></tr>
+<tr><td></td><td><strong>광중합(VPP)</strong></td><td>액상 광경화성 수지를 빛으로 선택 경화(SLA, DLP)</td></tr>
+<tr><td><strong>분말 융합</strong></td><td><strong>분말베드 융합(PBF)</strong></td><td>레이저·전자빔으로 분말을 선택적으로 융합(SLS, SLM)</td></tr>
+<tr><td><strong>분사</strong></td><td><strong>재료 분사(MJT)</strong></td><td>미세 액적 형태로 소재를 선택적으로 분사(PolyJet)</td></tr>
+<tr><td></td><td><strong>결합제 분사(BJT)</strong></td><td>분말 위에 액상 결합제를 분사하여 선택적으로 결합</td></tr>
+<tr><td><strong>접합·용융</strong></td><td><strong>시트 적층(SHL)</strong></td><td>종이·금속 등의 시트 소재를 접합하여 적층(LOM)</td></tr>
+<tr><td></td><td><strong>방향성 에너지 증착(DED)</strong></td><td>분말·와이어 공급과 동시에 집중 에너지로 용융·증착</td></tr>
+</table></div>
+</li>
+<li><strong>활용 분야</strong>: 의료(맞춤 보조기), 항공(경량 부품), 건축(모형), 교육(프로토타이핑)</li>
+<li><strong>인사이트</strong>: 3D 프린팅은 <strong>대량 맞춤 생산(Mass Customization)의 핵심 기술</strong>로, 공급망 단순화와 소량 다품종 제조 혁신에 기여하며, 바이오 프린팅(인체 조직)으로의 확장도 언급 가능.</li>
 </ul>
 
 </body>

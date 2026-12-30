@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>4. TA (Technical Architect)</title>
+  <title>[하위] 3-6. 메시지큐잉 (Message Queuing)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,27 +15,28 @@
   </style>
 </head>
 <body>
-<h4>4. TA (Technical Architect)</h4>
+<h4>[하위] 3-6. 메시지큐잉 (Message Queuing)</h4>
 <ul>
-<li><strong>정의</strong>: 소프트웨어 시스템의 기술 전략·아키텍처 결정·기술 표준을 총괄하는 기술 리더십 역할</li>
-<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>아키텍처 결정(ADR)</strong></u></span>, 기술 로드맵, 비기능 요구사항, 기술 표준, AA(Application Architect), EA(Enterprise Architect)</li>
-<li><strong>분류</strong>: 소프트웨어 아키텍처</li>
-<li><strong>아키텍트 역할 비교</strong>:<div class="table-scroll"><table>
-<tr><th>역할</th><th>범위</th><th>주요 책임</th></tr>
-<tr><td><strong>EA (Enterprise Architect)</strong></td><td>기업 전체</td><td>IT 전략·비즈니스 정렬, 기업 아키텍처</td></tr>
-<tr><td><strong>TA (Technical Architect)</strong></td><td>시스템·솔루션</td><td>기술 스택 선정, 아키텍처 설계, 기술 표준</td></tr>
-<tr><td><strong>AA (Application Architect)</strong></td><td>애플리케이션</td><td>애플리케이션 구조·컴포넌트 설계</td></tr>
-<tr><td><strong>DA (Data Architect)</strong></td><td>데이터</td><td>데이터 모델·흐름·거버넌스</td></tr>
-<tr><td><strong>SA (Security Architect)</strong></td><td>보안</td><td>보안 아키텍처·정책</td></tr>
+<li><strong>정의</strong>: 송신자와 수신자 간에 메시지 교환 시, <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>중간 큐(Queue)를 사용</strong></u></span>하는 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>비동기 통신 방식</strong></u></span></li>
+<li><strong>키워드</strong>: 큐(Queue), 프로듀서·컨슈머, 비동기, 브로커, RabbitMQ, Kafka, ActiveMQ, 내구성(Durability), 메시지 보장</li>
+<li><strong>분류:</strong> 소프트웨어 아키텍처</li>
+<li><strong>메시지 큐 vs 이벤트 스트리밍 비교</strong>:<div class="table-scroll"><table>
+<tr><th>구분</th><th>메시지 큐 (RabbitMQ)</th><th>이벤트 스트리밍 (Kafka)</th></tr>
+<tr><td>소비 방식</td><td>단일 컨슈머 소비 후 제거</td><td>다중 컨슈머 독립 소비, 보존</td></tr>
+<tr><td>순서 보장</td><td>큐 단위</td><td>파티션 단위</td></tr>
+<tr><td>메시지 보존</td><td>소비 후 삭제</td><td>설정 기간 보존</td></tr>
+<tr><td>처리량</td><td>중간</td><td>매우 높음</td></tr>
+<tr><td>적합 용도</td><td>작업 큐, 명령 처리</td><td>실시간 스트림, 로그 집계</td></tr>
 </table></div>
 </li>
-<li><strong>TA의 핵심 역할</strong>:<ul>
-<li>아키텍처 결정 기록(ADR, Architecture Decision Record) 작성·관리</li>
-<li>비기능 요구사항 기반 기술 트레이드오프 결정</li>
-<li>개발팀 기술 표준 가이드라인 수립</li>
-</ul>
+<li><strong>메시지 전달 보장 수준</strong>:<div class="table-scroll"><table>
+<tr><th>수준</th><th>설명</th></tr>
+<tr><td>At Most Once</td><td>최대 1회 전달, 손실 가능</td></tr>
+<tr><td>At Least Once</td><td>최소 1회 전달, 중복 가능</td></tr>
+<tr><td>Exactly Once</td><td>정확히 1회 전달, 가장 복잡</td></tr>
+</table></div>
 </li>
-<li><strong>인사이트</strong>: TA는 <strong>기술 깊이(Depth)와 비즈니스 이해(Breadth)를 모두 갖춘 T자형 역할</strong>로, ADR을 통해 “왜 이 결정을 했는가”를 기록하여 조직 기술 지식이 특정 개인에 종속되지 않도록 관리.</li>
+<li><strong>인사이트</strong>: <strong>At Least Once + 컨슈머 멱등 처리 조합</strong>이 실무에서 가장 많이 선택되는 패턴으로, Exactly Once는 성능 비용이 크므로 금융 결제처럼 중복이 치명적인 경우에만 적용.</li>
 </ul>
 
 </body>

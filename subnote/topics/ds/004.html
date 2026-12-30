@@ -21,12 +21,24 @@
 <li><strong>키워드</strong>: Guest OS, 이미지(OVF/OVA), 스냅샷, 마이그레이션, 하드웨어 에뮬레이션</li>
 <li><strong>분류</strong>: 가상화/컨테이너</li>
 <li><strong>VM vs 컨테이너 비교</strong>:<div class="table-scroll"><table>
-<tr><th>구분</th><th>가상머신(VM)</th><th>컨테이너</th></tr>
+<tr><th>비교항목</th><th>가상머신(VM)</th><th>컨테이너(Container)</th></tr>
+<tr><td>가상화 대상</td><td>물리적 하드웨어</td><td>운영체제(OS)</td></tr>
+<tr><td>가상화 방식</td><td>하드웨어 수준 가상화</td><td>OS 수준 가상화</td></tr>
+<tr><td>가상화 계층</td><td>하이퍼바이저(Hypervisor)</td><td>컨테이너 런타임</td></tr>
 <tr><td>OS</td><td>Guest OS 독립 탑재</td><td>호스트 OS 커널 공유</td></tr>
-<tr><td>크기</td><td>GB 단위</td><td>MB 단위</td></tr>
-<tr><td>기동 시간</td><td>분 단위</td><td>초 단위</td></tr>
-<tr><td>격리성</td><td>강한 격리</td><td>프로세스 수준 격리</td></tr>
-<tr><td>오버헤드</td><td>높음</td><td>낮음</td></tr>
+<tr><td>크기</td><td>일반적으로 GB 단위</td><td>일반적으로 MB 단위</td></tr>
+<tr><td>기동 시간</td><td>수십 초~분 단위</td><td>밀리초~초 단위</td></tr>
+<tr><td>격리성</td><td>하드웨어 기반 강한 격리</td><td>프로세스 수준의 논리적 격리</td></tr>
+<tr><td>핵심 기술</td><td>Intel VT-x, AMD-V</td><td>Namespace, cgroups</td></tr>
+<tr><td>자원 할당</td><td>가상 CPU·메모리 단위 할당</td><td>프로세스 단위 자원 제한·공유</td></tr>
+<tr><td>자원 활용률</td><td>상대적으로 낮음</td><td>상대적으로 높음</td></tr>
+<tr><td>오버헤드</td><td>높음(Guest OS 운영)</td><td>낮음(커널 공유)</td></tr>
+<tr><td>이식성</td><td>가상화 플랫폼 호환성 의존</td><td>표준 이미지 기반 높은 이식성</td></tr>
+<tr><td>OS 호환성</td><td>서로 다른 OS 동시 실행 가능</td><td>호스트 커널 호환성 필요</td></tr>
+<tr><td>확장성</td><td>상대적으로 느린 확장</td><td>신속한 수평 확장</td></tr>
+<tr><td>관리 도구</td><td>VMware vSphere, OpenStack</td><td>Kubernetes, Docker Swarm</td></tr>
+<tr><td>대표 기술</td><td>VMware ESXi, KVM, Hyper-V</td><td>Docker, containerd, Podman</td></tr>
+<tr><td>적용 분야</td><td>레거시 시스템, 이기종 OS, 강한 격리 환경</td><td>MSA, CI/CD, 클라우드 네이티브</td></tr>
 </table></div>
 </li>
 <li><strong>인사이트</strong>: VM은 <strong>강한 보안 격리가 필요한 환경</strong>(멀티테넌트 퍼블릭 클라우드)에 적합하며, 컨테이너는 경량·속도 중심 MSA 배포에 적합함을 용도별로 구분해 서술.</li>

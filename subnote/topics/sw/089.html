@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 6-1. 코드 커버리지 (Code Coverage)</title>
+  <title>[하위] 5-2. 테스트 드라이버 (Test Driver)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,21 +15,18 @@
   </style>
 </head>
 <body>
-<h4>[하위] 6-1. 코드 커버리지 (Code Coverage)</h4>
+<h4>[하위] 5-2. 테스트 드라이버 (Test Driver)</h4>
 <ul>
-<li><strong>정의</strong>: 테스트 스위트가 소스코드의 어느 부분을 실행했는지를 측정하는 화이트박스 기반 커버리지 지표</li>
-<li><strong>키워드</strong>: 라인 커버리지, 브랜치 커버리지, JaCoCo, Istanbul, SonarQube, CI 파이프라인 연동</li>
+<li><strong>정의</strong>: 상향식 통합 테스트 시 아직 개발되지 않은 상위 모듈을 대체하여 하위 모듈을 호출하고 결과를 검증하는 임시 제어 프로그램</li>
+<li><strong>키워드</strong>: 상향식 통합, 상위 모듈 대체, 테스트 하네스, JUnit, 테스트 더블</li>
 <li><strong>분류</strong>: 테스트</li>
-<li><strong>코드 커버리지 측정 도구</strong>:<div class="table-scroll"><table>
-<tr><th>언어</th><th>도구</th></tr>
-<tr><td>Java</td><td>JaCoCo, Cobertura</td></tr>
-<tr><td>JavaScript</td><td>Istanbul (nyc)</td></tr>
-<tr><td>Python</td><td>coverage.py</td></tr>
-<tr><td>C/C++</td><td>gcov, LCOV</td></tr>
-<tr><td>다국어 통합</td><td>SonarQube</td></tr>
-</table></div>
+<li><strong>드라이버 역할</strong>:<ul>
+<li>테스트 입력 데이터 생성·전달</li>
+<li>테스트 대상 모듈 호출</li>
+<li>반환 결과 검증 및 리포팅</li>
+</ul>
 </li>
-<li><strong>인사이트</strong>: 코드 커버리지 100%가 <strong>결함 부재를 의미하지 않음</strong>을 명확히 하며, CI 파이프라인에 커버리지 임계값(예: 80%)을 설정하여 품질 게이트로 활용하는 것이 실무 표준.</li>
+<li><strong>인사이트</strong>: JUnit·TestNG 같은 <strong>단위 테스트 프레임워크가 테스트 드라이버의 역할</strong>을 자동화 방식으로 수행하며, 상향식 통합의 핵심 도구.</li>
 </ul>
 
 </body>

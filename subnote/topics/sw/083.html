@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 2-2. 화이트박스 테스트 (White Box Test) - 구조 기반</title>
+  <title>2. 동적 테스트 (Dynamic Test)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,28 +15,38 @@
   </style>
 </head>
 <body>
-<h4>[하위] 2-2. 화이트박스 테스트 (White Box Test) - 구조 기반</h4>
+<h4>2. 동적 테스트 (Dynamic Test)</h4>
 <ul>
-<li><strong>정의</strong>: 소프트웨어 내부 구조·코드·논리를 분석하여 실행 경로와 제어 흐름을 검증하는 테스트 기법</li>
-<li><strong>키워드</strong>: 구조 기반, 커버리지, 제어 흐름 그래프(CFG), 기본 경로 테스트, 조건 테스트, 루프 테스트</li>
+<li><strong>정의</strong>: 소프트웨어를 실제 실행하여 결함을 발견하는 테스트</li>
+<li><strong>키워드</strong>: 실행 기반, 블랙박스·화이트박스, 기능 검증, 테스트 케이스, 동적 분석</li>
 <li><strong>분류</strong>: 테스트</li>
-<li><strong>구조기반 테스트(ISO/IEEE 29119-4):   </strong><span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;구분결/분건합변/정계선사/정사경&gt;</strong></span><div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>기법</strong></th><th><strong>핵심 요약</strong></th><th><strong>특징</strong></th></tr>
-<tr><td><strong>문장·분기</strong></td><td><strong>구문 테스팅</strong></td><td>코드 라인 실행</td><td>프로그램의 모든 문장이 최소 한 번은 실행되는지 확인</td></tr>
-<tr><td></td><td><strong>분기 테스팅</strong></td><td>제어 흐름 분기</td><td>모든 분기점(if, switch 등)의 각 방향이 실행되는지 검증</td></tr>
-<tr><td></td><td><strong>결정 테스팅</strong></td><td>전체 결정문 결과</td><td>결정문 전체의 결과가 참/거짓이 되는 케이스 확보</td></tr>
-<tr><td><strong>조건</strong></td><td><strong>분기조건 테스팅</strong></td><td>개별 조건식 결과</td><td>결정문 내의 개별 조건식들이 최소 한 번은 T/F가 되도록 수행</td></tr>
-<tr><td></td><td><strong>분기조건조합 테스팅</strong></td><td>모든 조건 조합</td><td>한 결정문 안의 모든 개별 조건의 조합을 테스트하여 엄격하게 검증</td></tr>
-<tr><td></td><td><strong>변경 조건 결정(MC/DC)</strong></td><td>독립적 영향력 검증</td><td>각 조건이 결과에 독립적으로 영향을 주는지 확인</td></tr>
-<tr><td><strong>데이터
-흐름</strong></td><td><strong>모든 정의 테스팅</strong></td><td>변수 정의(Def) 커버</td><td>각 변수의 정의 지점이 최소 한 번은 사용 지점으로 도달하는지 검증</td></tr>
-<tr><td></td><td><strong>모든 계산 사용 테스팅</strong></td><td>C-Use(Calculation)</td><td>변수의 정의가 모든 계산적 사용(C-use) 지점에 도달하는지 테스트</td></tr>
-<tr><td></td><td><strong>모든 선언 사용 테스팅</strong></td><td>P-Use(Predicate)</td><td>변수의 정의가 모든 조건/결정 사용(P-use) 지점에 도달하는지 테스트</td></tr>
-<tr><td></td><td><strong>모든 사용 테스팅</strong></td><td>All-Uses</td><td>모든 변수의 정의가 모든 계산 사용 및 조건 사용 지점에 도달하는지 검증</td></tr>
-<tr><td></td><td><strong>모든 정의-사용 경로 테스팅</strong></td><td>All-du-Paths</td><td>변수의 정의에서 사용까지의 모든 유효한 경로를 테스트 (가장 강력함)</td></tr>
+<li><strong>동적 테스트 vs 정적 테스트 비교</strong>:<div class="table-scroll"><table>
+<tr><th>비교항목</th><th>동적 테스트(Dynamic Testing)</th><th>정적 테스트(Static Testing)</th></tr>
+<tr><td>개념</td><td>소프트웨어를 실행하여 동작 및 결과 검증</td><td>소프트웨어 실행 없이 산출물의 결함 검증</td></tr>
+<tr><td>실행 여부</td><td>코드 실행 필수</td><td>코드 실행 불필요</td></tr>
+<tr><td>목적</td><td>실제 동작 및 요구사항 충족 여부 확인</td><td>결함 조기 발견 및 예방</td></tr>
+<tr><td>테스트 대상</td><td>실행 프로그램, 모듈, 시스템</td><td>요구사항 명세서, 설계서, 소스코드</td></tr>
+<tr><td>수행 시점</td><td>실행 가능한 코드 구현 이후</td><td>요구사항 분석 단계부터 수행 가능</td></tr>
+<tr><td>주요 기법</td><td>블랙박스·화이트박스 테스트</td><td>리뷰·워크스루·인스펙션·정적 분석</td></tr>
+<tr><td>검증 기준</td><td>기대 결과와 실제 결과 비교</td><td>표준·규칙·명세 준수 여부</td></tr>
+<tr><td>결함 유형</td><td>런타임 오류, 기능 오류, 성능 저하</td><td>논리 오류, 코딩 규칙 위반, 명세 누락</td></tr>
+<tr><td>테스트 데이터</td><td>실행을 위한 입력 데이터 필요</td><td>실행용 입력 데이터 불필요</td></tr>
+<tr><td>테스트 환경</td><td>실행환경 및 테스트 환경 필요</td><td>문서·소스코드 및 분석 환경</td></tr>
+<tr><td>주요 지표</td><td>테스트 통과율, 코드 커버리지</td><td>순환 복잡도, 결함 밀도, 코드 중복률</td></tr>
+<tr><td>보안 테스트</td><td>DAST(동적 보안 약점 분석)</td><td>SAST(정적 보안 약점 분석)</td></tr>
+<tr><td>대표 도구</td><td>JUnit, Selenium, JMeter</td><td>SonarQube, PMD, Coverity</td></tr>
+<tr><td>장점</td><td>실제 실행 환경의 오류 탐지</td><td>결함 조기 발견 및 수정 비용 절감</td></tr>
+<tr><td>단점</td><td>테스트 환경 구축 및 수행 비용 발생</td><td>실제 실행 시 발생하는 오류 탐지 한계</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 화이트박스는 <strong>코드 커버리지 확보</strong>가 목적이지만, 100% 커버리지가 결함 부재를 보장하지 않으며 명세 누락 결함은 블랙박스로 보완 필요.</li>
+<li><strong>테스트 유형: </strong><div class="table-scroll"><table>
+<tr><th>항목</th><th>명세 기반</th><th>구조 기반</th><th>경험 기반</th></tr>
+<tr><td><strong>근거</strong></td><td>요구사항·명세서</td><td>내부 코드·구조</td><td>테스터 경험·직관</td></tr>
+<tr><td><strong>대표 기법</strong></td><td>동등분할·경계값·상태전이</td><td>구문·결정·조건 커버리지</td><td>탐색적 테스트·오류 추정</td></tr>
+<tr><td><strong>특징</strong></td><td>기능 검증 중심</td><td>코드 실행 경로 검증</td><td>문서화되지 않은 결함 발견</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트</strong>: 동적 테스트는 <strong>실제 환경에서의 동작 검증</strong>이 목적으로, 정적 테스트와 상호 보완적이며 초기 정적 테스트로 기본 결함 제거 후 동적 테스트 효율이 향상됨.</li>
 </ul>
 
 </body>

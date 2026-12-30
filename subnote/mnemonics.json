@@ -950,7 +950,13 @@
   {
     "domain": "SW",
     "fname": "sw",
-    "topic": "[하위] 3-5. 클린 아키텍처 (Clean Architecture)",
+    "topic": "[하위] 3-5. EDA (Event Driven Architecture)",
+    "mnemonic": "<프브컨스>"
+  },
+  {
+    "domain": "SW",
+    "fname": "sw",
+    "topic": "4. 클린 아키텍처 (Clean Architecture)",
     "mnemonic": "<엔유인프>"
   },
   {
@@ -1916,6 +1922,12 @@
   {
     "domain": "DS",
     "fname": "ds",
+    "topic": "2. 데이터 가치평가 (Data Valuation)",
+    "mnemonic": "<증데/역재대시>"
+  },
+  {
+    "domain": "DS",
+    "fname": "ds",
     "topic": "4. 메타버스 (Metaverse)",
     "mnemonic": "<증라거가>"
   },
@@ -1930,12 +1942,6 @@
     "fname": "ds",
     "topic": "[하위] 4-1. 메타버스 윤리원칙",
     "mnemonic": "<진자호사 공개포책>"
-  },
-  {
-    "domain": "DS",
-    "fname": "ds",
-    "topic": "1. EDA (Event Driven Architecture)",
-    "mnemonic": "<프브컨스>"
   },
   {
     "domain": "DS",

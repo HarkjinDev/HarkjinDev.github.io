@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 1-5. REST API (REpresentational State Transfer API)</title>
+  <title>2. 반응형 웹 디자인 (RWD, Responsive Web Design)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,21 +15,32 @@
   </style>
 </head>
 <body>
-<h4>[하위] 1-5. REST API (REpresentational State Transfer API)</h4>
+<h4>2. 반응형 웹 디자인 (RWD, Responsive Web Design)</h4>
 <ul>
-<li><strong>정의</strong>: 자원을 URI로 식별하고 HTTP 메서드로 CRUD 연산을 수행하는 REST 아키텍처 기반 HTTP API</li>
-<li><strong>키워드</strong>: HTTP 메서드(GET/POST/PUT/DELETE/PATCH), 상태코드, URI 설계, JSON</li>
+<li><strong>정의</strong>: 단일 HTML 코드베이스로 다양한 화면 크기에 최적화된 레이아웃을 자동 제공하는 웹 디자인 방식</li>
+<li><strong>키워드</strong>: 미디어 쿼리(Media Query), 유동형 그리드, 유동 이미지, 뷰포트(Viewport), 웹접근성(WA)</li>
 <li><strong>분류</strong>: API/웹 기술</li>
-<li><strong>HTTP 메서드와 CRUD 매핑</strong>:<div class="table-scroll"><table>
-<tr><th>HTTP 메서드</th><th>CRUD</th><th>특성</th><th>예시</th></tr>
-<tr><td>GET</td><td>Read</td><td>안전·멱등</td><td>GET /users/1</td></tr>
-<tr><td>POST</td><td>Create</td><td>비멱등</td><td>POST /users</td></tr>
-<tr><td>PUT</td><td>Update (전체)</td><td>멱등</td><td>PUT /users/1</td></tr>
-<tr><td>PATCH</td><td>Update (부분)</td><td>비멱등</td><td>PATCH /users/1</td></tr>
-<tr><td>DELETE</td><td>Delete</td><td>멱등</td><td>DELETE /users/1</td></tr>
+<li><strong>RWD 핵심 기술</strong>:<div class="table-scroll"><table>
+<tr><th>기술</th><th>설명</th></tr>
+<tr><td><strong>미디어 쿼리</strong></td><td>브레이크포인트별 CSS 적용 (<code>@media screen and (max-width: 768px)</code>)</td></tr>
+<tr><td><strong>유동형 그리드</strong></td><td>고정 픽셀 대신 % 단위 레이아웃</td></tr>
+<tr><td><strong>유동 이미지</strong></td><td><code>max-width: 100%</code>로 이미지 자동 조절</td></tr>
+<tr><td><strong>뷰포트 메타태그</strong></td><td>모바일 브라우저 렌더링 너비 지정</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: 실무에서는 Level 2가 일반적이며, <strong>멱등성(Idempotency)</strong>이 API 신뢰성의 핵심으로 PUT·DELETE는 반복 호출 시 동일 결과를 보장해야 함.</li>
+<li><strong>RWD vs 적응형 웹(AWD) 비교</strong>:<div class="table-scroll"><table>
+<tr><th>구분</th><th>RWD</th><th>AWD</th></tr>
+<tr><td>방식</td><td>CSS로 유동적 조절</td><td>기기별 별도 레이아웃</td></tr>
+<tr><td>코드베이스</td><td>단일</td><td>다중</td></tr>
+<tr><td>서버 감지</td><td>불필요</td><td>필요 (User-Agent)</td></tr>
+<tr><td>유지보수</td><td>쉬움</td><td>복잡</td></tr>
+</table></div>
+</li>
+<li><strong>웹 접근성(WA, Web Content Accessibility): WCAG 2.0 표준</strong><ul>
+<li>인식(Perceivable) 용이성, 운용(Parable) 용이성, 이해(Understand) 용이성, 견고성(Robust)</li>
+</ul>
+</li>
+<li><strong>인사이트</strong>: RWD는 <strong>“모바일 퍼스트(Mobile First)”</strong> 전략과 결합 시 효과적이며, 구글의 모바일 친화성 검색 순위 반영으로 SEO와도 직결됨.</li>
 </ul>
 
 </body>

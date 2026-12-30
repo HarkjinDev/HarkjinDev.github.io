@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 1-6. API Gateway</title>
+  <title>3. 웹 성능 최적화 (Web Performance Optimization)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,23 +15,38 @@
   </style>
 </head>
 <body>
-<h4>[하위] 1-6. API Gateway</h4>
+<h4>3. 웹 성능 최적화 (Web Performance Optimization)</h4>
 <ul>
-<li><strong>정의</strong>: 클라이언트 요청을 단일진입점에서 받아 라우팅·인증·변환을 처리하는 미들웨어</li>
-<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>단일 진입점, 공통 횡단 관심사</strong></u></span>, 라우팅, Rate Limiting, 인증/인가, 로드밸런싱, MSA, BFF 패턴</li>
+<li><strong>정의</strong>: 웹 페이지의 로딩 속도와 사용자 체감 성능을 개선하기 위한 기술적 전략과 기법의 총칭</li>
+<li><strong>키워드</strong>: LCP, FID, CLS, CDN, WebP 변환, 레이지 로딩, 코드 분할, CDN, 캐싱, SEO, 압축, 트리 쉐이킹</li>
 <li><strong>분류</strong>: API/웹 기술</li>
-<li><strong>API Gateway 주요 기능</strong>:<div class="table-scroll"><table>
-<tr><th>기능</th><th>설명</th></tr>
-<tr><td>라우팅</td><td>요청 URL·메서드 기반 서비스 라우팅</td></tr>
-<tr><td>인증/인가</td><td>JWT·OAuth2 토큰 검증</td></tr>
-<tr><td>Rate Limiting</td><td>호출 횟수 제한으로 서비스 보호</td></tr>
-<tr><td>로드밸런싱</td><td>트래픽 분산</td></tr>
-<tr><td>프로토콜 변환</td><td>REST↔︎SOAP, HTTP↔︎gRPC</td></tr>
-<tr><td>로깅/모니터링</td><td>API 호출 추적·분석</td></tr>
-<tr><td>캐싱</td><td>응답 캐시로 백엔드 부하 감소</td></tr>
+<li><strong>Core Web Vitals (Google 핵심 지표)</strong>:<div class="table-scroll"><table>
+<tr><th><strong>지표</strong></th><th><strong>의미</strong></th><th><strong>기준</strong></th></tr>
+<tr><td><strong>LCP (Largest Contentful Paint)</strong></td><td>주요 콘텐츠 렌더링 시간</td><td>2.5초 이하</td></tr>
+<tr><td><strong>FID (First Input Delay)</strong></td><td>첫 사용자 입력 응답 시간</td><td>100ms 이하</td></tr>
+<tr><td><strong>CLS (Cumulative Layout Shift)</strong></td><td>레이아웃 시각적 안정성</td><td>0.1 이하</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: API Gateway는 MSA에서 <strong>“공통 횡단 관심사(인증·로깅·제한)”를 집중 처리</strong>하여 개별 서비스의 복잡성을 줄이는 필수 인프라이며, Kong·AWS API Gateway·Nginx가 대표적.</li>
+<li><strong>주요 최적화 기법</strong>:<div class="table-scroll"><table>
+<tr><th><strong>구분</strong></th><th><strong>항목</strong></th><th><strong>설명</strong></th><th><strong>핵심</strong></th></tr>
+<tr><td><strong>이미지 최적화</strong></td><td><strong>WebP 변환</strong></td><td>고효율 포맷으로 용량 축소</td><td>용량 절감</td></tr>
+<tr><td></td><td><strong>레이지 로딩</strong></td><td>시각적 영역만 우선 로드</td><td>지연 로딩</td></tr>
+<tr><td><strong>코드 최적화</strong></td><td><strong>코드 분할</strong></td><td>필요 시점에 필요 코드 로드</td><td>모듈 최적화</td></tr>
+<tr><td><strong>전송 최적화</strong></td><td><strong>CDN 활용</strong></td><td>근접 서버에서 콘텐츠 제공</td><td>전송 속도↑</td></tr>
+<tr><td><strong>캐싱 전략</strong></td><td><strong>HTTP 캐싱</strong></td><td>브라우저에 자원 임시 저장</td><td>재사용성</td></tr>
+<tr><td></td><td><strong>서비스 워커</strong></td><td>오프라인 지원 및 캐싱 제어</td><td>PWA 구현</td></tr>
+<tr><td><strong>번들링·압축</strong></td><td><strong>Gzip/Brotli</strong></td><td>파일 압축으로 전송량 감소</td><td>전송량 최소화</td></tr>
+<tr><td></td><td><strong>트리 쉐이킹</strong></td><td>미사용 코드 자동 제거</td><td>코드 경량화</td></tr>
+</table></div>
+</li>
+<li><strong>SEO(Search Engine Optimization, 검색 엔진 최적화): </strong>웹사이트가 <strong>광고가 아닌 일반 검색 결과(Organic Search) 상단</strong>에 노출되도록 관리하는 모든 기술적, 전략적 활동을 의미<div class="table-scroll"><table>
+<tr><th><strong>영역</strong></th><th><strong>핵심 활동</strong></th><th><strong>비유</strong></th></tr>
+<tr><td><strong>기술적 SEO (Technical)</strong></td><td>사이트 속도 최적화, 모바일 대응, 보안(HTTPS)</td><td><strong>식당의 쾌적한 시설/서비스</strong></td></tr>
+<tr><td><strong>콘텐츠 SEO (On-Page)</strong></td><td>고품질 정보 제공, 키워드 배치, 제목 태그 최적화</td><td><strong>메뉴의 맛과 영양가</strong></td></tr>
+<tr><td><strong>오프페이지 SEO (Off-Page)</strong></td><td>외부 사이트로부터의 인용(백링크), 브랜드 언급</td><td><strong>단골 손님의 입소문과 추천</strong></td></tr>
+</table></div>
+</li>
+<li><strong>인사이트</strong>: 웹 성능은 <strong>사용자 이탈률과 전환율에 직접 영향</strong>을 미치며, Google의 Core Web Vitals가 검색 순위 알고리즘에 반영되어 SEO와 성능 최적화가 연계된 전략 필요.</li>
 </ul>
 
 </body>

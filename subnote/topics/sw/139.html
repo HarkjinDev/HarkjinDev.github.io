@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4.오픈소스 컴플라이언스 (Open Source Compliance)</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* iframe 내부 여백 및 반응형 보정 */
+    body { margin: 0; padding: 20px 24px 40px; box-sizing: border-box; }
+    img  { max-width: 100% !important; height: auto !important; }
+    /* table display:block 금지 — style.css 값 덮어쓰기 방지 */
+    table { display: table !important; width: max-content; min-width: 100%; }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  </style>
+</head>
+<body>
+<h4>4. <strong>오픈소스 컴플라이언스 (Open Source Compliance)</strong></h4>
+<ul>
+<li><strong>정의:</strong> 오픈소스 사용에 따른 라이선스 의무와 법적 요건 준수 체계</li>
+<li><strong>키워드:</strong> ISO/IEC 5230, OpenChain, 라이선스 준수, 카피레프트, SCA, SBOM</li>
+<li><strong>분류</strong>: 오픈소스</li>
+<li><strong>리드문:</strong> 오픈소스 활용의 법적 위험 통제와 SW 공급망 신뢰성 확보, 오픈소스 컴플라이언스의 개념</li>
+<li><strong>오픈소스 컴플라이언스 필요성:</strong><div class="table-scroll"><table>
+<tr><th><strong>구분</strong></th><th><strong>항목</strong></th><th><strong>주요 내용</strong></th><th><strong>핵심</strong></th></tr>
+<tr><td>법적</td><td>저작권 침해 예방</td><td>라이선스 의무 위반에 따른 법적 분쟁 방지</td><td>법적위험 예방</td></tr>
+<tr><td></td><td>지식재산권 보호</td><td>독점 소스코드의 의도하지 않은 공개 의무 방지</td><td>지식재산 보호</td></tr>
+<tr><td>기술적</td><td>라이선스 호환성</td><td>오픈소스 결합에 따른 라이선스 간 충돌 방지</td><td>호환성 확보</td></tr>
+<tr><td></td><td>공급망 가시성</td><td>직접·전이 의존성 및 구성요소 출처 추적</td><td>구성요소 추적</td></tr>
+<tr><td>경영적</td><td>사업 연속성 확보</td><td>라이선스 위반에 따른 제품 배포 중단 예방</td><td>사업위험 최소화</td></tr>
+<tr><td></td><td>대외 신뢰성 확보</td><td>고객사·공급사의 오픈소스 준수 요구 대응</td><td>기업신뢰 향상</td></tr>
+</table></div>
+</li>
+<li><strong>오픈소스 컴플라이언스 핵심 구성요소:</strong><div class="table-scroll"><table>
+<tr><th><strong>구분</strong></th><th><strong>항목</strong></th><th><strong>주요 내용</strong></th><th><strong>핵심</strong></th></tr>
+<tr><td>관리적</td><td>OSPO</td><td>오픈소스 정책 수립 및 활용을 총괄하는 전담 조직</td><td>전담조직 운영</td></tr>
+<tr><td></td><td>라이선스 정책</td><td>허용·조건부 허용·금지 라이선스 기준 수립</td><td>사용기준 수립</td></tr>
+<tr><td></td><td>교육 및 감사</td><td>개발자 교육 및 라이선스 준수 여부 정기 점검</td><td>준수역량 강화</td></tr>
+<tr><td>기술적</td><td>SCA(SW 구성 분석)</td><td>소스코드·패키지의 라이선스 및 의존성 자동 분석</td><td>구성요소 식별</td></tr>
+<tr><td></td><td>SBOM(SW 자재명세서)</td><td>SW 구성요소, 버전, 공급자, 의존성 목록 관리</td><td>공급망 가시성</td></tr>
+<tr><td></td><td>SPDX</td><td>라이선스 식별 및 SW 구성정보 교환 표준</td><td>명세정보 표준화</td></tr>
+<tr><td></td><td>CI/CD 연계</td><td>빌드·배포 단계에서 정책 위반 자동 탐지 및 차단</td><td>준수검증 자동화</td></tr>
+<tr><td>법적</td><td>라이선스 검토</td><td>결합 방식, 배포 형태, 라이선스 호환성 검토</td><td>법적의무 식별</td></tr>
+<tr><td></td><td>고지문(Notice)</td><td>저작권자, 라이선스 전문, 고지 의무사항 제공</td><td>고지의무 이행</td></tr>
+<tr><td></td><td>소스코드 제공</td><td>라이선스별 공개 범위 및 제공 방식 준수</td><td>공개의무 이행</td></tr>
+</table></div>
+</li>
+<li><strong>오픈소스 컴플라이언스 관련 표준:</strong><div class="table-scroll"><table>
+<tr><th><strong>표준</strong></th><th><strong>명칭</strong></th><th><strong>주요 내용</strong></th></tr>
+<tr><td>ISO/IEC 5230</td><td>OpenChain License Compliance</td><td>오픈소스 라이선스 준수 관리체계</td></tr>
+<tr><td>ISO/IEC 18974</td><td>OpenChain Security Assurance</td><td>오픈소스 보안 보증 관리체계</td></tr>
+<tr><td>ISO/IEC 5962</td><td>SPDX</td><td>SW 구성요소 및 라이선스 정보 교환</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트:</strong> CI/CD 파이프라인에 SCA와 SBOM 생성을 연계하여 라이선스 위반을 조기에 차단하고, AI 생성 코드의 출처 및 라이선스 추적까지 관리 범위 확대 필요.</li>
+</ul>
+<hr/>
+</body>
+</html>
+</body>
+</html>

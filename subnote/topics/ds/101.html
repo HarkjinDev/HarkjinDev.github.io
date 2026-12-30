@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>1. EDA (Event Driven Architecture)</title>
+  <title>[하위] 1-2. 지오패트리에이션 (Geopatriation)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,34 +15,31 @@
   </style>
 </head>
 <body>
-<h4>1. EDA (Event Driven Architecture)</h4>
+<h4>[하위] 1-2. 지오패트리에이션 (Geopatriation)</h4>
 <ul>
-<li><strong>정의</strong>: 시스템의 상태 변화를 이벤트로 표현하고, 이벤트의 생산·전달·소비를 기반으로 서비스 간 비동기 통신을 구성하는 아키텍처 패턴</li>
-<li><strong>키워드</strong>: 이벤트(Event), 프로듀서(Producer), 컨슈머(Consumer), 이벤트 브로커, 비동기, 느슨한 결합, Kafka, CQRS, 이벤트 소싱</li>
-<li><strong>분류</strong>: 미들웨어/아키텍처</li>
-<li><strong>EDA 핵심 구성 요소</strong>: <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;프브컨스&gt;</strong></span><div class="table-scroll"><table>
-<tr><th>구성 요소</th><th>역할</th></tr>
-<tr><td><strong>이벤트 프로듀서</strong></td><td>상태 변화 시 이벤트 생성·발행</td></tr>
-<tr><td><strong>이벤트 브로커</strong></td><td>이벤트 수신·저장·라우팅 (Kafka, RabbitMQ)</td></tr>
-<tr><td><strong>이벤트 컨슈머</strong></td><td>이벤트 구독·처리</td></tr>
-<tr><td><strong>이벤트 스토어</strong></td><td>이벤트 영속적 저장 (이벤트 소싱 시)</td></tr>
+<li><strong>정의:</strong> 글로벌 클라우드에서 자국·역내 소버린 인프라로 데이터/애플리케이션/워크로드를 이전하는 지정학적 전략</li>
+<li><strong>키워드:</strong> Geopolitical+Repatriation, 소버린클라우드, 데이터주권, 클라우드리쇼어링</li>
+<li><strong>분류:</strong> 신기술/동향</li>
+<li><strong>핵심 개념 — 통제권(Control) 문제:</strong><div class="table-scroll"><table>
+<tr><th>항목</th><th>설명</th><th>핵심</th></tr>
+<tr><td>관할권 종속</td><td>데이터·앱이 타국에서 운영되면 해당국 법체계 적용</td><td>외국 법 적용</td></tr>
+<tr><td>접근·감사 영향</td><td>데이터 접근·감사·제한 방식이 소재국 법에 좌우</td><td>통제권 상실</td></tr>
+<tr><td>규제 대응력</td><td>규제 변화 시 신속 대응 어려움</td><td>대응 지연</td></tr>
+<tr><td>이전 목적</td><td>성능·비용이 아닌 지정학적 불확실성 해소가 목적</td><td>지정학 리스크 회피</td></tr>
 </table></div>
 </li>
-<li><strong>EDA 패턴 유형</strong>:<div class="table-scroll"><table>
-<tr><th>패턴</th><th>설명</th></tr>
-<tr><td>Pub/Sub</td><td>주제(Topic) 기반 다중 컨슈머 구독</td></tr>
-<tr><td>Event Streaming</td><td>이벤트 스트림 순서 보장·재처리 (Kafka)</td></tr>
-<tr><td>Event Sourcing</td><td>상태 변화를 이벤트 시퀀스로 저장</td></tr>
-<tr><td>CQRS + EDA</td><td>커맨드 이벤트로 읽기·쓰기 모델 동기화</td></tr>
+<li><strong>구성요소·기술요소:</strong><div class="table-scroll"><table>
+<tr><th>구분</th><th>구성요소</th><th>핵심 기술</th></tr>
+<tr><td><strong>인프라 전략</strong></td><td>소버린 클라우드</td><td>자국 관할권 내 운영</td></tr>
+<tr><td></td><td>리저널 클라우드</td><td>인접지역 데이터 존치</td></tr>
+<tr><td></td><td>온프레미스</td><td>완전 자체 통제</td></tr>
+<tr><td></td><td>기밀 컴퓨팅(TEE)</td><td>인프라 소유자도 접근 불가하게 격리</td></tr>
+<tr><td><strong>데이터 통제</strong></td><td>데이터 국경</td><td>데이터 흐름 최소화</td></tr>
+<tr><td></td><td>암호화 키관리(BYOK/HYOK)</td><td>키 주권 확보</td></tr>
+<tr><td><strong>하이브리드 운영</strong></td><td>멀티/하이브리드 클라우드</td><td>혁신성과 주권 병행</td></tr>
 </table></div>
 </li>
-<li><strong>EDA 장단점</strong>:<div class="table-scroll"><table>
-<tr><th>구분</th><th>내용</th></tr>
-<tr><td>장점</td><td>서비스 간 느슨한 결합, 확장성, 비동기 처리</td></tr>
-<tr><td>단점</td><td>이벤트 순서·중복 처리, 분산 추적 복잡, 최종 일관성</td></tr>
-</table></div>
-</li>
-<li><strong>인사이트</strong>: EDA는 <strong>MSA와 자연스럽게 결합</strong>되어 서비스 간 직접 호출을 이벤트 기반 비동기로 대체하며, <strong>최종 일관성(Eventual Consistency)</strong>을 수용하는 설계 철학이 필수 전제.</li>
+<li><strong>인사이트:</strong> 지오패트리에이션은 비용 절감이 목적이던 기존 클라우드 회귀와 달리, 지정학적 리스크와 데이터 주권 확보를 위한 전략적 선택으로 2026년 이후 급속히 확산될 전망</li>
 </ul>
 
 </body>

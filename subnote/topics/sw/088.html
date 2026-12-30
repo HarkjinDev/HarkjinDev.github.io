@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>6. 테스트 커버리지 (Test Coverage)</title>
+  <title>[하위] 5-1. 테스트 스텁 (Test Stub)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,22 +15,27 @@
   </style>
 </head>
 <body>
-<h4>6. 테스트 커버리지 (Test Coverage)</h4>
+<h4>[하위] 5-1. 테스트 스텁 (Test Stub)</h4>
 <ul>
-<li><strong>정의</strong>: 테스트가 소프트웨어의 얼마나 많은 부분을 실행하였는지를 나타내는 정량적 척도</li>
-<li><strong>키워드</strong>: 구문·결정·조건·경로 커버리지, MC/DC, 커버리지 측정 도구, 품질 지표</li>
+<li><strong>정의</strong>: 하향식 통합 테스트 시 아직 개발되지 않은 하위 모듈을 대체하여 최소한의 응답을 반환하는 임시 모듈</li>
+<li><strong>키워드</strong>: 하향식 통합, 더미 응답, 하위 모듈 대체, 테스트 더블</li>
 <li><strong>분류</strong>: 테스트</li>
-<li><strong>커버리지 강도 (낮음 → 높음)</strong>:  <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;구결조/결조/변조결/경&gt;</strong></span><div class="table-scroll"><table>
-<tr><th>강도</th><th>유형</th><th>설명</th><th>충족 조건</th></tr>
-<tr><td>낮음</td><td><strong>구문 커버리지 (Statement)</strong></td><td>모든 문장 실행</td><td>모든 라인 1회 이상 실행</td></tr>
-<tr><td>↓</td><td><strong>결정 커버리지 (Decision/Branch)</strong></td><td>모든 분기 T/F</td><td>각 분기 결과 모두 실행</td></tr>
-<tr><td>↓</td><td><strong>조건 커버리지 (Condition)</strong></td><td>개별 조건 T/F</td><td>각 조건 독립적 T/F</td></tr>
-<tr><td>↓</td><td><strong>결정/조건 커버리지</strong></td><td>결정+조건 동시</td><td>결정·조건 모두 충족</td></tr>
-<tr><td>↓</td><td><strong>변경 조건/결정 (MC/DC)</strong></td><td>각 조건이 독립적 결정 영향</td><td>항공·의료 소프트웨어 표준</td></tr>
-<tr><td>높음</td><td><strong>경로 커버리지 (Path)</strong></td><td>모든 경로 실행</td><td>실현 불가능한 경우 많음</td></tr>
+<li><strong>스텁 vs 드라이버 비교</strong>: <span style="background:#ddebf1;border-radius:3px;padding:1px 3px"><strong>&lt;스하/드상&gt;</strong></span><div class="table-scroll"><table>
+<tr><th>비교</th><th>스텁(Stub)</th><th>드라이버(Driver)</th></tr>
+<tr><td>개념</td><td>미구현 하위 모듈을 대체하는 임시 모듈</td><td>미구현 상위 모듈을 대체하는 임시 모듈</td></tr>
+<tr><td>대체 대상</td><td>하위 모듈(피호출자)</td><td>상위 모듈(호출자)</td></tr>
+<tr><td>사용 방향</td><td>하향식(Top-Down) 통합</td><td>상향식(Bottom-Up) 통합</td></tr>
+<tr><td>주요 역할</td><td>호출에 대한 모의 응답 반환</td><td>테스트 대상 모듈 호출 및 결과 확인</td></tr>
+<tr><td>호출 관계</td><td>테스트 대상이 스텁을 호출</td><td>드라이버가 테스트 대상을 호출</td></tr>
+<tr><td>데이터 처리</td><td>사전 정의된 결과값 반환</td><td>테스트 입력값 전달 및 출력값 수집</td></tr>
+<tr><td>검증 대상</td><td>상위 모듈의 제어·처리 로직</td><td>하위 모듈의 기능·처리 로직</td></tr>
+<tr><td>구현 시점</td><td>하위 모듈 개발 전</td><td>상위 모듈 개발 전</td></tr>
+<tr><td>장점</td><td>상위 제어 구조 조기 검증</td><td>하위 핵심 기능 조기 검증</td></tr>
+<tr><td>단점</td><td>실제 하위 모듈 동작 재현 한계</td><td>실제 상위 모듈 호출 환경 재현 한계</td></tr>
+<tr><td>적용 사례</td><td>미구현 결제 API의 승인 결과 반환</td><td>결제 처리 모듈에 테스트 데이터 입력</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: <strong>MC/DC(Modified Condition/Decision Coverage)</strong>는 DO-178B(항공)·IEC 61508(기능안전) 등 고신뢰성 시스템의 인증 기준으로, 일반 커버리지보다 높은 결함 발견력.</li>
+<li><strong>인사이트</strong>: 스텁은 <strong>Mock·Fake 등 테스트 더블(Test Double)의 일종</strong>으로, 단위 테스트에서도 외부 의존성(DB·API) 격리에 활용되며 Mock은 스텁과 달리 호출 검증 기능 포함.</li>
 </ul>
 
 </body>

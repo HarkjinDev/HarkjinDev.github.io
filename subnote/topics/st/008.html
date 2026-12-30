@@ -40,12 +40,16 @@
 </table></div>
 </li>
 <li><strong>이상치 vs 노이즈 비교표:</strong><div class="table-scroll"><table>
-<tr><th><strong>비교 항목</strong></th><th><strong>이상치 (Outlier)</strong></th><th><strong>노이즈 (Noise)</strong></th></tr>
+<tr><th>비교항목</th><th>이상치(Outlier)</th><th>노이즈(Noise)</th></tr>
 <tr><td>개념</td><td>드물게 나타나는 값</td><td>무작위 발생 오류</td></tr>
-<tr><td><strong>원인</strong></td><td>희귀 현상 또는 실수</td><td>시스템 및 환경 오차</td></tr>
-<tr><td><strong>가치</strong></td><td>새로운 정보 포함</td><td>분석 방해 요소</td></tr>
-<tr><td><strong>처리</strong></td><td>원인 파악 후 분석</td><td>필터링 및 제거</td></tr>
-<tr><td><strong>핵심</strong></td><td>발견할 주요 신호</td><td>제거할 단순 잡음</td></tr>
+<tr><td>발생 원인</td><td>희귀 현상, 비정상 행위, 측정 실수</td><td>센서 오차, 시스템 오류, 환경 간섭</td></tr>
+<tr><td>데이터 분포</td><td>정상 데이터 분포에서 이탈</td><td>데이터 전반에 불규칙하게 분포 가능</td></tr>
+<tr><td>정보 가치</td><td>새로운 정보 및 유의미한 패턴 포함 가능</td><td>분석 목적과 무관한 정보</td></tr>
+<tr><td>분석 영향</td><td>평균·분산 왜곡, 모델 편향 유발</td><td>신호 품질 저하, 모델 과적합 유발</td></tr>
+<tr><td>탐지 기법</td><td>IQR, Z-Score, LOF, Isolation Forest</td><td>주파수 분석, 잔차 분석, SNR 분석</td></tr>
+<tr><td>처리 기법</td><td>원인 분석 후 유지·제거·대체</td><td>이동평균, 평활화, 필터링</td></tr>
+<tr><td>대표 사례</td><td>이상 금융거래, 비정상 네트워크 트래픽</td><td>센서 측정 잡음, 통신 신호 간섭</td></tr>
+<tr><td>핵심</td><td><strong>분석 가치 판단 대상</strong></td><td><strong>불필요한 변동 저감</strong></td></tr>
 </table></div>
 </li>
 <li><strong>인사이트</strong>: 아웃라이어는 의미 있는 정보를 가질 수 있으나, 노이즈는 무작위 오차. 제거 전 원인 파악이 선행되어야 한다.</li>

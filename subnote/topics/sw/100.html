@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>17. 사용자 테스트(User & Acceptance Test)</title>
+  <title>15. 사용성 테스트(UT, Usability Testing)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,58 +15,45 @@
   </style>
 </head>
 <body>
-<h4>17. 사용자 테스트(User &amp; Acceptance Test)</h4>
+<h4>15. 사용성 테스트(UT, Usability Testing)</h4>
 <ul>
-<li><strong>정의:</strong> 시스템이 사전 정의된 인수 조건을 만족하는지 확인하고, 사용자가 시스템을 인수할지 결정할 수 있도록 비즈니스 프로세스 관점에서 수행하는 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>최종 단계의 테스팅</strong></u></span></li>
-<li><strong>키워드:</strong> <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>인수 조건 만족</strong></u></span>, 비즈니스 적절성, 확신(Confidence) 확보, 배포 가능성 평가, 준수성 확인</li>
-<li><strong>분류:</strong> 테스트</li>
-<li><strong>주요 특징:</strong><ul>
-<li><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>검증 목적</strong></u></span><strong>:</strong> 결함 발견보다 배포 및 사용 가능 여부에 대한 확신을 얻는 것이 핵심임</li>
-<li><strong>수행 주체:</strong> 비즈니스 프로세스를 가장 잘 이해하는 실제 사용자 및 고객이 주도함</li>
-<li><strong>평가 범위:</strong> 기능적 요구사항 외에 계약 준수, 운영 안정성, 법적 규제 등을 종합 검토함</li>
-</ul>
-</li>
-<li><strong>알파테스트 vs 베타테스트 비교: </strong><div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>알파 테스트 (Alpha Test)</strong></th><th><strong>베타 테스트 (Beta Test)</strong></th></tr>
-<tr><td><strong>정의</strong></td><td>선택된 사용자에 의해 개발 환경에서 수행되는 테스트</td><td>실 환경에서 사용자 혹은 잠재 고객에 의해 수행되는 테스트</td></tr>
-<tr><td><strong>별칭</strong></td><td>공장 인수 테스팅 
-(Factory Acceptance Testing)</td><td>사이트 인수 테스팅 
-(Site Acceptance Testing)</td></tr>
-<tr><td><strong>환경</strong></td><td>개발자 조직 내 개발 환경</td><td>실제 사용자 운영 환경</td></tr>
-<tr><td><strong>목표</strong></td><td>결함 발견, 부하 검사, SW 신뢰도 향상</td><td>제품 평가, 사용자 실제 조건에서의 테스트</td></tr>
-<tr><td><strong>시점</strong></td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>시스템 테스트 이후</strong></u></span> (제품 70~90% 완료)</td><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>알파 테스트 후 </strong></u></span>(제품 90~95% 완료)</td></tr>
-<tr><td><strong>참가자</strong></td><td>개발자, 테스터, 고객 또는 최종 사용자</td><td>고객 또는 최종 사용자 (개발자 부재)</td></tr>
-<tr><td><strong>기간</strong></td><td>1~2주 (테스트 주기 다수 수행)</td><td>4~6주 (피드백/제안에 따라 조율)</td></tr>
+<li><strong>정의: </strong>사용자가 제품을 직접 사용해 보면서 직관성, 학습 용이성, 효율성 등을 측정하고, 사용 과정의 문제점을 파악하여 UX 품질을 개선하는 테스트 기법</li>
+<li><strong>키워드: </strong>UI/UX, 페이퍼 목업, 카드 소팅, 생각소리내기(Thinking Aloud), 스크린 목업</li>
+<li><strong>분류: </strong>테스트</li>
+<li><strong>프로세스:</strong><div class="table-scroll"><table>
+<tr><th><strong>단계</strong></th><th><strong>주요 활동 내용</strong></th><th><strong>산출물</strong></th></tr>
+<tr><td><strong>Planning</strong></td><td>평가 목적 분석, 사용자 집단 정의, 태스크 분석</td><td>사용성 테스트 계획서</td></tr>
+<tr><td><strong>Design</strong></td><td>테스트 디자인, 참가자 선정, 과업 선정, 질문지 작성</td><td>사용성 테스트 설계서</td></tr>
+<tr><td><strong>Execution</strong></td><td>진행 스크립트 작성, 사전 테스트, 본 테스트 진행</td><td>질적/양적 Raw data</td></tr>
+<tr><td><strong>Report</strong></td><td>결과 분석(3P 분석 등), 보고서 작성, 개선 우선순위 선정</td><td>사용성 테스트 결과 보고서</td></tr>
 </table></div>
 </li>
-<li><strong>인수테스트:</strong><ul>
-<li><strong>정의: </strong>시스템이 인수조건을 만족시키는지, 사용자/고객 또는 다른 인가된 개체가 시스템을 인수할지 결정할 수 있도록 사용자의 필요, 요구, 비즈니스 프로세스를 고려하여 수행하는 테스팅</li>
-<li><strong>목적:</strong> 확신, 배포가능성 평가, 준수성 확인, 고객 피드백</li>
 <li><strong>유형:</strong><div class="table-scroll"><table>
-<tr><th><strong>구분</strong></th><th><strong>유형</strong></th><th><strong>설명</strong></th></tr>
-<tr><td><strong>공식적</strong></td><td><strong>사용자 인수테스트</strong></td><td>비즈니스 사용자가 시스템 사용의 적절성을 최종 확인</td></tr>
-<tr><td></td><td><strong>운영상의 인수테스트</strong></td><td>관리자에 의한 백업/복원, 재난복구, 보안 취약성 점검</td></tr>
-<tr><td></td><td><strong>계약 인수테스트</strong></td><td>맞춤식 개발 SW가 계약상의 인수 조건을 준수하는지 확인</td></tr>
-<tr><td></td><td><strong>규정 인수테스트</strong></td><td>정부 지침, 법률, 안전 규정 등 준수 여부 확인</td></tr>
-<tr><td><strong>비공식적</strong></td><td><strong>알파 테스트</strong></td><td>개발 조직 내에서 선택된 사용자가 수행</td></tr>
-<tr><td></td><td><strong>베타 테스트</strong></td><td>상용화 전 잠재 고객으로부터 피드백을 목적으로 활용</td></tr>
+<tr><th><strong>구분</strong></th><th><strong>시기</strong></th><th><strong>목적</strong></th><th><strong>방법</strong></th></tr>
+<tr><td><strong>탐색 테스트</strong></td><td>초반</td><td>디자인 컨셉 유효성 평가</td><td>페이퍼 목업, 화면 디자인</td></tr>
+<tr><td><strong>평가 테스트</strong></td><td>초중반</td><td>컨셉의 효율성 평가</td><td>정량적 자료, 과업 수행</td></tr>
+<tr><td><strong>확인 테스트</strong></td><td>후반부</td><td>사용성 보증, 표준 부합여부</td><td>실행척도(속도, 정확도), 선호도</td></tr>
+<tr><td><strong>비교 테스트</strong></td><td>초,중,후반</td><td>대안 평가</td><td>인터페이스 스타일, 요소 평가</td></tr>
 </table></div>
 </li>
-<li><strong>인수테스트 프로세스: </strong><div class="table-scroll"><table>
-<tr><th><strong>단계</strong></th><th><strong>활동</strong></th><th><strong>설명</strong></th><th><strong>산출물</strong></th></tr>
-<tr><td><strong>준비</strong></td><td>계획 수립 및 절차 정의</td><td>요구사항 식별 및 테스트 기법/목표 수준 정의</td><td>테스트 시나리오</td></tr>
-<tr><td></td><td>환경 및 데이터 구축</td><td>수행용 HW/SW 구성 및 테스트 데이터 생성/관리</td><td></td></tr>
-<tr><td><strong>수행</strong></td><td>시나리오 기반 수행</td><td>정의된 시나리오에 따른 테스트 실시 및 결과 수집</td><td>테스트 수행 계획서</td></tr>
-<tr><td></td><td>결함 관리 및 재테스트</td><td>발견된 오류 기록, 수정 후 정상 동작 여부 재확인</td><td></td></tr>
-<tr><td><strong>평가</strong></td><td>결과 분석 및 요약</td><td>테스트 결과의 정량적 도출 및 기능별 종합 분석</td><td>테스트 결과 보고서</td></tr>
-<tr><td></td><td>검토 및 최종 승인</td><td>기대 결과 비교를 통한 인수 여부 협상 및 승인</td><td></td></tr>
-<tr><td><strong>모니터링</strong></td><td>데이터 및 자원 분석</td><td>실 운영 데이터 수집 및 시스템 자원 사용량 분석</td><td>시스템 테스트 보고서</td></tr>
-<tr><td></td><td>성능 및 보안 검증</td><td>시스템 성능 부하 분석 및 보안 위반 상태 확인</td><td></td></tr>
+<li><strong>방법: </strong><div class="table-scroll"><table>
+<tr><th>방법</th><th>설명</th><th>핵심</th></tr>
+<tr><td><strong>카드 소팅 (Card Sorting)</strong></td><td>사용자가 메뉴·콘텐츠를 직접 분류</td><td>정보 구조 설계</td></tr>
+<tr><td><strong>페이퍼 목업 (Paper Mock-up)</strong></td><td>종이 프로토타입으로 초기 구조 검증</td><td>저비용 초기 검증</td></tr>
+<tr><td><strong>스크린 목업 (Screen Mock-up)</strong></td><td>실제 화면 유사 프로토타입으로 테스트</td><td>네비게이션 오류 측정</td></tr>
+<tr><td><strong>사고 발화법 (Think Aloud)</strong></td><td>사용 중 생각을 소리 내어 말하게 유도</td><td>내면 행동 파악</td></tr>
+<tr><td><strong>휴리스틱 평가 (Heuristic Evaluation)</strong></td><td>전문가가 10대 원칙 기준으로 평가</td><td>전문가 원칙 검토</td></tr>
+<tr><td><strong>인지적 워크스루 
+(Cognitive Walkthrough)</strong></td><td>전문가가 사용자 관점으로 태스크 수행</td><td>학습 용이성 평가</td></tr>
+<tr><td><strong>아이 트래킹 (Eye Tracking)</strong></td><td>시선 추적으로 주목 영역·패턴 분석</td><td>시선 흐름 분석</td></tr>
+<tr><td><strong>A/B 테스트</strong></td><td>두 버전 비교로 사용성 우위 측정</td><td>버전 비교 검증</td></tr>
+<tr><td><strong>원격 사용성 테스트</strong></td><td>원격 환경에서 실제 사용자 행동 관찰</td><td>비대면 실사용 관찰</td></tr>
+<tr><td><strong>설문·인터뷰</strong></td><td>사용 후 만족도·불편 사항 수집</td><td>정성적 피드백</td></tr>
+<tr><td><strong>태스크 기반 테스트</strong></td><td>특정 과업 수행 후 완료율·시간 측정</td><td>태스크 완료율 측정</td></tr>
+<tr><td><strong>5초 테스트</strong></td><td>화면 5초 노출 후 첫인상·목적 확인</td><td>직관적 인지 측정</td></tr>
 </table></div>
 </li>
-</ul>
-</li>
-<li><strong>인사이트:</strong> 인수테스트는 개발 완료 후 최종 사용자의 신뢰를 확보하는 품질 보증의 마지막 관문으로, 단순 기능 검증을 넘어 운영 안정성과 규정 준수성을 종합적으로 평가하여 비즈니스 가치 실현 여부를 결정짓는 전략적 프로세스임.</li>
+<li><strong>인사이트:</strong> <strong>사용자 경험(UX) 중심의 품질 보증 전략</strong>이 필수적이며, 개발 후반부의 수정 비용을 줄이기 위해 초기에 <strong>카드 소팅 및 페이퍼 목업</strong>을 적극 활용하는 <strong>Shift-Left 테스팅</strong> 구현이 핵심 경쟁력</li>
 </ul>
 
 </body>

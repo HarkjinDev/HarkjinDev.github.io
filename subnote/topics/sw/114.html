@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[하위] 2-2. DevSecOps (Development, Security and Operations)</title>
+  <title>2. DevOps (Development and Operations)</title>
   <link rel="stylesheet" href="style.css">
   <style>
     /* iframe 내부 여백 및 반응형 보정 */
@@ -15,22 +15,28 @@
   </style>
 </head>
 <body>
-<h4>[하위] 2-2. DevSecOps (Development, Security and Operations)</h4>
+<h4>2. DevOps (Development and Operations)</h4>
 <ul>
-<li><strong>정의</strong>: DevOps 파이프라인 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>전 단계에 보안을 내재화</strong></u></span>하여 개발 속도를 저하시키지 않으면서 보안을 지속적으로 확보하는 방법론</li>
-<li><strong>키워드</strong>: <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>Shift Left Security</strong></u></span>, SAST, DAST, SCA, IaC 보안, 보안 게이트, SBOM</li>
+<li><strong>정의</strong>: 개발(Dev)과 운영(Ops)의 경계를 허물고 자동화·협업·지속적 피드백을 통해 소프트웨어를 빠르고 안정적으로 제공하는 문화·방식·도구의 결합</li>
+<li><strong>키워드</strong>: 문화, 자동화, 측정, 공유(CAMS), CI/CD, 인프라 코드화(IaC), 피드백 루프, SRE</li>
 <li><strong>분류</strong>: 형상관리/배포</li>
-<li><strong>DevSecOps 보안 활동 (파이프라인 단계별)</strong>:<div class="table-scroll"><table>
-<tr><th><strong>단계</strong></th><th><strong>보안 활동</strong></th><th><strong>도구 예시</strong></th></tr>
-<tr><td><strong>계획</strong></td><td>위협 모델링, 보안 요구사항 정의</td><td>STRIDE, OWASP</td></tr>
-<tr><td><strong>코드</strong></td><td>시큐어 코딩, SAST (정적 분석)</td><td>SonarQube, Checkmarx</td></tr>
-<tr><td><strong>빌드</strong></td><td>SCA (오픈소스 취약점 분석)</td><td>Snyk, OWASP Dependency-Check</td></tr>
-<tr><td><strong>테스트</strong></td><td>DAST (동적 분석), 퍼징</td><td>OWASP ZAP, Burp Suite</td></tr>
-<tr><td><strong>배포</strong></td><td>IaC 보안 검사, 컨테이너 이미지 스캔</td><td>Trivy, Checkov</td></tr>
-<tr><td><strong>운영</strong></td><td>RASP, 모니터링, 인시던트 대응</td><td>WAF, SIEM</td></tr>
+<li><strong>DevOps 핵심 원칙 (CAMS)</strong>:<div class="table-scroll"><table>
+<tr><th>원칙</th><th>설명</th></tr>
+<tr><td><strong>Culture (문화)</strong></td><td>개발·운영 협업 문화, 공동 책임</td></tr>
+<tr><td><strong>Automation (자동화)</strong></td><td>빌드·테스트·배포 파이프라인 자동화</td></tr>
+<tr><td><strong>Measurement (측정)</strong></td><td>배포 빈도·장애 복구 시간 등 지표 관리</td></tr>
+<tr><td><strong>Sharing (공유)</strong></td><td>지식·도구·책임의 조직 간 공유</td></tr>
 </table></div>
 </li>
-<li><strong>인사이트</strong>: DevSecOps의 핵심은 <strong>“Shift Left”</strong>로 보안을 개발 초기부터 적용하여 취약점 수정 비용을 최소화하는 것이며, SBOM(소프트웨어 구성 명세)이 공급망 보안의 새로운 표준으로 부상.</li>
+<li><strong>DevOps 성과 지표 (DORA Metrics)</strong>:<div class="table-scroll"><table>
+<tr><th>지표</th><th>설명</th></tr>
+<tr><td><strong>배포 빈도 (Deployment Frequency)</strong></td><td>프로덕션 배포 횟수</td></tr>
+<tr><td><strong>변경 리드타임 (Lead Time for Changes)</strong></td><td>코드 커밋 → 프로덕션까지 시간</td></tr>
+<tr><td><strong>변경 실패율 (Change Failure Rate)</strong></td><td>배포 후 장애 발생 비율</td></tr>
+<tr><td><strong>서비스 복구 시간 (MTTR)</strong></td><td>장애 발생 후 복구까지 시간</td></tr>
+</table></div>
+</li>
+<li><strong>인사이트</strong>: DevOps는 도구 도입이 아닌 <span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>조직 문화와 프로세스의 전환</strong></u></span>이 본질이며, DORA Metrics로 엘리트 팀은 일 수회 배포·1시간 미만 복구를 달성함을 시험에 구체적으로 서술.</li>
 </ul>
 
 </body>

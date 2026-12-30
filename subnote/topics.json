@@ -2220,263 +2220,271 @@
       },
       {
         "id": "074",
-        "name": "[하위] 3-5. 클린 아키텍처 (Clean Architecture)"
+        "name": "[하위] 3-5. EDA (Event Driven Architecture)"
       },
       {
         "id": "075",
-        "name": "4. TA (Technical Architect)"
+        "name": "[하위] 3-6. 메시지큐잉 (Message Queuing)"
       },
       {
         "id": "076",
-        "name": "[하위] 4-1. AA (Application Architect)"
+        "name": "4. 클린 아키텍처 (Clean Architecture)"
       },
       {
         "id": "077",
-        "name": "[하위] 4-2. TA vs AA 비교"
+        "name": "5. TA (Technical Architect)"
       },
       {
         "id": "078",
+        "name": "[하위] 5-1. AA (Application Architect)"
+      },
+      {
+        "id": "079",
+        "name": "[하위] 5-2. TA vs AA 비교"
+      },
+      {
+        "id": "080",
         "name": "[Part 7]. 테스트(Test)",
         "random": false
       },
       {
-        "id": "079",
+        "id": "081",
         "name": "1. 소프트웨어 테스트 원리"
       },
       {
-        "id": "080",
+        "id": "082",
         "name": "[하위] 1-1. V-Model"
       },
       {
-        "id": "081",
+        "id": "083",
         "name": "2. 동적 테스트 (Dynamic Test)"
       },
       {
-        "id": "082",
+        "id": "084",
         "name": "[하위] 2-1. 블랙박스 테스트 (Black Box Test) - 명세 기반"
       },
       {
-        "id": "083",
+        "id": "085",
         "name": "[하위] 2-2. 화이트박스 테스트 (White Box Test) - 구조 기반"
       },
       {
-        "id": "084",
+        "id": "086",
         "name": "[하위] 2-3. 경험기반 테스트"
       },
       {
-        "id": "085",
+        "id": "087",
         "name": "5. 통합테스트 (Integration Test)"
       },
       {
-        "id": "086",
+        "id": "088",
         "name": "[하위] 5-1. 테스트 스텁 (Test Stub)"
       },
       {
-        "id": "087",
+        "id": "089",
         "name": "[하위] 5-2. 테스트 드라이버 (Test Driver)"
       },
       {
-        "id": "088",
+        "id": "090",
         "name": "6. 테스트 커버리지 (Test Coverage)"
       },
       {
-        "id": "089",
+        "id": "091",
         "name": "[하위] 6-1. 코드 커버리지 (Code Coverage)"
       },
       {
-        "id": "090",
+        "id": "092",
         "name": "7. 테스트 오라클(Test Oracle)"
       },
       {
-        "id": "091",
+        "id": "093",
         "name": "8. 인스펙션 (Inspection)"
       },
       {
-        "id": "092",
+        "id": "094",
         "name": "9. 회귀 테스트 (Regression Test)"
       },
       {
-        "id": "093",
+        "id": "095",
         "name": "10. 뮤테이션 테스트 (Mutation Test)"
       },
       {
-        "id": "094",
+        "id": "096",
         "name": "11. 몽키 테스트 (Monkey Test)"
       },
       {
-        "id": "095",
+        "id": "097",
         "name": "12. 카오스 테스트 (Chaos Test)"
       },
       {
-        "id": "096",
+        "id": "098",
         "name": "13. 신뢰성 테스트 (Reliability Test)"
       },
       {
-        "id": "097",
+        "id": "099",
         "name": "14. 이식성 테스트 (Portability Test)"
       },
       {
-        "id": "098",
+        "id": "100",
         "name": "15. 사용성 테스트(UT, Usability Testing)"
       },
       {
-        "id": "099",
+        "id": "101",
         "name": "16. 소프트웨어 성능테스트(Performance Test)"
       },
       {
-        "id": "100",
+        "id": "102",
         "name": "17. 사용자 테스트(User & Acceptance Test)"
       },
       {
-        "id": "101",
+        "id": "103",
         "name": "18. 소프트웨어 품질성능 평가시험(BMT, Benchmark Test)"
       },
       {
-        "id": "102",
+        "id": "104",
         "name": "[하위] 18-1. PoC(Proof of Concept)"
       },
       {
-        "id": "103",
+        "id": "105",
         "name": "[하위] 18-2. Pilot Test(PT)"
       },
       {
-        "id": "104",
+        "id": "106",
         "name": "19. 소프트웨어 테스트 자동화(Test Automation)"
       },
       {
-        "id": "105",
+        "id": "107",
         "name": "20. 임베디드 소프트웨어 테스트 (Embedded SW Test)"
       },
       {
-        "id": "106",
+        "id": "108",
         "name": "21. 적대적 테스트(Adversarial Testing)"
       },
       {
-        "id": "107",
+        "id": "109",
         "name": "22. 정적 테스트(Static Test)"
       },
       {
-        "id": "108",
+        "id": "110",
         "name": "23. 위험기반 테스트 (Risk-Based Testing)"
       },
       {
-        "id": "109",
+        "id": "111",
         "name": "[Part 8]. 형상관리/배포",
         "random": false
       },
       {
-        "id": "110",
+        "id": "112",
         "name": "1. 형상관리 (Configuration Management)"
       },
       {
-        "id": "111",
+        "id": "113",
         "name": "[하위] 1-1. 기준선 (Baseline)"
       },
       {
-        "id": "112",
+        "id": "114",
         "name": "2. DevOps (Development and Operations)"
       },
       {
-        "id": "113",
+        "id": "115",
         "name": "[하위] 2-1. CI/CD (Continuous Integration / Continuous Deployment)"
       },
       {
-        "id": "114",
+        "id": "116",
         "name": "[하위] 2-2. DevSecOps (Development, Security and Operations)"
       },
       {
-        "id": "115",
+        "id": "117",
         "name": "[하위] 2-3. 데이터옵스 (DataOps)"
       },
       {
-        "id": "116",
+        "id": "118",
         "name": "[하위] 2-4. SRE (Site Reliability Engineering, 사이트 신뢰성 엔지니어링)"
       },
       {
-        "id": "117",
+        "id": "119",
         "name": "[하위] 2-5. 플랫폼 엔지니어링 (Platform Engineering)"
       },
       {
-        "id": "118",
+        "id": "120",
         "name": "3. 배포 전략 (Deployment Strategy)"
       },
       {
-        "id": "119",
+        "id": "121",
         "name": "[하위] 3-1. 무중단 배포 (Zero Downtime Deployment)"
       },
       {
-        "id": "120",
+        "id": "122",
         "name": "[하위] 3-2. 릴리즈(Release)"
       },
       {
-        "id": "121",
+        "id": "123",
         "name": "4. 리버스 프록시 (Reverse Proxy)"
       },
       {
-        "id": "122",
+        "id": "124",
         "name": "5. 로드밸런싱 (Load Balancing)"
       },
       {
-        "id": "123",
+        "id": "125",
         "name": "6. 백필 (Backfill)"
       },
       {
-        "id": "124",
+        "id": "126",
         "name": "[Part 9]. 안전성 분석",
         "random": false
       },
       {
-        "id": "125",
+        "id": "127",
         "name": "1. 소프트웨어 안전"
       },
       {
-        "id": "126",
+        "id": "128",
         "name": "[하위] 1-1. 결함트리분석(FTA, Fault Tree Analysis)"
       },
       {
-        "id": "127",
+        "id": "129",
         "name": "[하위] 1-2. 고장모드 영향분석(FMEA, Failure Mode and Effects Analysis)"
       },
       {
-        "id": "128",
+        "id": "130",
         "name": "[하위] 1-3. HAZOP (Hazard and Operability Analysis)"
       },
       {
-        "id": "129",
+        "id": "131",
         "name": "[하위] 1-4. ETA (Event Tree Analysis)"
       },
       {
-        "id": "130",
+        "id": "132",
         "name": "[하위] 1-5. STPA (System Theoretic Process Analysis)"
       },
       {
-        "id": "131",
+        "id": "133",
         "name": "[하위] 1-6.CAST(Causal Analysis based on System Theory)"
       },
       {
-        "id": "132",
+        "id": "134",
         "name": "[Part 10]. 오픈소스",
         "random": false
       },
       {
-        "id": "133",
+        "id": "135",
         "name": "1. 오픈소스 (Open Source)"
       },
       {
-        "id": "134",
+        "id": "136",
         "name": "2. 오픈소스 라이선스 (Open Source License)"
       },
       {
-        "id": "135",
+        "id": "137",
         "name": "[하위] 2-1. 오픈소스 라이선스 변화"
       },
       {
-        "id": "136",
+        "id": "138",
         "name": "3. 오픈소스 프로젝트관리 소프트웨어"
       },
       {
-        "id": "137",
-        "name": "4. 오픈소스 컴플라이언스"
+        "id": "139",
+        "name": "4.오픈소스 컴플라이언스 (Open Source Compliance)"
       }
     ]
   },
@@ -3933,441 +3941,416 @@
       },
       {
         "id": "008",
-        "name": "6. 쿠버네티스 (Kubernetes)"
-      },
-      {
-        "id": "009",
         "name": "7. 오토 스케일링 (Auto Scaling)"
       },
       {
-        "id": "010",
+        "id": "009",
         "name": "8. VDI (Virtual Desktop Infrastructure)"
       },
       {
-        "id": "011",
+        "id": "010",
         "name": "9. DaaS (Desktop as a Service, 서비스형 데스크톱)"
       },
       {
-        "id": "012",
+        "id": "011",
         "name": "[Part 2]. 클라우드 컴퓨팅",
         "random": false
       },
       {
-        "id": "013",
+        "id": "012",
         "name": "0. 클라우드"
       },
       {
-        "id": "014",
+        "id": "013",
         "name": "1. 클라우드 서비스 모델 (Cloud Service Model)"
       },
       {
-        "id": "015",
+        "id": "014",
         "name": "2. FaaS (Function as a Service)"
       },
       {
-        "id": "016",
+        "id": "015",
         "name": "3. BaaS (Backend as a Service)"
       },
       {
-        "id": "017",
+        "id": "016",
         "name": "4. 클라우드 서비스 (Cloud Service)"
       },
       {
-        "id": "018",
+        "id": "017",
         "name": "5. 서버리스 컴퓨팅 (Serverless Computing)"
       },
       {
-        "id": "019",
+        "id": "018",
         "name": "6. 클라우드 관리 플랫폼 (CMP, Cloud Management Platform)"
       },
       {
-        "id": "020",
+        "id": "019",
         "name": "7. 멀티클라우드 (Multi-Cloud)"
       },
       {
-        "id": "021",
+        "id": "020",
         "name": "8. 클라우드 네이티브 (Cloud Native)"
       },
       {
-        "id": "022",
+        "id": "021",
         "name": "[하위] 8-1. 클라우드 네이티브 구축·운영 가이드(25.5.)"
       },
       {
-        "id": "023",
+        "id": "022",
         "name": "[하위] 8-2. 클라우드 네이티브 애플리케이션 개발 가이드라인"
       },
       {
-        "id": "024",
+        "id": "023",
         "name": "9. 소버린 클라우드 (Sovereign Cloud)"
       },
       {
-        "id": "025",
+        "id": "024",
         "name": "10. HCI (Hyper Converged Infrastructure)"
       },
       {
-        "id": "026",
+        "id": "025",
         "name": "11. 코드형 인프라 (IaC, Infrastructure as Code)"
       },
       {
-        "id": "027",
+        "id": "026",
         "name": "12. 클라우드 전환 (Cloud Migration)"
       },
       {
-        "id": "028",
+        "id": "027",
         "name": "13. 엣지 컴퓨팅 (Edge Computing)"
       },
       {
-        "id": "029",
+        "id": "028",
         "name": "[Part 3]. API/웹 기술",
         "random": false
       },
       {
-        "id": "030",
+        "id": "029",
         "name": "1. API (Application Programming Interface)"
       },
       {
+        "id": "030",
+        "name": "[하위] 1-1. OAS (OpenAPI Specification)"
+      },
+      {
         "id": "031",
-        "name": "[하위] 1-1. 개방형 API (Open API)"
+        "name": "[하위] 1-2. REST (Representational State Transfer)"
       },
       {
         "id": "032",
-        "name": "[하위] 1-2. OAS (OpenAPI Specification)"
+        "name": "[하위] 1-3. SOAP (Simple Object Access Protocol)"
       },
       {
         "id": "033",
-        "name": "[하위] 1-3. REST (Representational State Transfer)"
+        "name": "[하위] 1-4. REST API (REpresentational State Transfer API)"
       },
       {
         "id": "034",
-        "name": "[하위] 1-4. SOAP (Simple Object Access Protocol)"
-      },
-      {
-        "id": "035",
-        "name": "[하위] 1-5. REST API (REpresentational State Transfer API)"
-      },
-      {
-        "id": "036",
         "name": "[하위] 1-6. API Gateway"
       },
       {
-        "id": "037",
+        "id": "035",
         "name": "2. 반응형 웹 디자인 (RWD, Responsive Web Design)"
       },
       {
-        "id": "038",
+        "id": "036",
         "name": "3. 웹 성능 최적화 (Web Performance Optimization)"
       },
       {
-        "id": "039",
+        "id": "037",
         "name": "4. 버전관리 시스템 (Version Control System)"
       },
       {
-        "id": "040",
-        "name": "5. 디지털 정부서비스 UI/UX 가이드라인"
-      },
-      {
-        "id": "041",
-        "name": "[하위] 5-1. 전자정부 UI/UX"
-      },
-      {
-        "id": "042",
+        "id": "038",
         "name": "[Part 4]. 스마트 제조/산업",
         "random": false
       },
       {
-        "id": "043",
+        "id": "039",
         "name": "1. 스마트팩토리 (Smart Factory)"
       },
       {
-        "id": "044",
+        "id": "040",
         "name": "[하위] 1-1. 다크 팩토리(Dark Factory)"
       },
       {
-        "id": "045",
+        "id": "041",
         "name": "[하위] 1-2. AMR (Autonomous Mobile Robot, 자율이동로봇)"
       },
       {
-        "id": "046",
+        "id": "042",
         "name": "2. 인더스트리 5.0 (Industry 5.0)"
       },
       {
-        "id": "047",
+        "id": "043",
         "name": "3. 가상물리시스템 (CPS, Cyber Physical System)"
       },
       {
-        "id": "048",
+        "id": "044",
         "name": "4. 디지털 트윈 (Digital Twin)"
       },
       {
-        "id": "049",
+        "id": "045",
         "name": "5. 스마트 그리드 (Smart Grid)"
       },
       {
-        "id": "050",
+        "id": "046",
         "name": "6. 스마트시티 (Smart City)"
       },
       {
-        "id": "051",
+        "id": "047",
         "name": "7. 휴머노이드 로봇 (Humanoid Robot)"
       },
       {
-        "id": "052",
+        "id": "048",
         "name": "8. AI 예지보전 (Predictive Maintenance, PdM)"
       },
       {
-        "id": "053",
+        "id": "049",
         "name": "[Part 5]. 디지털 서비스 기초",
         "random": false
       },
       {
-        "id": "054",
+        "id": "050",
         "name": "1. NFC (Near Field Communication)"
       },
       {
-        "id": "055",
+        "id": "051",
         "name": "2. LOD (Linked Open Data)"
       },
       {
-        "id": "056",
+        "id": "052",
         "name": "3. 드론 (Drone)"
       },
       {
-        "id": "057",
+        "id": "053",
         "name": "4. 사물인터넷 (IoT, Internet of Things)"
       },
       {
-        "id": "058",
+        "id": "054",
         "name": "5. C-ITS (Cooperative Intelligent Transportation System, 협력 지능형 교통 시스템)"
       },
       {
-        "id": "059",
+        "id": "055",
         "name": "6. 커넥티드카 (Connected Car)"
       },
       {
-        "id": "060",
+        "id": "056",
         "name": "7. 측위 기술"
       },
       {
-        "id": "061",
+        "id": "057",
         "name": "[Part 6]. 핀테크/금융",
         "random": false
       },
       {
-        "id": "062",
+        "id": "058",
         "name": "1. 오픈뱅킹 (Open Banking)"
       },
       {
-        "id": "063",
+        "id": "059",
         "name": "2. 인슈어테크 (InsurTech)"
       },
       {
-        "id": "064",
+        "id": "060",
         "name": "3. 레그테크 (RegTech, Regulatory Technology)"
       },
       {
-        "id": "065",
+        "id": "061",
         "name": "4. 디파이 (DeFi, Decentralized Finance)"
       },
       {
-        "id": "066",
+        "id": "062",
         "name": "5. FDS (Fraud Detection System)"
       },
       {
-        "id": "067",
+        "id": "063",
         "name": "6. 중앙은행 디지털 화폐 (CBDC, Central Bank Digital Currency)"
       },
       {
-        "id": "068",
+        "id": "064",
         "name": "7. 스테이블코인/디지털지급토큰 (Stablecoin)"
       },
       {
-        "id": "069",
+        "id": "065",
         "name": "8. 블록체인 (Blockchain)"
       },
       {
-        "id": "070",
+        "id": "066",
         "name": "[하위] 8-1. 블록체인 합의 알고리즘"
       },
       {
-        "id": "071",
+        "id": "067",
         "name": "[하위] 8-2. 블록체인 트릴레마(Blockchain Trilemma)"
       },
       {
-        "id": "072",
+        "id": "068",
         "name": "9. STO(Security Token Offering)"
       },
       {
-        "id": "073",
+        "id": "069",
         "name": "[Part 7]. 데이터 경제",
         "random": false
       },
       {
-        "id": "074",
+        "id": "070",
         "name": "1. 데이터 커머스 (Data Commerce)"
       },
       {
-        "id": "075",
+        "id": "071",
         "name": "2. 데이터 가치평가 (Data Valuation)"
       },
       {
-        "id": "076",
+        "id": "072",
         "name": "[하위] 2-1.데이터 자산화 (Data Assetization)"
       },
       {
-        "id": "077",
+        "id": "073",
         "name": "3. 데이터 거래소 (Data Exchange)"
       },
       {
-        "id": "078",
+        "id": "074",
         "name": "[Part 8]. XR/메타버스",
         "random": false
       },
       {
-        "id": "079",
+        "id": "075",
         "name": "1. 가상현실 (VR, Virtual Reality)"
       },
       {
-        "id": "080",
+        "id": "076",
         "name": "2. 가상융합기술 (XR, eXtended Reality)"
       },
       {
-        "id": "081",
+        "id": "077",
         "name": "3. 증강현실 (AR, Augmented Reality)"
       },
       {
-        "id": "082",
+        "id": "078",
         "name": "4. 메타버스 (Metaverse)"
       },
       {
-        "id": "083",
+        "id": "079",
         "name": "[하위] 4-1. 메타버스 윤리원칙"
       },
       {
-        "id": "084",
+        "id": "080",
         "name": "5. 공간 컴퓨팅 (Spatial Computing)"
       },
       {
-        "id": "085",
+        "id": "081",
         "name": "6. GIS (Geographic Information System, 지리정보시스템)"
       },
       {
-        "id": "086",
+        "id": "082",
         "name": "[Part 9]. 앱/서비스 트렌드",
         "random": false
       },
       {
-        "id": "087",
+        "id": "083",
         "name": "1. 멀티앱 (Multi App)/ 미니앱 (Mini App) / 슈퍼앱 (Super App)"
       },
       {
-        "id": "088",
+        "id": "084",
         "name": "2. 앰비언트 컴퓨팅 (Ambient Computing)"
       },
       {
-        "id": "089",
+        "id": "085",
         "name": "[하위] 2-1. 앰비언트 커머스 (Ambient Commerce)"
       },
       {
-        "id": "090",
+        "id": "086",
         "name": "3. 웹3.0 (Web 3.0)"
       },
       {
-        "id": "091",
+        "id": "087",
         "name": "4. NFT (Non-Fungible Token)"
       },
       {
+        "id": "088",
+        "name": "5. 3D 프린팅 (3D Printing)"
+      },
+      {
+        "id": "089",
+        "name": "6. 4D 프린팅 (4D Printing)"
+      },
+      {
+        "id": "090",
+        "name": "7. 웨어러블 컴퓨팅 (Wearable Computing)"
+      },
+      {
+        "id": "091",
+        "name": "8. ELK 스택 (Elasticsearch / Logstash / Kibana)"
+      },
+      {
         "id": "092",
-        "name": "5. 3D 프린팅"
-      },
-      {
-        "id": "093",
-        "name": "6. 웨어러블 컴퓨팅 (Wearable Computing)"
-      },
-      {
-        "id": "094",
         "name": "[Part 10]. 디지털 사회/정책",
         "random": false
       },
       {
-        "id": "095",
+        "id": "093",
         "name": "1. 전문성의 민주화 (Democratization of Expertise)"
       },
       {
-        "id": "096",
+        "id": "094",
         "name": "2. 행동인터넷 (IoB, Internet of Behavior)"
       },
       {
-        "id": "097",
+        "id": "095",
         "name": "3. 디지털 휴먼증강 (Digital Human Augmentation)"
       },
       {
-        "id": "098",
+        "id": "096",
         "name": "4. IT 생산성 패러독스 (Productivity Paradox)"
       },
       {
-        "id": "099",
+        "id": "097",
         "name": "5. RE100 (Renewable Energy 100%)"
       },
       {
-        "id": "100",
-        "name": "[Part 11]. 미들웨어/아키텍처",
+        "id": "098",
+        "name": "[Part 11.] 신기술/동향",
         "random": false
       },
       {
-        "id": "101",
-        "name": "1. EDA (Event Driven Architecture)"
-      },
-      {
-        "id": "102",
-        "name": "2. 메시지큐잉 (Message Queuing)"
-      },
-      {
-        "id": "103",
-        "name": "3. ELK 스택 (Elasticsearch / Logstash / Kibana)"
-      },
-      {
-        "id": "104",
-        "name": "[Part 12.] 신기술/동향",
-        "random": false
-      },
-      {
-        "id": "105",
+        "id": "099",
         "name": "1. 2027년 가트너 10대 전략 기술 트렌드"
       },
       {
-        "id": "106",
+        "id": "100",
         "name": "[하위] 1-1. 선제적 사이버보안 (Preemptive Cybersecurity)"
       },
       {
-        "id": "107",
+        "id": "101",
         "name": "[하위] 1-2. 지오패트리에이션 (Geopatriation)"
       },
       {
-        "id": "108",
+        "id": "102",
         "name": "2. 관측가능성 (Observability)"
       },
       {
-        "id": "109",
+        "id": "103",
         "name": "3. 온톨로지(Ontology)"
       },
       {
-        "id": "110",
+        "id": "104",
         "name": "[하위] 3-1. 지식그래프 (Knowledge Graph)"
       },
       {
-        "id": "111",
+        "id": "105",
         "name": "4. BCI (Brain-Computer Interface, 뇌-컴퓨터 인터페이스)"
       },
       {
-        "id": "112",
+        "id": "106",
         "name": "5. 도심항공교통 (UAM, Urban Air Mobility)"
       },
       {
-        "id": "113",
+        "id": "107",
         "name": "6. 인터미턴트 컴퓨팅 (Intermittent Computing)"
       },
       {
-        "id": "114",
+        "id": "108",
         "name": "7. 일회용(폐기형) 애플리케이션 (Disposable Applications)"
       }
     ]

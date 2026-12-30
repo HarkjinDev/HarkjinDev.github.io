@@ -22,20 +22,36 @@
 <li><strong>분류</strong>: 클라우드 네이티브/컨테이너 오케스트레이션</li>
 <li><strong>주요 컴포넌트</strong>:<div class="table-scroll"><table>
 <tr><th>구분</th><th>항목</th><th>설명</th><th>핵심</th></tr>
-<tr><td>Control Plane</td><td>kube-apiserver</td><td>API 요청 처리 및 클러스터 관리</td><td>REST API 서버</td></tr>
-<tr><td></td><td>kube-scheduler</td><td>자원 상황별 Pod 노드 할당</td><td>노드 스케줄링</td></tr>
-<tr><td></td><td>kube-controller-manager</td><td>클러스터 상태 감시 및 조정</td><td>제어 루프 관리</td></tr>
-<tr><td></td><td>etcd</td><td>클러스터 데이터 저장소</td><td>분산 Key-Value</td></tr>
-<tr><td>Worker Node</td><td>Pod</td><td>가장 기본적인 배포 단위</td><td>컨테이너 그룹</td></tr>
-<tr><td></td><td>kubelet</td><td>노드 에이전트/Pod 실행 관리</td><td>노드 에이전트</td></tr>
-<tr><td></td><td>kube-proxy</td><td>Service 트래픽 전달 규칙 관리</td><td>네트워킹/LB</td></tr>
-<tr><td></td><td>컨테이너 런타임</td><td>CRI 기반 컨테이너 실행</td><td>containerd, CRI-O</td></tr>
-<tr><td>네트워크</td><td>CNI</td><td>Pod 네트워크 연결 및 IP 관리</td><td>네트워크 플러그인</td></tr>
-<tr><td>User</td><td>kubectl</td><td>쿠버네티스 명령 실행 도구</td><td>CLI 도구</td></tr>
-<tr><td>애드온</td><td>CoreDNS</td><td>서비스 DNS 레코드 제공</td><td>네이밍 서비스</td></tr>
-<tr><td></td><td>Headlamp 등</td><td>웹 기반 클러스터 관리 UI</td><td>웹 관리 도구</td></tr>
-<tr><td></td><td>리소스 모니터링</td><td>메트릭 수집·저장 및 시각화</td><td>Metrics Server, Prometheus</td></tr>
-<tr><td></td><td>로깅</td><td>로그 중앙 수집·저장 및 검색</td><td>Fluent Bit, Loki 등</td></tr>
+<tr><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>Control Plane</strong></u></span></td><td><strong>kube-apiserver</strong></td><td>API 요청 처리 및 클러스터 관리</td><td>REST API 서버</td></tr>
+<tr><td></td><td><strong>kube-scheduler</strong></td><td>자원 상황별 Pod 노드 할당</td><td>노드 스케줄링</td></tr>
+<tr><td></td><td><strong>kube-controller-manager</strong></td><td>클러스터 상태 감시 및 조정</td><td>제어 루프 관리</td></tr>
+<tr><td></td><td><strong>etcd</strong></td><td>클러스터 데이터 저장소</td><td>분산 Key-Value</td></tr>
+<tr><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>Worker Node</strong></u></span></td><td><strong>Pod</strong></td><td>가장 기본적인 배포 단위</td><td>컨테이너 그룹</td></tr>
+<tr><td></td><td><strong>kubelet</strong></td><td>노드 에이전트/Pod 실행 관리</td><td>노드 에이전트</td></tr>
+<tr><td></td><td><strong>kube-proxy</strong></td><td>Service 트래픽 전달 규칙 관리</td><td>네트워킹/LB</td></tr>
+<tr><td></td><td><strong>컨테이너 런타임</strong></td><td>CRI 기반 컨테이너 실행</td><td>containerd, CRI-O</td></tr>
+<tr><td>네트워크</td><td><strong>CNI</strong></td><td>Pod 네트워크 연결 및 IP 관리</td><td>네트워크 플러그인</td></tr>
+<tr><td>User</td><td><strong>kubectl</strong></td><td>쿠버네티스 명령 실행 도구</td><td>CLI 도구</td></tr>
+<tr><td>애드온</td><td><strong>CoreDNS</strong></td><td>서비스 DNS 레코드 제공</td><td>네이밍 서비스</td></tr>
+<tr><td></td><td><strong>Headlamp 등</strong></td><td>웹 기반 클러스터 관리 UI</td><td>웹 관리 도구</td></tr>
+<tr><td></td><td><strong>리소스 모니터링</strong></td><td>메트릭 수집·저장 및 시각화</td><td>Prometheus</td></tr>
+<tr><td></td><td><strong>로깅</strong></td><td>로그 중앙 수집·저장 및 검색</td><td>Fluent Bit, Loki 등</td></tr>
+</table></div>
+</li>
+<li><strong>특징:</strong><div class="table-scroll"><table>
+<tr><th>항목</th><th>주요 내용</th><th>핵심</th></tr>
+<tr><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>선언적 관리(Declarative)</strong></u></span></td><td>YAML로 목표 상태를 정의, 현재 상태와 지속적으로 일치화</td><td>목표상태 유지</td></tr>
+<tr><td><span style="background:#fbe4e4;border-radius:3px;padding:1px 3px"><u><strong>컨테이너 오케스트레이션</strong></u></span></td><td>다수 컨테이너의 배포·실행·확장·종료 자동화</td><td>생명주기 관리</td></tr>
+<tr><td>자동 빈 패킹(Bin Packing)</td><td>CPU·메모리 요구량을 고려하여 적합한 노드에 Pod 배치</td><td>자원활용 최적화</td></tr>
+<tr><td>자가 치유(Self-Healing)</td><td>장애 컨테이너 재시작 및 비정상 Pod 자동 교체</td><td>장애자동 복구</td></tr>
+<tr><td>오토스케일링</td><td>부하 변화에 따라 Pod 수 및 할당 자원 자동 조정</td><td>탄력적 자원관리</td></tr>
+<tr><td>로드밸런싱</td><td>Service를 통해 다수의 Pod로 트래픽 분산</td><td>부하분산 처리</td></tr>
+<tr><td>롤링 업데이트</td><td>기존 Pod를 신규 버전으로 점진적 교체</td><td>무중단배포 지원</td></tr>
+<tr><td>롤백(Rollback)</td><td>배포 장애 발생 시 이전 정상 버전으로 복원</td><td>이전버전 복원</td></tr>
+<tr><td>서비스 디스커버리</td><td>DNS 및 Service 기반으로 동적 변경되는 Pod 접근 지원</td><td>서비스위치 탐색</td></tr>
+<tr><td>네트워크 정책</td><td>Pod 간 인바운드·아웃바운드 통신 제어</td><td>통신접근 통제</td></tr>
+<tr><td>설정·기밀정보 관리</td><td>ConfigMap·Secret 기반 설정정보와 민감정보 분리 관리</td><td>환경설정 분리</td></tr>
+<tr><td>플랫폼 독립성</td><td>온프레미스·퍼블릭·하이브리드 클라우드 환경 지원</td><td>워크로드 이식성</td></tr>
 </table></div>
 </li>
 <li><strong>HPA(Horizontal Pod Autoscaler)</strong>: CPU·메모리 사용률 및 사용자 정의·외부 메트릭을 기반으로 Pod 수 자동 조정</li>
